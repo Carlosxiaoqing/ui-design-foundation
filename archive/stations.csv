@@ -1,0 +1,101 @@
+id,name,url,use,state,line
+001,Pwnisher 3D 渲染挑战赛,https://www.youtube.com/@pwnisher,统一约束下的 3D 构图与灯光比较。偏视觉扩展,待验证,29
+002,Awwwards,https://www.awwwards.com/,获奖网页的内容编排与创意表达。关注可用性取舍,待验证,43
+003,CSS Design Awards,https://www.cssdesignawards.com/,网页 UI、UX 与创新方向对照。候选需实看,待验证,57
+004,The FWA,https://thefwa.com/,实验交互、声音与 WebGL 方向。评估实现成本,待验证,71
+005,The Motion Awards,https://motionawards.com/,品牌动效、片头与动态表达。偏宣传视觉,待验证,85
+006,Apple Design Awards,https://developer.apple.com/design/awards/,苹果平台获奖产品。研究平台特性与体验理由,待验证,99
+007,D&AD,https://www.dandad.org/,品牌、广告与平面创意。适合作为艺术方向线索,待验证,113
+008,The One Show & ADC,https://www.oneclub.org/,广告创意与视觉工艺。辅助品牌表达,待验证,127
+009,Runway AI Film Festival,https://aif.runwayml.com/,AI 影像与新媒体叙事。非通用 UI 依据,待验证,141
+010,Tokyo TDC,https://tokyotypedirectorsclub.org/,实验字体与视觉排版。需验证屏幕可读性,待验证,155
+011,Annecy 安纳西国际动画节,https://www.annecyfestival.com/,动画美术和叙事节奏。用于插画及内容表达,待验证,169
+012,Ciclope Festival,https://www.ciclopefestival.com/,按导演、摄影、剪辑等工种研究表达。非组件参考,待验证,183
+013,Motionographer,https://motionographer.com/,动态作品与幕后思路。适合品牌运动语言,待验证,201
+014,STASH,https://www.stashmedia.tv/,商业动态片库及幕后。有历史付费标记,待验证,215
+015,Art of the Title,https://www.artofthetitle.com/,片头设计与创作过程。可借叙事分拍,待验证,234
+016,Vimeo Staff Picks,https://vimeo.com/channels/staffpicks,精选短片的镜头和节奏。偏内容表达,待验证,248
+017,Behance 动态设计专区,https://www.behance.net/galleries/motion,情绪板、风格帧、分镜到成片的组织方法,待验证,262
+018,Short of the Week,https://www.shortoftheweek.com/,独立短片叙事。辅助解释复杂内容,待验证,276
+019,Directors Notes,https://directorsnotes.com/,导演访谈与制作约束。偏影像生产参考,待验证,290
+020,Sakugabooru,https://www.sakugabooru.com/,动作片段与节奏。只在角色动画需求时研究,待验证,304
+021,Promonews,https://www.promonews.tv/,MV/广告的视觉风格与转场。不直接套用到操作 UI,待验证,318
+022,BUCK,https://buck.co/,工作室作品集。候选品牌与动态表达研究,待验证,333
+023,ManvsMachine,https://mvsm.com/,工作室作品集。候选三维动态视觉研究,待验证,351
+024,Oddfellows,https://oddfellows.tv/,原文称插画与 2D 角色动画方向。需实看,待验证,369
+025,Golden Wolf,https://www.goldenwolf.tv/,原文称高饱和街头卡通方向。需实看,待验证,387
+026,Ordinary Folk,https://www.ordinaryfolk.co/,工作室官网。原文摘要疑似错位，能力待补核,待验证,405
+027,ArtStation,https://www.artstation.com/,CG、概念与游戏美术。适合视觉资产方向,待验证,425
+028,The Rookies,https://www.therookies.co/,新人作品与制作水平对照。偏美术研究,待验证,439
+029,80 Level,https://80.lv/,材质、建模和灯光拆解。见详细范围表,历史已核,453
+030,Sketchfab,https://sketchfab.com/,三维模型查看与结构研究。模型许可逐项核对,待验证,490
+031,befores & afters,https://beforesandafters.com/,视效前后对照与幕后。偏效果解释,待验证,504
+032,fxguide,https://www.fxguide.com/,视效技术与生产管线。面向专业实现,待验证,518
+033,Blender Studio,https://studio.blender.org/,Blender 制作与工程学习。有历史付费标记,待验证,532
+034,Poly Haven,https://polyhaven.com/,HDRI、纹理、模型资源。资产与站点内容分开核许可,历史已核,551
+035,Beeple Everydays,https://beeple-crap.com/everydays,持续创作与数字艺术方向。非通用组件库,待验证,590
+036,ShotDeck,https://shotdeck.com/,按场景条件查影视画面。有历史付费标记,待验证,608
+037,FILMGRAB,https://film-grab.com/,单片关键帧的色彩、光线和构图研究,待验证,627
+038,StillsLab,https://stillslab.com/,影视画面条件检索。用于视觉情绪板,待验证,641
+039,Flim,https://flim.ai/,语义检索影视画面。不替代产品流程依据,待验证,655
+040,EyeCannndy,https://eyecannndy.com/,镜头与剪辑手法词汇。用于宣传或动效沟通,待验证,669
+041,StudioBinder 镜头语言指南,https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/,景别、机位和运镜概念。非页面组件规范,待验证,683
+042,American Cinematographer,https://theasc.com/,摄影与灯光决策访谈。适合影像视觉研究,待验证,697
+043,Mobbin,https://mobbin.com/,真实产品单屏与流程研究入口。不能虚构主库案例,历史受限,715
+044,Page Flows,https://pageflows.com/,端到端用户流程研究入口。需要实际观看录屏,历史受限,758
+045,Refero,https://refero.design/,页面/组件分类与 DESIGN.md 线索。主库及子站分别核验,历史受限,794
+046,Nicelydone,https://nicelydone.club/,SaaS 工作台、设置和团队任务研究入口,历史受限,835
+047,SaaSFrame,https://www.saasframe.io/,SaaS 营销页与产品内模式。两类场景分别选择,历史受限,875
+048,Figma Community,https://www.figma.com/community,设计套件、模板与源文件。需打开文件核结构与许可,待验证,913
+049,Apple 人机界面指南（HIG）,https://developer.apple.com/design/human-interface-guidelines/,苹果平台惯例、导航与组件用途。按实际平台核验,历史已核,948
+050,Material Design 3,https://m3.material.io/,颜色角色、token、组件状态与自适应体系,历史已核,999
+051,Vercel Web Interface Guidelines,https://vercel.com/design/guidelines,Web 交互、表单、可访问性与性能检查,历史已核,1049
+052,Impeccable,https://impeccable.style/,以产品与系统约束打磨 AI 生成的界面,历史已核,1101
+053,The Component Gallery,https://component.gallery/,跨系统组件命名、用途和无障碍文档对照,历史已核,1155
+054,60fps,https://60fps.design/,按手势、模式、效果和元素研究微交互。视频另看,历史已核,1204
+055,Spotted in Prod,https://www.spottedinprod.com/,iOS 真实交互片段候选。原文未实际播放,待验证,1251
+056,Growth.Design,https://growth.design/,按用户动机与情境分析引导、留存、信任,历史已核,1289
+057,Laws of UX,https://lawsofux.com/,交互心理与认知分组的解释线索。条款须核,历史已核,1333
+058,Game UI Database,https://www.gameuidatabase.com/,游戏功能与状态分类的人工线索。仅供人工核对,历史已核,1382
+059,Recent（原 Godly）,https://recent.design/,网页与视觉趋势线索。原文改名记录需再核,待验证,1438
+060,Siteinspire,https://www.siteinspire.com/,按风格、类型和行业交叉研究网页编排,待验证,1456
+061,Land-book,https://land-book.com/,落地页、定价与常规商业网站结构,待验证,1470
+062,Landingfolio,https://www.landingfolio.com/,落地页区块研究与实现资源线索。部分付费,待验证,1484
+063,awesome-design-md,https://github.com/VoltAgent/awesome-design-md,以 Markdown 表达设计规则。参考需改写为自有系统,待验证,1503
+064,One Page Love,https://onepagelove.com/,单页产品、活动与个人主页的内容节奏,待验证,1517
+065,Minimal Gallery,https://minimal.gallery/,留白、文字和极简页面层级。防止内容不足,待验证,1531
+066,Dark Mode Design,https://www.darkmodedesign.com/,深色页面表面、边界与文字层级,待验证,1545
+067,Hoverstat.es,https://www.hoverstat.es/,实验网站与非常规表达。评估导航可发现性,待验证,1559
+068,Web Design Museum,https://www.webdesignmuseum.org/,历史网页与复古方向。避免复用过时操作模式,待验证,1573
+069,Codrops,https://tympanus.net/codrops/,创意前端教程、演示和源码线索,待验证,1591
+070,CodePen Spark,https://codepen.io/spark,可编辑 HTML/CSS/JS 小型实验。逐例核许可,待验证,1605
+071,GSAP 官方 Demo 库,https://demos.gsap.com/,滚动、文字与交互动画实现线索。许可版本再核,待验证,1619
+072,Three.js 官方示例,https://threejs.org/examples/,灯光、材质、后期与 Web 3D 技术示例。需运行,历史已核,1633
+073,Shadertoy,https://www.shadertoy.com/,着色器效果及图形原理。逐例核性能与许可,待验证,1671
+074,The Book of Shaders,https://thebookofshaders.com/,着色器学习路径。未读章节不可假称掌握,历史已核,1685
+075,Bruno Simon,https://bruno-simon.com/,游戏化三维作品集。适合展览型体验线索,待验证,1722
+076,Lusion,https://lusion.co/,创意 WebGL 工作室。设性能与降级要求,待验证,1736
+077,Active Theory,https://activetheory.net/,互动体验与技术营销。适合特殊品牌项目,待验证,1750
+078,Framer Gallery,https://www.framer.com/gallery/,Framer 网站与响应式表达的候选研究,待验证,1764
+079,Motion 官方示例,https://motion.dev/examples,界面动效实现示例。部分源码历史标为付费,待验证,1778
+080,React Bits,https://reactbits.dev/,React 视觉动画组件线索。只选有任务价值的效果,待验证,1797
+081,coss ui,https://coss.com/ui,克制的产品组件与模块线索。兼容性及许可需核,待验证,1811
+082,Josh W. Comeau,https://www.joshwcomeau.com/,CSS、布局与动效原理的交互式学习,待验证,1829
+083,Rauno Freiberg,https://rauno.me/,细微交互、指针与手势行为研究,待验证,1848
+084,Emil Kowalski,https://emilkowal.ski/,克制、跟手的动效与工程实现思路,待验证,1862
+085,Typewolf,https://www.typewolf.com/,英文字体搭配及网页实例。中文与更新情况另核,待验证,1880
+086,Fonts In Use,https://fontsinuse.com/,字体在真实媒介中的应用。不是字体授权来源,待验证,1898
+087,Google Fonts,https://fonts.google.com/,字体选择与中文覆盖。具体字体许可与加载成本需核,待验证,1912
+088,Fontshare,https://www.fontshare.com/,字体选择与搭配。逐字体核当前使用条款,待验证,1926
+089,Butterick's Practical Typography,https://practicaltypography.com/,阅读宽度、行高与排印原则。适配中文,待验证,1940
+090,Utopia,https://utopia.fyi/,流式字号与间距比例。以内容检验缩放范围,待验证,1954
+091,Coolors,https://coolors.co/,调色和色板探索。仍需转成语义角色并验对比,待验证,1968
+092,Realtime Colors,https://www.realtimecolors.com/,在实际页面中预览文字、背景与强调色,待验证,1982
+093,Radix Colors,https://www.radix-ui.com/colors,按用途分层的浅深色阶。组件状态逐项检查,待验证,1996
+094,tweakcn,https://tweakcn.com/,shadcn 主题调整线索。先看现有技术栈,待验证,2010
+095,Pinterest,https://www.pinterest.com/,情绪板和相似图探索。查清原始出处,待验证,2028
+096,Are.na,https://www.are.na/,按课题串联图片、文献、链接与文字,待验证,2042
+097,Cosmos,https://www.cosmos.so/,视觉收藏与公开灵感集合。不作素材授权依据,待验证,2056
+098,Savee,https://savee.com/,平面、字体、摄影与品牌情绪板,待验证,2070
+099,It's Nice That,https://www.itsnicethat.com/,创作者故事与项目背景。补充艺术方向,待验证,2084
+100,Brand New,https://www.underconsideration.com/brandnew/,品牌重塑前后对照与延展逻辑。有历史付费标记,待验证,2098

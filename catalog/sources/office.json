@@ -1,0 +1,132 @@
+[
+  {
+    "id": "W01",
+    "name": "TanStack Table · 分页表格的选择范围",
+    "url": "https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/docs/framework/react/guide/row-selection.md#L37-L54",
+    "repo": "https://github.com/TanStack/table",
+    "license": "MIT",
+    "license_url": "https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/LICENSE",
+    "scenes": [
+      "dashboard",
+      "design-system"
+    ],
+    "tags": [
+      "Web",
+      "办公",
+      "审批",
+      "表格",
+      "复选框",
+      "跨页全选",
+      "批量操作",
+      "筛选"
+    ],
+    "use": "为批量审批区分当前页、手动勾选项和全部筛选结果。翻页后仍显示所选总数。",
+    "evidence": "只读核对行选择指南及许可。手动分页时，行模型只能返回已加载的选中行，选择状态可保留其他页的行 ID。第 102–108 行说明唯一行 ID，第 223–235 行区分本页与全表的选择操作。未运行。",
+    "limits": "全表操作受已加载数据限制。处理全部筛选结果需要服务端支持筛选条件、排除项和权限复核。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "W02",
+    "name": "Radix Dialog · 模态对话框的焦点归还",
+    "url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/dialog/src/dialog.tsx#L515-L541",
+    "repo": "https://github.com/radix-ui/primitives",
+    "license": "MIT",
+    "license_url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE",
+    "scenes": [
+      "design-system",
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "Web",
+      "办公",
+      "对话框",
+      "弹窗",
+      "键盘",
+      "焦点恢复",
+      "无障碍"
+    ],
+    "use": "从列表进入弹窗时记录触发项。关闭时根据该项是否仍存在，返回原位置或移到下一项。",
+    "evidence": "只读核对 Dialog 源码及许可。模态分支根据打开状态约束焦点，关闭时默认尝试聚焦 triggerRef 指向的控件。未运行。",
+    "limits": "仅适用模态分支。原触发项被删除或列表滚动后卸载时，需要应用另选可见的焦点目标。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "W03",
+    "name": "cmdk · 多级命令菜单",
+    "url": "https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/README.md#L289-L333",
+    "repo": "https://github.com/dip/cmdk",
+    "license": "MIT",
+    "license_url": "https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md",
+    "scenes": [
+      "dashboard",
+      "design-system"
+    ],
+    "tags": [
+      "Web",
+      "办公",
+      "搜索",
+      "命令面板",
+      "快捷键",
+      "键盘",
+      "返回",
+      "空状态"
+    ],
+    "use": "在命令面板里先选操作，再搜对象。输入有内容时退格删字，输入为空时再退回上层。",
+    "evidence": "只读核对 README 与许可。Nested items 示例用数组保存层级，处理 Esc 和空输入时的退格键。第 260–282 行另有无结果与加载提示。未运行。",
+    "limits": "示例展示了可自定义的按键逻辑。根层退出、中文输入法、各层搜索词恢复及异步请求需要单独处理。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "W04",
+    "name": "Radix Tabs · 手动激活标签页",
+    "url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/tabs/src/tabs.tsx#L186-L208",
+    "repo": "https://github.com/radix-ui/primitives",
+    "license": "MIT",
+    "license_url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE",
+    "scenes": [
+      "design-system",
+      "dashboard"
+    ],
+    "tags": [
+      "Web",
+      "办公",
+      "报表",
+      "标签页",
+      "键盘",
+      "手动激活",
+      "按需加载"
+    ],
+    "use": "报表切换需要等待数据时，让方向键只移动焦点，按确认键或点击后再切换内容。",
+    "evidence": "只读核对 Tabs 源码及许可。手动模式在焦点移动时跳过选中更新，第 269–283 行处理空格和回车激活。未运行。",
+    "limits": "组件默认自动激活。手动模式需要显式配置，加载、失败重试及旧请求处理由应用负责。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "W05",
+    "name": "Radix Toast · 操作提示的暂停与恢复",
+    "url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/toast/src/toast.tsx#L257-L290",
+    "repo": "https://github.com/radix-ui/primitives",
+    "license": "MIT",
+    "license_url": "https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE",
+    "scenes": [
+      "design-system",
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "Web",
+      "办公",
+      "通知",
+      "轻提示",
+      "撤销",
+      "焦点",
+      "悬停",
+      "倒计时"
+    ],
+    "use": "可撤销操作完成后，用短提示提供快捷入口。用户正在阅读或操作提示时保留入口。",
+    "evidence": "只读核对 Toast 源码及许可。提示区监听焦点、指针和窗口状态，第 584–597 行在暂停时扣除已用时间，恢复时按剩余时间计时。未运行。",
+    "limits": "暂停只改变提示的显示时长。服务端能否撤销与撤销时限由业务决定。",
+    "checked": "2026-12-27"
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "C01",
+    "name": "AI Elements · 会话滚动",
+    "url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/conversation.tsx#L74-L101",
+    "scenes": [
+      "ai",
+      "web"
+    ],
+    "tags": [
+      "AI",
+      "对话",
+      "聊天",
+      "滚动",
+      "新消息",
+      "阅读位置"
+    ],
+    "use": "用户回看上文时提供回到底部的入口，到达最新消息后隐藏。",
+    "evidence": "ConversationScrollButton 根据 isAtBottom 决定显示，点击调用 scrollToBottom。容器使用 use-stick-to-bottom。",
+    "limits": "只读此版源码与许可。上滑中断跟随、流式输出和图片加载的组合需要实测。",
+    "checked": "2026-12-27",
+    "repo": "https://github.com/vercel/ai-elements",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE"
+  },
+  {
+    "id": "C02",
+    "name": "AI Elements · 发送与停止",
+    "url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/prompt-input.tsx#L1211-L1263",
+    "scenes": [
+      "ai",
+      "design-system"
+    ],
+    "tags": [
+      "AI",
+      "输入框",
+      "发送按钮",
+      "停止生成",
+      "流式输出"
+    ],
+    "use": "将等待首字、持续输出和可再次发送区分开，明确停止动作的作用对象。",
+    "evidence": "PromptInputSubmit 在 submitted 或 streaming 阶段标记为停止。传入 onStop 时切换按钮类型并调用回调，避免再次提交。",
+    "limits": "只读此版源码与许可。中止请求、保留已生成文字和恢复输入由应用实现。",
+    "checked": "2026-12-27",
+    "repo": "https://github.com/vercel/ai-elements",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE"
+  }
+]

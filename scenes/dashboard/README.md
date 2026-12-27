@@ -1,0 +1,51 @@
+# 后台、管理工具与 SaaS 工作台
+
+[首页](../../README.md) · [设计系统](../design-system/README.md) · [对外网站](../web/README.md)
+
+用一条真实任务做测试，例如找到失败订单，检查原因，重试选中项，返回原列表。046、047 只作为流程研究入口，无法进入主库就改用自己的真实业务样本。053 拆分筛选、菜单、提示，051 看键盘与错误恢复，093 定告警颜色角色。
+
+| 用户动作 | 设计交付 |
+|---|---|
+| 找到待处理项 | 区分空库、筛选无结果和加载失败。标明当前筛选及范围 |
+| 批处理 | 写出本页选中与跨页全选差别，提交前提示影响范围，部分失败能仅重试失败项 |
+| 返回队列 | 保留排序、筛选、滚动位置与焦点。窄屏优先保留识别和决策列 |
+
+交付时至少展示普通角色、只读角色和请求失败三种状态。
+
+<!-- catalog: 自动生成，编辑对应来源后运行 build -->
+
+## 相关设计案例
+
+- [批量审批时，明确全选的范围](../../patterns/cards/paged-selection.md)
+- [关闭编辑弹窗后，回到列表中的操作位置](../../patterns/cards/dialog-focus-return.md)
+- [命令面板里，退格先删字再返回上层](../../patterns/cards/command-menu-back.md)
+- [报表标签页先移动焦点，确认后再加载](../../patterns/cards/manual-report-tabs.md)
+- [归档提示保留足够时间让用户撤销](../../patterns/cards/undo-toast-pause.md)
+
+## 可查来源
+
+点名称打开原文，点编号查看记录。日期对应本条核对范围。历史状态见[初始资料](../../archive/README.md)。
+
+| 编号 | 来源与标签 | 可以研究的任务 | 边界和证据 |
+|---|---|---|---|
+| [W01](../../catalog/sources/office.json) | [TanStack Table · 分页表格的选择范围](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/docs/framework/react/guide/row-selection.md#L37-L54>) · [仓库](<https://github.com/TanStack/table>) · [MIT](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/LICENSE>)<br>Web · 办公 · 审批 · 表格 · 复选框 · 跨页全选 · 批量操作 · 筛选 | 为批量审批区分当前页、手动勾选项和全部筛选结果。翻页后仍显示所选总数。 | 2026-12-27 局部复核<br>全表操作受已加载数据限制。处理全部筛选结果需要服务端支持筛选条件、排除项和权限复核。 |
+| [W03](../../catalog/sources/office.json) | [cmdk · 多级命令菜单](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/README.md#L289-L333>) · [仓库](<https://github.com/dip/cmdk>) · [MIT](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md>)<br>Web · 办公 · 搜索 · 命令面板 · 快捷键 · 键盘 · 返回 · 空状态 | 在命令面板里先选操作，再搜对象。输入有内容时退格删字，输入为空时再退回上层。 | 2026-12-27 局部复核<br>示例展示了可自定义的按键逻辑。根层退出、中文输入法、各层搜索词恢复及异步请求需要单独处理。 |
+| [I05](../../catalog/sources/interaction.json) | [W3C APG · 模态窗口](<https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/>)<br>对话框 · 弹窗 · 焦点 · 键盘 | 让焦点留在当前模态窗口，关闭时有明确去向。 | 2026-12-27 局部复核<br>只读模式说明。初始位置应结合内容长度、风险和用户下一步动作。 |
+| [W02](../../catalog/sources/office.json) | [Radix Dialog · 模态对话框的焦点归还](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/dialog/src/dialog.tsx#L515-L541>) · [仓库](<https://github.com/radix-ui/primitives>) · [MIT](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE>)<br>Web · 办公 · 对话框 · 弹窗 · 键盘 · 焦点恢复 · 无障碍 | 从列表进入弹窗时记录触发项。关闭时根据该项是否仍存在，返回原位置或移到下一项。 | 2026-12-27 局部复核<br>仅适用模态分支。原触发项被删除或列表滚动后卸载时，需要应用另选可见的焦点目标。 |
+| [W04](../../catalog/sources/office.json) | [Radix Tabs · 手动激活标签页](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/tabs/src/tabs.tsx#L186-L208>) · [仓库](<https://github.com/radix-ui/primitives>) · [MIT](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE>)<br>Web · 办公 · 报表 · 标签页 · 键盘 · 手动激活 · 按需加载 | 报表切换需要等待数据时，让方向键只移动焦点，按确认键或点击后再切换内容。 | 2026-12-27 局部复核<br>组件默认自动激活。手动模式需要显式配置，加载、失败重试及旧请求处理由应用负责。 |
+| [W05](../../catalog/sources/office.json) | [Radix Toast · 操作提示的暂停与恢复](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/packages/react/toast/src/toast.tsx#L257-L290>) · [仓库](<https://github.com/radix-ui/primitives>) · [MIT](<https://github.com/radix-ui/primitives/blob/ec476796b2129e7f0de36c0cebcb8ca45b9c11f7/LICENSE>)<br>Web · 办公 · 通知 · 轻提示 · 撤销 · 焦点 · 悬停 · 倒计时 | 可撤销操作完成后，用短提示提供快捷入口。用户正在阅读或操作提示时保留入口。 | 2026-12-27 局部复核<br>暂停只改变提示的显示时长。服务端能否撤销与撤销时限由业务决定。 |
+| [046](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L835) | [Nicelydone](<https://nicelydone.club/>)<br>SaaS · 工作台 · 设置 · 表单 | SaaS 工作台、设置和团队任务研究入口 | 原文 · 历史受限 |
+| [047](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L875) | [SaaSFrame](<https://www.saasframe.io/>)<br>SaaS · 落地页 · 引导 · 空状态 | SaaS 营销页与产品内模式。两类场景分别选择 | 原文 · 历史受限 |
+| [081](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1811) | [coss ui](<https://coss.com/ui>)<br>组件 · 模块 · 兼容 | 克制的产品组件与模块线索。兼容性及许可需核 | 原文 · 待验证 |
+| [043](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L715) | [Mobbin](<https://mobbin.com/>)<br>流程 · 引导 · 订阅 · 表单 | 真实产品单屏与流程研究入口。不能虚构主库案例 | 原文 · 历史受限 |
+| [044](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L758) | [Page Flows](<https://pageflows.com/>)<br>流程 · 录屏 · 引导 · 支付 | 端到端用户流程研究入口。需要实际观看录屏 | 原文 · 历史受限 |
+| [050](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L999) | [Material Design 3](<https://m3.material.io/>)<br>Android · 组件 · token · 自适应 · 色彩 | 颜色角色、token、组件状态与自适应体系 | 原文 · 历史已核 |
+| [051](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1049) | [Vercel Web Interface Guidelines](<https://vercel.com/design/guidelines>)<br>无障碍 · 表单 · 键盘 · 交互 · 性能 | Web 交互、表单、可访问性与性能检查 | 原文 · 历史已核 |
+| [052](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1101) | [Impeccable](<https://impeccable.style/>)<br>层级 · 文案 · 评审 · AI | 以产品与系统约束打磨 AI 生成的界面 | 原文 · 历史已核 |
+| [053](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1155) | [The Component Gallery](<https://component.gallery/>)<br>组件 · 状态 · 命名 · 无障碍 | 跨系统组件命名、用途和无障碍文档对照 | 原文 · 历史已核 |
+| [056](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1289) | [Growth.Design](<https://growth.design/>)<br>流程 · 引导 · 留存 · 信任 | 按用户动机与情境分析引导、留存、信任 | 原文 · 历史已核 |
+| [057](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1333) | [Laws of UX](<https://lawsofux.com/>)<br>认知 · 交互 · 任务 | 交互心理与认知分组的解释线索。条款须核 | 原文 · 历史已核 |
+| [066](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1545) | [Dark Mode Design](<https://www.darkmodedesign.com/>)<br>深色 · 边界 · 对比度 | 深色页面表面、边界与文字层级 | 原文 · 待验证 |
+| [090](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1954) | [Utopia](<https://utopia.fyi/>)<br>响应式 · 字号 · 间距 | 流式字号与间距比例。以内容检验缩放范围 | 原文 · 待验证 |
+| [093](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1996) | [Radix Colors](<https://www.radix-ui.com/colors>)<br>深色 · 色阶 · 状态 · 对比度 | 按用途分层的浅深色阶。组件状态逐项检查 | 原文 · 待验证 |
+| [094](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L2010) | [tweakcn](<https://tweakcn.com/>)<br>shadcn · 主题 | shadcn 主题调整线索。先看现有技术栈 | 原文 · 待验证 |

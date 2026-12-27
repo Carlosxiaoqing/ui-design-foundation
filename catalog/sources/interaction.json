@@ -1,0 +1,112 @@
+[
+  {
+    "id": "I01",
+    "name": "Vaul · 底部抽屉与内容滚动",
+    "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/src/index.tsx#L316-L397",
+    "scenes": [
+      "mobile",
+      "web",
+      "motion"
+    ],
+    "tags": [
+      "H5",
+      "React",
+      "抽屉",
+      "拖拽",
+      "列表",
+      "滚动"
+    ],
+    "use": "内容还可向上回看时优先滚动，回到顶部后再判断能否拖动抽屉。",
+    "evidence": "代码沿父级检查滚动位置和最近的滚动时间。另见 638–663 行，无吸附点时会结合释放速度或距离决定关闭。",
+    "limits": "只读源码及许可。不同方向、吸附点和嵌套滚动区需分别验证。",
+    "checked": "2026-12-27",
+    "repo": "https://github.com/emilkowalski/vaul",
+    "license": "MIT",
+    "license_url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/LICENSE.md"
+  },
+  {
+    "id": "I02",
+    "name": "Motion · 按压与取消",
+    "url": "https://github.com/motiondivision/motion/blob/95c12c662dafdc03a923567d930a132b33e585f4/packages/framer-motion/src/gestures/press.ts#L9-L52",
+    "scenes": [
+      "motion",
+      "design-system",
+      "web"
+    ],
+    "tags": [
+      "Web",
+      "动效",
+      "按钮",
+      "取消",
+      "按压"
+    ],
+    "use": "在按下时给出可逆的视觉反馈，区分完成与取消。",
+    "evidence": "按压手势控制 whileTap，结束时区分 onTap 与 onTapCancel。禁用的原生按钮跳过按压处理。",
+    "limits": "只读源码及许可。实际反馈幅度、时长与触控命中范围需按设备测试。",
+    "checked": "2026-12-27",
+    "repo": "https://github.com/motiondivision/motion",
+    "license": "MIT",
+    "license_url": "https://github.com/motiondivision/motion/blob/95c12c662dafdc03a923567d930a132b33e585f4/LICENSE.md"
+  },
+  {
+    "id": "I03",
+    "name": "web.dev · 减少布局偏移",
+    "url": "https://web.dev/articles/optimize-cls",
+    "scenes": [
+      "web",
+      "mobile"
+    ],
+    "tags": [
+      "布局偏移",
+      "固定操作区",
+      "慢网",
+      "图片",
+      "加载",
+      "CLS"
+    ],
+    "use": "为图片和动态区块预留尺寸，避免延迟加载把操作按钮挤走。",
+    "evidence": "文章说明如何通过图片尺寸、最小高度或宽高比预留空间，并讨论延迟插入内容对布局的影响。",
+    "limits": "只读文档。布局偏移指标与按钮在具体操作前是否移动需要分别验证。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "I04",
+    "name": "W3C APG · 按钮键盘行为",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/button/",
+    "scenes": [
+      "design-system",
+      "web"
+    ],
+    "tags": [
+      "按钮",
+      "键盘",
+      "空格",
+      "回车",
+      "焦点",
+      "无障碍"
+    ],
+    "use": "使键盘与指针能完成同一操作，按操作结果决定焦点落点。",
+    "evidence": "按钮模式列出空格与回车激活，并举例说明对话框打开或关闭后的焦点。",
+    "limits": "只读模式说明。需在实际浏览器和辅助技术下验证。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "I05",
+    "name": "W3C APG · 模态窗口",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+    "scenes": [
+      "design-system",
+      "dashboard"
+    ],
+    "tags": [
+      "对话框",
+      "弹窗",
+      "焦点",
+      "键盘"
+    ],
+    "use": "让焦点留在当前模态窗口，关闭时有明确去向。",
+    "evidence": "说明打开时焦点进入对话框，关闭后通常回到入口，并说明入口消失或后续流程需要其他落点的情况。",
+    "limits": "只读模式说明。初始位置应结合内容长度、风险和用户下一步动作。",
+    "checked": "2026-12-27"
+  }
+]

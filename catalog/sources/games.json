@@ -1,0 +1,206 @@
+[
+  {
+    "id": "G01",
+    "name": "L’Escalier · 离线桌游计分",
+    "url": "https://github.com/mayerwin/Escalier-Oh-Hell-Score-Keeper/blob/1776046f4e94cb9a8bfdccfb1b78baf91e080221/src/store.js#L159-L212",
+    "repo": "https://github.com/mayerwin/Escalier-Oh-Hell-Score-Keeper",
+    "license": "MIT",
+    "license_url": "https://github.com/mayerwin/Escalier-Oh-Hell-Score-Keeper/blob/1776046f4e94cb9a8bfdccfb1b78baf91e080221/LICENSE",
+    "scenes": [
+      "game-ui",
+      "mobile"
+    ],
+    "tags": [
+      "聚会",
+      "桌游",
+      "多人",
+      "计分",
+      "记分",
+      "离线",
+      "存档",
+      "H5",
+      "PWA"
+    ],
+    "use": "手机传给下一人前，让主持人看见本轮得分是否存好。写入失败时持续提示，保留当前分数供重试。",
+    "limits": "研究存档处理。浏览器存储与多标签页冲突逻辑须适配宿主，内嵌页的离线能力需另测。",
+    "checked": "2026-12-27",
+    "evidence": "只读提交 1776046f 的 store.js 和许可。commit 会同步记录、尝试保存再重绘。persistGame 区分版本冲突、容量不足和一般失败。未运行。",
+    "priority": true
+  },
+  {
+    "id": "G02",
+    "name": "Score Tracker · 回合计时",
+    "url": "https://github.com/weclaw1/score-tracker/blob/c4d51b1c46e9634aa8e643a4107d5d08337a626e/src/timer.rs#L12-L60",
+    "repo": "https://github.com/weclaw1/score-tracker",
+    "license": "MIT",
+    "license_url": "https://github.com/weclaw1/score-tracker/blob/c4d51b1c46e9634aa8e643a4107d5d08337a626e/LICENSE",
+    "scenes": [
+      "game-ui"
+    ],
+    "tags": [
+      "聚会",
+      "桌游",
+      "多人",
+      "计时器",
+      "倒计时",
+      "暂停",
+      "计分",
+      "换人"
+    ],
+    "use": "猜词或轮流答题时，运行中突出暂停，暂停后提供继续和重置。到时先锁定本轮结果，再交接手机。",
+    "limits": "Rust 和 GTK 应用。源码在倒计时结束后回到停止态，结算页和后台恢复需另行设计。",
+    "checked": "2026-12-27",
+    "evidence": "只读 1.0.1 的 Cargo.toml、timer.rs 与许可。暂停保留已用时，重置只在暂停态生效。另见同文件第 153–185 行的按键分支。未运行。",
+    "priority": true
+  },
+  {
+    "id": "G03",
+    "name": "PixiJS UI · FancyButton",
+    "url": "https://github.com/pixijs/ui/blob/ea0b66672e59abf1d087edcd0bbcdcbea28501fc/src/FancyButton.ts#L316-L365",
+    "repo": "https://github.com/pixijs/ui",
+    "license": "MIT",
+    "license_url": "https://github.com/pixijs/ui/blob/ea0b66672e59abf1d087edcd0bbcdcbea28501fc/LICENSE",
+    "scenes": [
+      "game-ui"
+    ],
+    "tags": [
+      "H5",
+      "PixiJS",
+      "画布",
+      "游戏按钮",
+      "按下",
+      "禁用",
+      "反馈"
+    ],
+    "use": "给答题、加分等按钮区分默认、按下和禁用状态。测试连续点击是否重复计分，触屏反馈不依赖悬停。",
+    "limits": "面向已使用 PixiJS 的画布项目，依赖 pixi.js ^8.6.2。另测键盘和读屏操作，示例纹理需单独核权。",
+    "checked": "2026-12-27",
+    "evidence": "只读 2.4.1 的包清单、FancyButton.ts 和许可。enabled 同时更新事件开关与状态，setState 切换视图并更新锚点。未运行或播放动效。"
+  },
+  {
+    "id": "G04",
+    "name": "Godot Mobile Controls · 触屏摇杆",
+    "url": "https://github.com/HubbleCommand/mobile_controls/blob/614b7c944f49f964df837e4ef894be584c23ce64/addons/mobile_controls/components/virtual_joystick.gd#L116-L149",
+    "repo": "https://github.com/HubbleCommand/mobile_controls",
+    "license": "MIT",
+    "license_url": "https://github.com/HubbleCommand/mobile_controls/blob/614b7c944f49f964df837e4ef894be584c23ce64/LICENSE",
+    "scenes": [
+      "game-ui",
+      "mobile"
+    ],
+    "tags": [
+      "Godot",
+      "移动游戏",
+      "触控",
+      "摇杆",
+      "多指",
+      "拖拽"
+    ],
+    "use": "左手移动、右手按技能时，逐一测试拖出感应区、另一指先松开和摇杆回中。",
+    "limits": "Godot 4.x 插件。另一触点松开时会重置跟踪索引，多指冲突须真机检查。示例纹理另有来源，未核使用权。",
+    "checked": "2026-12-27",
+    "evidence": "只读插件 0.1 的 README、plugin.cfg、摇杆输入函数与许可。拖动分支比较触点索引并按 track_outside 处理越界。未试运行。"
+  },
+  {
+    "id": "G05",
+    "name": "boardgame.io · 回合规则",
+    "url": "https://github.com/boardgameio/boardgame.io/blob/47adef2b46e375999931209ba7b41e9654c506e1/src/core/reducer.ts#L622-L667",
+    "repo": "https://github.com/boardgameio/boardgame.io",
+    "license": "MIT",
+    "license_url": "https://github.com/boardgameio/boardgame.io/blob/47adef2b46e375999931209ba7b41e9654c506e1/LICENSE",
+    "scenes": [
+      "game-engine"
+    ],
+    "tags": [
+      "桌游",
+      "聚会",
+      "回合制",
+      "状态管理",
+      "撤销",
+      "误触",
+      "计分",
+      "JavaScript"
+    ],
+    "use": "主持人误记分时，标明将撤销谁的哪次操作。历史为空或当前回合无法撤销时，明确给出原因。",
+    "limits": "负责回合和状态，界面需另做。单机聚会可只采用撤销判定思路，联机权限与并发冲突需另外测试。",
+    "checked": "2026-12-27",
+    "evidence": "只读 0.50.2 的包清单、Client 文档、reducer.ts 和许可。UNDO 检查全局开关、历史长度、传入的玩家身份和动作可撤销性。未联机或运行。",
+    "priority": true
+  },
+  {
+    "id": "G06",
+    "name": "Phaser · H5 场景管理",
+    "url": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/src/scene/Systems.js#L410-L540",
+    "repo": "https://github.com/phaserjs/phaser",
+    "license": "MIT",
+    "license_url": "https://github.com/phaserjs/phaser/blob/f23171b8caf432b53c2600fe4bfdb40a608ea08e/LICENSE.md",
+    "scenes": [
+      "game-engine"
+    ],
+    "tags": [
+      "H5",
+      "HTML5",
+      "2D",
+      "移动游戏",
+      "场景",
+      "暂停",
+      "休眠",
+      "渲染",
+      "JavaScript"
+    ],
+    "use": "暂停菜单需要保留背景画面时评估 pause。切换到不再展示对局的页面时评估 sleep。测试返回后是否重复结算。",
+    "limits": "适合依赖场景更新的 2D 游戏。场景暂停不保证外部计时器同步停止，嵌入宿主的包体和渲染兼容性要实测。",
+    "checked": "2026-12-27",
+    "evidence": "只读 4.3.0 的包清单、场景系统源码和许可。pause 停止场景更新但保留渲染，sleep 同时暂停更新和渲染，分别对应 resume、wake。未运行。",
+    "priority": true
+  },
+  {
+    "id": "G07",
+    "name": "Godot Engine · Control 节点",
+    "url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/doc/classes/Control.xml#L4-L17",
+    "repo": "https://github.com/godotengine/godot",
+    "license": "MIT",
+    "license_url": "https://github.com/godotengine/godot/blob/6b1d9928daae3867beddb1110a99468b4b09cf34/LICENSE.txt",
+    "scenes": [
+      "game-engine"
+    ],
+    "tags": [
+      "Godot",
+      "移动游戏",
+      "HUD",
+      "自适应",
+      "布局",
+      "焦点",
+      "输入",
+      "菜单"
+    ],
+    "use": "横竖屏切换后让分数贴住可见区域。装饰图标允许点击下方按钮，暂停菜单接收输入，关闭后恢复原焦点。",
+    "limits": "适用于 Godot 项目。另测安全区、手柄导航和底层游戏输入是否被拦截。引擎第三方依赖与游戏资产需分别核对。",
+    "checked": "2026-12-27",
+    "evidence": "只读 4.8-stable 的版本、Control 类文档和引擎许可。文档说明相对锚点、_gui_input、accept_event、焦点与 mouse_filter。未运行场景。"
+  },
+  {
+    "id": "G08",
+    "name": "Flame · Flutter 游戏浮层",
+    "url": "https://github.com/flame-engine/flame/blob/03ca24704cdbeb6f81141f1a676e849aeea65d14/doc/flame/overlays.md#L13-L57",
+    "repo": "https://github.com/flame-engine/flame",
+    "license": "MIT",
+    "license_url": "https://github.com/flame-engine/flame/blob/03ca24704cdbeb6f81141f1a676e849aeea65d14/LICENSE",
+    "scenes": [
+      "game-engine"
+    ],
+    "tags": [
+      "Flutter",
+      "移动游戏",
+      "HUD",
+      "浮层",
+      "暂停",
+      "菜单",
+      "结算"
+    ],
+    "use": "将分数、暂停和结算放入不同 Flutter 浮层。测试打开暂停时对局是否停止，恢复后菜单是否仍挡住触控。",
+    "limits": "适用于 Flutter 项目。此版要求 Flutter 3.41.0 或更高版本。浮层顺序、游戏循环暂停和触控拦截须分别验证。",
+    "checked": "2026-12-27",
+    "evidence": "只读 1.38.2 的 pubspec、Overlays 文档、game.dart 与许可。overlayBuilderMap 关联标识与组件，游戏循环另有 pauseEngine 和 resumeEngine。未运行。"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "K01",
+    "name": "Godot 文档 · 键盘与手柄导航",
+    "url": "https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/tutorials/ui/gui_navigation.rst#L27-L81",
+    "repo": "https://github.com/godotengine/godot-docs",
+    "license": "CC BY 3.0",
+    "license_url": "https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/LICENSE.txt",
+    "scenes": [
+      "game-ui",
+      "game-engine"
+    ],
+    "tags": [
+      "Godot",
+      "暂停菜单",
+      "手柄",
+      "十字键",
+      "键盘",
+      "焦点",
+      "方向键",
+      "无障碍"
+    ],
+    "use": "为菜单指定初始焦点，在多列布局中明确每个方向键会选中哪一项。关闭子菜单时优先回到打开它的按钮。",
+    "evidence": "查阅导航文档、README 第 47–52 行和许可。文档解释方向邻居、Tab 顺序、控件隐藏时可能失焦，以及如何用 grab_focus 设置初始焦点。未运行。",
+    "limits": "文档署名为 Juan Linietsky, Ariel Manzur and the Godot community。返回时选中哪一项取决于菜单层级，需用目标手柄验证。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "K02",
+    "name": "Godot 示例 · 自定义键位按钮",
+    "url": "https://github.com/godotengine/godot-demo-projects/blob/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e/gui/input_mapping/ActionRemapButton.gd#L13-L50",
+    "repo": "https://github.com/godotengine/godot-demo-projects",
+    "license": "MIT",
+    "license_url": "https://github.com/godotengine/godot-demo-projects/blob/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e/LICENSE.md",
+    "scenes": [
+      "game-ui",
+      "game-engine"
+    ],
+    "tags": [
+      "Godot",
+      "设置",
+      "改键",
+      "按键",
+      "键位绑定",
+      "快捷键",
+      "键盘",
+      "焦点"
+    ],
+    "use": "在原按钮内提示玩家输入新按键。改键完成后更新键名并恢复焦点，方便继续修改下一项。",
+    "evidence": "查阅示例说明、按钮脚本及仓库许可。按钮切换按键监听状态，跳过回车键，替换输入映射并调用保存函数。未运行。",
+    "limits": "该示例针对键盘，回车键留给菜单导航。取消、冲突确认、写入失败以及手柄绑定需要另行设计。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "K03",
+    "name": "PixiJS · 按钮外松开的事件处理",
+    "url": "https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/src/events/EventBoundary.ts#L952-L1025",
+    "repo": "https://github.com/pixijs/pixijs",
+    "license": "MIT",
+    "license_url": "https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/LICENSE",
+    "scenes": [
+      "game-ui",
+      "game-engine",
+      "mobile"
+    ],
+    "tags": [
+      "PixiJS",
+      "H5",
+      "技能按钮",
+      "触控",
+      "按住",
+      "拖出取消",
+      "松开",
+      "误触"
+    ],
+    "use": "按住技能时预览效果，移出按钮显示取消提示，在外部松开时清除预览。父容器要区分取消与普通点击。",
+    "evidence": "查阅 v8.6.2 的 EventBoundary.ts 和许可。mapPointerUp 按指针标识查找按下目标，在不同区域松开时分发 pointerupoutside，共同祖先仍可能接收点击。未运行。",
+    "limits": "该段代码只说明事件分发。画布外松开、系统打断、技能消耗和冷却逻辑都需要在实际设备上验证。",
+    "checked": "2026-12-27"
+  }
+]

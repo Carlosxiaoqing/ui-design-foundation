@@ -1,0 +1,76 @@
+[
+  {
+    "id": "M01",
+    "name": "Vant · CountDown 手动计时",
+    "url": "https://github.com/youzan/vant/blob/6deb2e944d956243729e56f895712a7f629ccf80/packages/vant/src/count-down/README.zh-CN.md#L94-L128",
+    "repo": "https://github.com/youzan/vant",
+    "license": "MIT",
+    "license_url": "https://github.com/youzan/vant/blob/6deb2e944d956243729e56f895712a7f629ccf80/LICENSE",
+    "scenes": [
+      "mobile",
+      "design-system"
+    ],
+    "tags": [
+      "触控",
+      "离线",
+      "H5",
+      "暂停",
+      "倒计时",
+      "恢复"
+    ],
+    "use": "明确区分开始、暂停和结束。到时提示用户，保留当前内容和后续操作。",
+    "evidence": "只读核对上游文档和许可，未运行上游项目。文档含手动开始示例，另见同文件 145、164、190–192 行的 auto-start、finish 与实例方法。",
+    "limits": "上游依赖 Vue。原生 H5 复用状态设计即可，定时器精度和退后台行为须另测。",
+    "checked": "2026-12-27",
+    "priority": true
+  },
+  {
+    "id": "M02",
+    "name": "Ant Design Mobile · Selector 分组选择",
+    "url": "https://github.com/ant-design/ant-design-mobile/blob/6b73acf340a02e1d0d94476c040e4f9007452dc0/src/components/selector/index.zh.md#L17-L35",
+    "repo": "https://github.com/ant-design/ant-design-mobile",
+    "license": "MIT",
+    "license_url": "https://github.com/ant-design/ant-design-mobile/blob/6b73acf340a02e1d0d94476c040e4f9007452dc0/LICENSE.txt",
+    "scenes": [
+      "mobile",
+      "design-system"
+    ],
+    "tags": [
+      "移动端",
+      "触控",
+      "单选",
+      "筛选",
+      "分组",
+      "H5"
+    ],
+    "use": "将常用筛选项平铺，显示当前选项和不可选原因。",
+    "evidence": "只读核对上游文档和许可，未运行上游项目。属性表列出 columns、multiple、showCheckMark 等选项。",
+    "limits": "参考选择行为。React 组件不直接导入离线原生页面，窄屏需另测。",
+    "checked": "2026-12-27",
+    "priority": true
+  },
+  {
+    "id": "M03",
+    "name": "Icebreakers · 一屏一题",
+    "url": "https://github.com/rendall/icebreakers/blob/9e5cb784fb26ff040d206a303241b68ca30a0e1a/README.md#L9-L21",
+    "repo": "https://github.com/rendall/icebreakers",
+    "license": "MIT",
+    "license_url": "https://github.com/rendall/icebreakers/blob/9e5cb784fb26ff040d206a303241b68ca30a0e1a/LICENSE",
+    "scenes": [
+      "mobile",
+      "game-ui"
+    ],
+    "tags": [
+      "移动端",
+      "单题",
+      "分页",
+      "问题卡",
+      "换题"
+    ],
+    "use": "每次展示一个问题，保留稳定的前后翻页入口，方便回看。",
+    "evidence": "只读核对上游文档和许可，未运行上游项目。README 说明换题按钮、浏览器后退和题库质量问题。第 76 行明确代码和问题的版权边界。",
+    "limits": "MIT 适用于代码，题目由各权利人持有。参考翻页逻辑，内容需独立准备。",
+    "checked": "2026-12-27",
+    "priority": true
+  }
+]

@@ -1,51 +1,50 @@
-# UI Design Foundation · UI 设计方案基石
+# UI Design Foundation
 
-这是供本人及获授权的云端 AI 使用的私有 UI 设计参考仓库。它把 100 个设计站点的原始索引转换为可按项目需求检索的知识，帮助 AI 理解产品功能、目标用户和使用场景，再推荐最合适的参考站点，形成能够指导开发的原创 UI 方案。
+给设计师、开发者和 AI 助手用的 UI/UX 设计知识库。按用户要完成的动作查找页面、组件和交互方案，每条案例都附有**建议做法、验收步骤和可追溯的参考依据**。
 
-## 从这里开始
+[按产品找案例](patterns/README.md) · [按平台](patterns/platforms.md) · [按组件](patterns/components.md) · [按交互](patterns/interactions.md) · [按视觉表现](patterns/styles.md) · [源码与原帖](patterns/sources.md) · [使用 Skill](SKILL.md)
 
-| 文件 | 用途 |
-| --- | --- |
-| [AI_HANDOFF.md](./AI_HANDOFF.md) | 后续 AI 的入口：需求分析、筛选步骤、证据规则、输出格式和可复制提示词 |
-| [UI_REFERENCE_GUIDE.md](./UI_REFERENCE_GUIDE.md) | 本次阅读原文后的能力总结：百站速查、项目路由、选型原则和组合示例 |
-| [100设计站-原始链接与能力索引-2026-12-06.md](./100设计站-原始链接与能力索引-2026-12-06.md) | 用户提供的完整原文，原样保留，包含站点 URL、已有笔记与历史验证状态 |
-| [AGENTS.md](./AGENTS.md) | 支持读取 AGENTS.md 的编码代理在本仓库内的工作约定 |
+## 从一个问题开始
 
-建议阅读顺序：`README.md → AI_HANDOFF.md → UI_REFERENCE_GUIDE.md → 原始索引中的候选条目`。需要全面复核或更新能力总结时，再完整读取原始索引。
+| 你在设计什么 | 可以先看 | 接着看 |
+|---|---|---|
+| 游戏设置 | [手柄返回菜单后焦点去哪](patterns/cards/game-menu-focus.md) | [修改键位遇到冲突怎么办](patterns/cards/game-key-rebinding.md) |
+| 触屏游戏 | [一边移动一边释放技能](patterns/cards/game-joystick-multitouch.md) | [按住预览，拖出取消](patterns/cards/game-skill-release.md) |
+| Web 办公审批 | [勾选本页还是全部结果](patterns/cards/paged-selection.md) | [关闭弹窗后如何继续处理下一行](patterns/cards/dialog-focus-return.md) |
+| 微信小程序 | [预约提交后等不到结果](patterns/cards/booking-submit.md) | [上传凭证时只重试失败项](patterns/cards/attachment-retry.md) |
+| 手机 App | [Android 外观跟随系统](patterns/cards/appearance-preference.md) | [iOS 邮件侧滑归档失败](patterns/cards/swipe-archive.md) |
+| 电商详情与购物车 | [加载中购买按钮移位](patterns/cards/stable-actions.md) | [购买数量超过库存](patterns/cards/cart-quantity.md) |
+| AI 助手 | [回看时消息流自动滚动](patterns/cards/chat-scroll.md) | [停止生成后接着编辑](patterns/cards/chat-stop.md) |
 
-## 希望得到的结果
+## 交给 AI 使用
 
-当用户说“我要开发一个给某类人使用的工具”时，AI 应先理解产品，再给出通常 3–5 个核心参考站点；说明每个站点适合研究什么、对应哪些页面和任务、为什么适合，以及访问限制。随后输出主推 UI 方向，必要时给出 1–2 个有实质区别的备选，并写清导航、页面结构、关键流程、视觉规则、组件状态和实现约束。
+把仓库链接和下面的需求一起发给能读取 GitHub 的 AI。也可以将整个仓库作为一个 Skill 目录使用，入口是 [SKILL.md](SKILL.md)。
 
-推荐的目标是解决当前产品的问题。普通后台应优先参考真实产品流程、组件规范和可用性；3D、影视、创意实验站只在产品确有表达需求时加入。
+> 请读 https://github.com/Carlosxiaoqing/ui-design-foundation 的 SKILL.md。我在做一个 Web 审批页，每页 20 条，筛选后有 236 条。用户想一次批准全部，部分记录可能失败。请从库中选出相关案例，给出界面文案、操作顺序、失败恢复、验收步骤和来源链接。
 
-## 后续如何交给云端 AI
+例如，操作栏先写「已选本页 20 条」，再提供「选择全部 236 条匹配记录」。若只有两条失败，重试入口应显示这两条的原因与范围。[查看完整推导和实现参考](patterns/cards/paged-selection.md)
 
-1. 在所用 AI 平台的 GitHub 连接或代码工作区中，授予它对 `Carlosxiaoqing/ui-design-foundation` 的读取权限。
-2. 将仓库地址交给 AI，并要求先读取 `AI_HANDOFF.md`。私有仓库链接本身不授予访问权限；连接方式和可见范围取决于平台。
-3. 提供项目描述。可以直接使用下方提示词，也可以采用交接文档中的完整模板。
+## 查设计规范和开源实现
 
-```text
-请读取私有仓库 Carlosxiaoqing/ui-design-foundation，先按 AI_HANDOFF.md 理解项目，
-再参考 UI_REFERENCE_GUIDE.md 和原始索引选择站点。
-我要做：［功能］；用户：［人群］；平台：［Web/手机/桌面］；约束：［工期/预算/技术栈］。
-请给出 3–5 个最相关参考站点及理由，并形成适合这个项目的 UI 方案。
-请区分已有笔记、本轮实际核验与设计推断，不要虚构已访问案例。
+| 方向 | 资料覆盖 |
+|---|---|
+| [网站](scenes/web/README.md) · [办公后台](scenes/dashboard/README.md) · [AI 对话](scenes/ai/README.md) | 内容层级、工作台、表格筛选、对话输入与输出 |
+| [移动端](scenes/mobile/README.md) · [微信小程序](scenes/miniapp/README.md) | 原生设置、触控手势、表单、上传反馈 |
+| [游戏界面](scenes/game-ui/README.md) · [游戏引擎](scenes/game-engine/README.md) | HUD、按键、菜单、计时和暂停恢复 |
+| [设计系统](scenes/design-system/README.md) · [动效](scenes/motion/README.md) | 控件语义、主题、字体、输入反馈和无障碍 |
+| [图形](scenes/graphics/README.md) · [品牌](scenes/brand/README.md) | 渲染、材质、视觉方向与品牌表达 |
+
+## 本地检索
+
+在仓库根目录使用 Python 3.10 或更高版本，以下命令均可离线运行，仅依赖标准库。
+
+```sh
+python3 scripts/catalog.py pattern --platform web --product office 跨页
+python3 scripts/catalog.py pattern --component 按钮 --interaction 取消
+python3 scripts/catalog.py pattern --platform miniapp 预约 --json
+python3 scripts/catalog.py find --scene game-ui 手柄
 ```
 
-如果 AI 读取失败，应先报告无法访问的文件；可由用户提供所需 Markdown，继续离线分析。仓库不会自动向所有 AI 开放，也不会自动训练模型或保证跨会话记忆。
+`pattern` 返回设计案例，`find` 返回参考来源。`--json` 可让 AI 同时读取案例依据、核对日期与适用范围。
 
-## 信息来源与当前边界
-
-- 初始化日期：2026-12-06，Asia/Shanghai。
-- 名单来源按用户原文记载：[Eian（@EianLu）《100 个提升审美的设计网站大赏》](https://x.com/EianLu/status/2121219503988113557)。本次未独立核验该原帖。
-- 本次完成的是原文阅读、能力整理和交接流程设计，**没有逐站访问、观看全部案例或重新核验 100 站**。
-- 原文历史状态为：13 站标注“已掌握”、82 站待验证、5 站当时付费主库不可访问。这些是来源文档的记录，不是本次 AI 的新验证结论，也不表示永久可访问或永久不可访问。
-- 原文中的 `/workspace/ui-foundation/...`、`kb/coverage.md` 和相关总清单属于旧环境背景，本仓库未收到这些文件。新总结与交接指南不依赖它们才能工作。
-- 参考来源的素材、代码、字体、截图和商标各有权利边界；公开可读不等于可复制使用。原文关于价格、许可、平台新特性和访问情况的陈述，实际采用前须回到官方来源核对。
-
-## 维护方式
-
-保留原始索引作为来源快照。新增核验记录请放入 `research/`，注明站点编号、日期、精确 URL、实际看到了什么和未看到什么；新增项目方案可放入 `projects/<项目名>/`。这两个目录按需创建。更新总结时保留证据出处，不把一次局部访问升级为“整站掌握”。
-
-仓库未添加覆盖所有内容的开源许可证；第三方内容权利不因放入私有仓库而转移。
+[如何添加设计条目](catalog/README.md) · [初始资料索引与出处](archive/README.md)

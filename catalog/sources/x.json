@@ -1,0 +1,80 @@
+[
+  {
+    "id": "X01",
+    "name": "Emil Kowalski · Vaul 1.0",
+    "url": "https://x.com/emilkowalski/status/1839340372327305536",
+    "scenes": [
+      "mobile",
+      "motion"
+    ],
+    "tags": [
+      "X",
+      "抽屉",
+      "React",
+      "Vaul"
+    ],
+    "use": "从作者发布记录追溯移动端抽屉的实现。",
+    "evidence": "作者介绍 React 抽屉组件 Vaul 1.0 及配套文档。",
+    "limits": "仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "X02",
+    "name": "Emil Kowalski · 按钮按压反馈",
+    "url": "https://x.com/emilkowalski/status/1952354760637505541",
+    "scenes": [
+      "motion",
+      "design-system"
+    ],
+    "tags": [
+      "X",
+      "按压",
+      "动效",
+      "按钮"
+    ],
+    "use": "在触控按钮上比较轻微缩小和静态变色的辨识度。",
+    "evidence": "作者建议在按下时做轻微缩放，并给出一组试验参数。具体数值属于个人建议。",
+    "limits": "仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "X03",
+    "name": "歸藏 · AI 对话组件选型",
+    "url": "https://x.com/op7418/status/2018877411904077913",
+    "scenes": [
+      "ai"
+    ],
+    "tags": [
+      "X",
+      "AI",
+      "对话",
+      "输入框",
+      "消息",
+      "AI-Elements"
+    ],
+    "use": "先按输入、消息、会话定位组件，再查对应状态的处理方法。",
+    "evidence": "作者介绍基于 shadcn/ui 的 AI Elements，提及对话和消息组件及 Skill。",
+    "limits": "仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "X04",
+    "name": "Emil Kowalski · 慢网布局检查",
+    "url": "https://x.com/emilkowalski/status/2127799873571336547",
+    "scenes": [
+      "web",
+      "mobile"
+    ],
+    "tags": [
+      "X",
+      "固定操作区",
+      "按钮",
+      "慢网",
+      "布局偏移"
+    ],
+    "use": "在窄屏和宽屏分别模拟慢网，记录资源抵达后按钮是否发生位移。",
+    "evidence": "原帖可见片段提到禁用缓存和限制网速，观察字体、图片和数据到达时的布局变化。",
+    "limits": "仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。",
+    "checked": "2026-12-27"
+  }
+]

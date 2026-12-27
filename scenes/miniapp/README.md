@@ -1,0 +1,29 @@
+# 微信小程序
+
+[首页](../../README.md) · [平台索引](../../patterns/platforms.md) · [移动 App 与 H5](../mobile/README.md)
+
+按一次触摸会触发什么来检查页面。表单提交、上传进度和交易结果分别记录状态，用户切换页面后仍能确认上一步是否完成。
+
+| 任务 | 优先参考 | 真机验证 |
+|---|---|---|
+| 提交预约 | A01 | 弱网下连点两次，检查触摸事件与提交请求各发生几次 |
+| 修改数量 | A02 | 在上下限反复加减，切换到键盘输入并清空 |
+| 上传凭证 | A05 | 切后台后恢复，检查失败项是否可单独重试 |
+
+<!-- catalog: 自动生成，编辑对应来源后运行 build -->
+
+## 相关设计案例
+
+- [预约提交时防止重复操作](../../patterns/cards/booking-submit.md)
+- [购物车数量触及库存上限](../../patterns/cards/cart-quantity.md)
+- [上传多张凭证时只重试失败项](../../patterns/cards/attachment-retry.md)
+
+## 可查来源
+
+点名称打开原文，点编号查看记录。日期对应本条核对范围。历史状态见[初始资料](../../archive/README.md)。
+
+| 编号 | 来源与标签 | 可以研究的任务 | 边界和证据 |
+|---|---|---|---|
+| [A01](../../catalog/sources/app.json) | [Vant Weapp · 提交按钮](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/button/README.md#L133-L166>) · [仓库](<https://github.com/youzan/vant-weapp>) · [MIT](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE>)<br>微信小程序 · 表单 · 预约 · 提交按钮 · 加载 · 防重复提交 · 重试 | 在请求发出后显示操作进度，避免一次预约触发多次提交。 | 2026-12-27 局部复核<br>只核对文档与许可。组件的点击限制只作用于对应事件，服务端仍需处理重复请求。 |
+| [A02](../../catalog/sources/app.json) | [TDesign MiniProgram · 数量步进器](<https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/packages/components/stepper/stepper.ts#L41-L160>) · [仓库](<https://github.com/Tencent/tdesign-miniprogram>) · [MIT](<https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/LICENSE>)<br>微信小程序 · 电商 · 购物车 · 步进器 · 库存 · 边界反馈 · 失焦校验 | 点加减按钮时立即限制数量，手动输入时等用户离开输入框再校验。 | 2026-12-27 局部复核<br>只核对源码与许可。库存变化、限购原因与结算更新由业务层处理。 |
+| [A05](../../catalog/sources/app.json) | [Vant Weapp · 多文件上传](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/uploader/README.md#L109-L138>) · [仓库](<https://github.com/youzan/vant-weapp>) · [MIT](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE>)<br>微信小程序 · 上传 · 附件 · 缩略图 · 进度 · 失败重试 · 售后 | 给每个附件独立显示上传状态，让用户只处理失败项。 | 2026-12-27 局部复核<br>只核对文档与许可。实际传输、单项重试和服务端去重由接入方实现。 |

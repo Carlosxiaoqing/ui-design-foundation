@@ -1,0 +1,128 @@
+[
+  {
+    "id": "A01",
+    "name": "Vant Weapp · 提交按钮",
+    "url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/button/README.md#L133-L166",
+    "repo": "https://github.com/youzan/vant-weapp",
+    "license": "MIT",
+    "license_url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE",
+    "scenes": [
+      "miniapp",
+      "design-system"
+    ],
+    "tags": [
+      "微信小程序",
+      "表单",
+      "预约",
+      "提交按钮",
+      "加载",
+      "防重复提交",
+      "重试"
+    ],
+    "use": "在请求发出后显示操作进度，避免一次预约触发多次提交。",
+    "evidence": "按钮文档列出 loading 和 loading-text。加载或禁用时组件的 bind:click 不触发，禁用时原生 tap 仍可触发。",
+    "limits": "只核对文档与许可。组件的点击限制只作用于对应事件，服务端仍需处理重复请求。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "A02",
+    "name": "TDesign MiniProgram · 数量步进器",
+    "url": "https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/packages/components/stepper/stepper.ts#L41-L160",
+    "repo": "https://github.com/Tencent/tdesign-miniprogram",
+    "license": "MIT",
+    "license_url": "https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/LICENSE",
+    "scenes": [
+      "miniapp",
+      "design-system"
+    ],
+    "tags": [
+      "微信小程序",
+      "电商",
+      "购物车",
+      "步进器",
+      "库存",
+      "边界反馈",
+      "失焦校验"
+    ],
+    "use": "点加减按钮时立即限制数量，手动输入时等用户离开输入框再校验。",
+    "evidence": "Stepper 源码按最小值和最大值判断能否加减，在上限继续加或在下限继续减时触发 overlimit。手输时先过滤字符，失焦时再将数值限制在范围内。",
+    "limits": "只核对源码与许可。库存变化、限购原因与结算更新由业务层处理。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "A03",
+    "name": "Now in Android · 外观设置",
+    "url": "https://github.com/android/nowinandroid/blob/2982e63cb691ad49cd009aab43dc206fee6699c2/feature/settings/impl/src/main/kotlin/com/google/samples/apps/nowinandroid/feature/settings/impl/SettingsDialog.kt#L196-L249",
+    "repo": "https://github.com/android/nowinandroid",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/android/nowinandroid/blob/2982e63cb691ad49cd009aab43dc206fee6699c2/LICENSE",
+    "scenes": [
+      "mobile",
+      "design-system"
+    ],
+    "tags": [
+      "Android",
+      "App",
+      "设置",
+      "主题",
+      "深色模式",
+      "跟随系统",
+      "单选按钮"
+    ],
+    "use": "在一个单选组中展示跟随系统、浅色和深色，点整行即可更改偏好。",
+    "evidence": "设置弹窗以三个独立枚举值表示外观偏好。整行使用 selectable 和 RadioButton 角色，行内单选图标不另设点击回调。",
+    "limits": "只核对 Compose 设置界面源码与许可。偏好的持久化、切换效果和读屏行为需单独验证。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "A04",
+    "name": "SwipeCellKit · 列表侧滑操作",
+    "url": "https://github.com/SwipeCellKit/SwipeCellKit/blob/6d632bdf1b7309505566b0248a00f61b67415a37/README.md#L218-L243",
+    "repo": "https://github.com/SwipeCellKit/SwipeCellKit",
+    "license": "MIT",
+    "license_url": "https://github.com/SwipeCellKit/SwipeCellKit/blob/6d632bdf1b7309505566b0248a00f61b67415a37/LICENSE",
+    "scenes": [
+      "mobile"
+    ],
+    "tags": [
+      "iOS",
+      "App",
+      "邮件",
+      "列表",
+      "左滑",
+      "归档",
+      "删除",
+      "手势",
+      "错误恢复"
+    ],
+    "use": "按操作结果决定移除还是复原列表行，给异步操作留下失败恢复路径。",
+    "evidence": "README 区分自动删除和手动完成操作。使用 fill 时，可在后续交互结束后决定删除或还原单元格。",
+    "limits": "只核对文档与许可。适用于 UIKit 的交互参考，未在真机验证手势和动画。",
+    "checked": "2026-12-27"
+  },
+  {
+    "id": "A05",
+    "name": "Vant Weapp · 多文件上传",
+    "url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/uploader/README.md#L109-L138",
+    "repo": "https://github.com/youzan/vant-weapp",
+    "license": "MIT",
+    "license_url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE",
+    "scenes": [
+      "miniapp",
+      "design-system"
+    ],
+    "tags": [
+      "微信小程序",
+      "上传",
+      "附件",
+      "缩略图",
+      "进度",
+      "失败重试",
+      "售后"
+    ],
+    "use": "给每个附件独立显示上传状态，让用户只处理失败项。",
+    "evidence": "上传文档为列表中的每个文件分别设置 status 和 message，区分上传中、失败、已完成。",
+    "limits": "只核对文档与许可。实际传输、单项重试和服务端去重由接入方实现。",
+    "checked": "2026-12-27"
+  }
+]

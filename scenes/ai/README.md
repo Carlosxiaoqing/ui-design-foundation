@@ -14,6 +14,7 @@
 
 - [AI 回复持续生成时保留用户的阅读位置](../../patterns/cards/chat-scroll.md)
 - [发送后可以停止生成并继续编辑](../../patterns/cards/chat-stop.md)
+- [用回车确认拼音时避免误发消息](../../patterns/cards/chat-ime-enter.md)
 
 ## 可查来源
 
@@ -22,5 +23,7 @@
 | 编号 | 来源与标签 | 可以研究的任务 | 边界和证据 |
 |---|---|---|---|
 | [C01](../../catalog/sources/conversation.json) | [AI Elements · 会话滚动](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/conversation.tsx#L74-L101>) · [仓库](<https://github.com/vercel/ai-elements>) · [Apache-2.0](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE>)<br>AI · 对话 · 聊天 · 滚动 · 新消息 · 阅读位置 | 用户回看上文时提供回到底部的入口，到达最新消息后隐藏。 | 2026-12-27 局部复核<br>只读此版源码与许可。上滑中断跟随、流式输出和图片加载的组合需要实测。 |
-| [C02](../../catalog/sources/conversation.json) | [AI Elements · 发送与停止](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/prompt-input.tsx#L1211-L1263>) · [仓库](<https://github.com/vercel/ai-elements>) · [Apache-2.0](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE>)<br>AI · 输入框 · 发送按钮 · 停止生成 · 流式输出 | 将等待首字、持续输出和可再次发送区分开，明确停止动作的作用对象。 | 2026-12-27 局部复核<br>只读此版源码与许可。中止请求、保留已生成文字和恢复输入由应用实现。 |
+| [C02](../../catalog/sources/conversation.json) | [AI Elements · 发送与停止](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/prompt-input.tsx#L1211-L1263>) · [仓库](<https://github.com/vercel/ai-elements>) · [Apache-2.0](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE>)<br>AI · 输入框 · 发送按钮 · 停止生成 · 流式输出 | 将等待首字、持续输出和可再次发送区分开，明确停止动作的作用对象。 | 2026-12-28 局部复核 · [记录](../../research/reviews/2026-12-28-prompt-input.json)<br>只核对源码与许可。停止按钮的点击处理无法单独保证回车也被拦截。需另测表单提交、真实输入法事件顺序和中止后的草稿。 |
+| [C03](../../catalog/sources/conversation.json) | [Pi Roam IME Fix · 拼音上屏时保留草稿](<https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-ime-fix/guard.ts#L1-L14>) · [仓库](<https://github.com/xingkaixin/pi-roam-plugins>) · [MIT](<https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/LICENSE>)<br>输入法 · 拼音 · 回车 · 误发送 · WebKit | 区分确认输入与发送消息，让输入法完成上屏。 | 2026-12-28 局部复核<br>只读源码、说明与许可。判断依赖特定页面结构和旧键码。作者说明 Mac 客户端已验证，Safari 安装后效果仍待确认。 |
 | [X03](../../catalog/sources/x.json) | [歸藏 · AI 对话组件选型](<https://x.com/op7418/status/2018877411904077913>)<br>X · AI · 对话 · 输入框 · 消息 · AI-Elements | 先按输入、消息、会话定位组件，再查对应状态的处理方法。 | 2026-12-27 局部复核<br>仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。 |
+| [X05](../../catalog/sources/x.json) | [XingKaiXin · Pi Roam 回车误发](<https://x.com/xingkaixin/status/2135223580866801905>)<br>X · 输入法 · 拼音 · 回车 · 误发送 | 把中文拼音回车上屏列入消息输入框的回归检查。 | 2026-12-28 局部复核<br>原帖描述了问题和修复目标，未展示各浏览器修复后的测试结果。 |

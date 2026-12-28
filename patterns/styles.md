@@ -10,6 +10,6 @@
 | 微动效 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
 | 浅色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 深色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
-| 焦点描边 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
+| 焦点描边 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 状态标签 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
-| 静态反馈 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
+| 静态反馈 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |

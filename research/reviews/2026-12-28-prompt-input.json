@@ -1,0 +1,9 @@
+[
+  {
+    "id": "C02",
+    "checked": "2026-12-28",
+    "url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/prompt-input.tsx#L967-L995",
+    "evidence": "第 967–995 行先调用外部按键处理，再跳过组词中的回车和 Shift+Enter。普通回车会请求提交，找到的提交按钮已禁用时则跳过。第 1226–1256 行在等待或生成中将按钮标为停止，传入 onStop 才改为普通按钮并拦截点击。",
+    "limits": "只核对源码与许可。停止按钮的点击处理无法单独保证回车也被拦截。需另测表单提交、真实输入法事件顺序和中止后的草稿。"
+  }
+]

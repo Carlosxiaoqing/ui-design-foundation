@@ -10,12 +10,14 @@
 |---|---|---|
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | AI 助手 · 社交通讯 |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | AI 助手 · 效率工具 |
+| 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | AI 助手 · 社交通讯 |
 | 暂停游戏 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) | 游戏 |
 | 预览技能 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) | 游戏 |
 | 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | 游戏 |
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | 电商与服务 · 效率工具 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | 效率工具 · 电商与服务 · 办公协作 |
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | 电商与服务 · 内容阅读 |
+| 浏览详情 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) | 电商与服务 · 内容阅读 |
 | 批量审批 | [批量审批时，明确全选的范围](cards/paged-selection.md) | 办公协作 · 电商与服务 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | 办公协作 · 电商与服务 · 效率工具 |
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | 办公协作 · 效率工具 · AI 助手 |

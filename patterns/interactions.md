@@ -10,7 +10,7 @@
 | 下拉关闭 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
 | 中断 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
 | 保存失败 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
-| 减少动态效果 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
+| 减少动态效果 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
 | 切换主题 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 加载反馈 | [预约提交时防止重复操作](cards/booking-submit.md) |
 | 取消 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
@@ -26,8 +26,8 @@
 | 异步反馈 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) |
 | 弱网加载 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 弹层 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
-| 快捷键 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
-| 悬停 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
+| 快捷键 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
+| 悬停 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 手动激活 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 手动输入 | [购物车数量触及库存上限](cards/cart-quantity.md) |
 | 手势取消 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) · [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
@@ -43,7 +43,7 @@
 | 整行点击 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 方向键 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) |
 | 方向键导航 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
-| 暂停恢复 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
+| 暂停恢复 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
 | 暂停计时 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 松开确认 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
 | 流式输出 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) · [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
@@ -64,11 +64,11 @@
 | 部分失败重试 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
 | 重复点击 | [预约提交时防止重复操作](cards/booking-submit.md) |
 | 重试 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
-| 键盘导航 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
+| 键盘导航 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 键盘激活 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
-| 键盘焦点 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
-| 键盘输入 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
+| 键盘焦点 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
+| 键盘输入 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
 | 阅读位置恢复 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
-| 防误触 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
+| 防误触 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 防连点 | [预约提交时防止重复操作](cards/booking-submit.md) |
 | 防重复提交 | [预约提交时防止重复操作](cards/booking-submit.md) |

@@ -108,5 +108,49 @@
     "evidence": "说明打开时焦点进入对话框，关闭后通常回到入口，并说明入口消失或后续流程需要其他落点的情况。",
     "limits": "只读模式说明。初始位置应结合内容长度、风险和用户下一步动作。",
     "checked": "2026-12-27"
+  },
+  {
+    "id": "I06",
+    "name": "W3C APG · 轮播的播放控制与焦点",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/",
+    "scenes": [
+      "design-system",
+      "web",
+      "motion"
+    ],
+    "tags": [
+      "轮播",
+      "无障碍",
+      "键盘焦点",
+      "自动播放",
+      "暂停"
+    ],
+    "use": "让键盘用户先找到播放开关，读完当前内容再决定何时继续。",
+    "evidence": "指南要求播放开关排在轮播区的首个 Tab 位置。悬停时暂停，键盘焦点进入后停止，须主动开启才恢复。操作上一张或下一张时焦点留在按钮上。",
+    "limits": "核对模式说明，未测试具体产品的焦点顺序或读屏播报。",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "I07",
+    "name": "Splide · 临时暂停与手动停止",
+    "url": "https://github.com/Splidejs/splide/blob/d7e1f08e6b4f4b02a7c6ccbfbeb2d569d85715e6/src/js/components/Autoplay/Autoplay.ts#L76-L147",
+    "scenes": [
+      "web",
+      "motion"
+    ],
+    "tags": [
+      "轮播",
+      "自动播放",
+      "悬停",
+      "焦点",
+      "暂停恢复"
+    ],
+    "use": "分别记录指针悬停、焦点位置与用户的停止选择，防止移出后覆盖手动停止。",
+    "evidence": "启用相应选项后，悬停和焦点事件触发临时暂停。点击开关停止后，自动切换逻辑跳过恢复，按钮的可访问名称随之更新。",
+    "limits": "只读源码与许可。仅因聚焦暂停时，失焦且指针在外可自动恢复。若按 APG 要求等待用户重启，需另行处理焦点进入。",
+    "checked": "2026-12-28",
+    "repo": "https://github.com/Splidejs/splide",
+    "license": "MIT",
+    "license_url": "https://github.com/Splidejs/splide/blob/d7e1f08e6b4f4b02a7c6ccbfbeb2d569d85715e6/LICENSE"
   }
 ]

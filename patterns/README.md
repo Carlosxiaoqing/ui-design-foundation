@@ -27,6 +27,7 @@
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | Web 网页 · 移动 H5 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | Web 网页 · 移动 H5 |
+| 浏览详情 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) | Web 网页 |
 | 批量审批 | [批量审批时，明确全选的范围](cards/paged-selection.md) | Web 网页 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
@@ -47,6 +48,7 @@
 |---|---|---|
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | Web 网页 · 移动 H5 |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
+| 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | Web 网页 |
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | Web 网页 |
 
 ## 效率工具
@@ -69,6 +71,7 @@
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | Android App |
 | 收件箱 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) | iOS App |
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | Web 网页 · 移动 H5 |
+| 浏览详情 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) | Web 网页 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
 
 ## 金融与报表
@@ -82,3 +85,4 @@
 | 任务 | 设计案例 | 平台 |
 |---|---|---|
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | Web 网页 · 移动 H5 |
+| 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | Web 网页 |

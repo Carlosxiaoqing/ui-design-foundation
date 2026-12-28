@@ -45,5 +45,28 @@
     "repo": "https://github.com/vercel/ai-elements",
     "license": "Apache-2.0",
     "license_url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE"
+  },
+  {
+    "id": "C03",
+    "name": "Pi Roam IME Fix · 拼音上屏时保留草稿",
+    "url": "https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-ime-fix/guard.ts#L1-L14",
+    "scenes": [
+      "ai",
+      "web"
+    ],
+    "tags": [
+      "输入法",
+      "拼音",
+      "回车",
+      "误发送",
+      "WebKit"
+    ],
+    "use": "区分确认输入与发送消息，让输入法完成上屏。",
+    "evidence": "插件仅在消息输入区拦截一种未带修饰键的回车。此时组词标记已清除，旧键码仍为 229。它阻止按键继续传播，保留默认输入行为。",
+    "limits": "只读源码、说明与许可。判断依赖特定页面结构和旧键码。作者说明 Mac 客户端已验证，Safari 安装后效果仍待确认。",
+    "checked": "2026-12-28",
+    "repo": "https://github.com/xingkaixin/pi-roam-plugins",
+    "license": "MIT",
+    "license_url": "https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/LICENSE"
   }
 ]

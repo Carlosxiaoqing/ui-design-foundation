@@ -20,14 +20,14 @@
 | 加载提示 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 单选按钮 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 单选组 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
-| 发送按钮 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
+| 发送按钮 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) |
 | 命令面板 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
-| 商品图片 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
+| 商品图片 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
 | 回到底部按钮 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 固定操作区 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 图标按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
 | 复选框 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
-| 对话输入框 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
+| 对话输入框 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) |
 | 底部抽屉 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
 | 弹窗 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 批量操作栏 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
@@ -37,7 +37,7 @@
 | 提交按钮 | [预约提交时防止重复操作](cards/booking-submit.md) |
 | 搜索框 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 撤销按钮 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
-| 操作按钮 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
+| 操作按钮 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 数字输入框 | [购物车数量触及库存上限](cards/cart-quantity.md) |
 | 数据表格 | [批量审批时，明确全选的范围](cards/paged-selection.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 文件上传器 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) |

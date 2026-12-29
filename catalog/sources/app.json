@@ -124,5 +124,29 @@
     "evidence": "上传文档为列表中的每个文件分别设置 status 和 message，区分上传中、失败、已完成。",
     "limits": "只核对文档与许可。实际传输、单项重试和服务端去重由接入方实现。",
     "checked": "2026-12-27"
+  },
+  {
+    "id": "A06",
+    "name": "Vant Weapp · 日历区间超限",
+    "url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/calendar/index.ts#L370-L430",
+    "repo": "https://github.com/youzan/vant-weapp",
+    "license": "MIT",
+    "license_url": "https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE",
+    "scenes": [
+      "miniapp",
+      "design-system"
+    ],
+    "tags": [
+      "微信小程序",
+      "日历",
+      "预约",
+      "日期区间",
+      "边界反馈",
+      "确认"
+    ],
+    "use": "区分日历中暂选的日期和业务表单已确认的日期。",
+    "evidence": "超限时触发 over-range。显示确认按钮时，组件把结束日提前到允许的最后一天并发出 select，点确认才发出 confirm。第 329–330 行在第二次点到更早日期时重设起点。",
+    "limits": "只核对源码与许可。隐藏确认按钮时，超限分支仍发出原区间的 select，随后直接返回。取消后还原旧值需由表单处理。",
+    "checked": "2026-12-29"
   }
 ]

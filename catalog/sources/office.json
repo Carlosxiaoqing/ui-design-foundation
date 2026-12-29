@@ -128,5 +128,100 @@
     "evidence": "只读核对 Toast 源码及许可。提示区监听焦点、指针和窗口状态，第 584–597 行在暂停时扣除已用时间，恢复时按剩余时间计时。未运行。",
     "limits": "暂停只改变提示的显示时长。服务端能否撤销与撤销时限由业务决定。",
     "checked": "2026-12-27"
+  },
+  {
+    "id": "W06",
+    "name": "Hello Pangea DnD · 键盘移动与取消",
+    "url": "https://github.com/hello-pangea/dnd/blob/28c47a7a0139a09b1bf0a77a010e7121c39246d4/src/view/use-sensor-marshal/sensors/use-keyboard-sensor.ts#L50-L78",
+    "repo": "https://github.com/hello-pangea/dnd",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/hello-pangea/dnd/blob/28c47a7a0139a09b1bf0a77a010e7121c39246d4/LICENSE",
+    "scenes": [
+      "web",
+      "dashboard",
+      "design-system"
+    ],
+    "tags": [
+      "列表",
+      "排序",
+      "拖动手柄",
+      "键盘导航",
+      "方向键",
+      "取消"
+    ],
+    "use": "把浏览列表和调整位置分开，让用户可以放弃本次移动。",
+    "evidence": "第 153–184 行检查空格键和可拖动目标，取得操作权后开始移动。移动中，上下方向键改变位置，空格放下，Esc 取消。",
+    "limits": "只核对源码与许可。按键处理不负责保存列表顺序，焦点恢复和实际快捷键冲突需在接入页面验证。",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "W07",
+    "name": "Hello Pangea DnD · 排序位置播报",
+    "url": "https://github.com/hello-pangea/dnd/blob/28c47a7a0139a09b1bf0a77a010e7121c39246d4/src/screen-reader-message-preset.ts#L76-L123",
+    "repo": "https://github.com/hello-pangea/dnd",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/hello-pangea/dnd/blob/28c47a7a0139a09b1bf0a77a010e7121c39246d4/LICENSE",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "无障碍",
+      "读屏",
+      "列表",
+      "排序",
+      "取消",
+      "状态提示"
+    ],
+    "use": "让读屏用户区分正在移动、已放下和已回到原位。",
+    "evidence": "第 23–44 行把索引换成从 1 开始的位置，同列表内提供原位和目标位。结束时按取消、有效落点或无效落点分别生成提示。",
+    "limits": "只核对默认英文提示与许可。文案不能证明读屏软件已播报，任务名、总数和本地化需另行处理。",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "W08",
+    "name": "Python Tool · 文件列表逐项上移和下移",
+    "url": "https://github.com/mcheiyue/python-tool/blob/32633fbbbaf425461cc5c997bf2d423b0214c77a/ui/widgets/drag_drop_list.py#L245-L363",
+    "repo": "https://github.com/mcheiyue/python-tool",
+    "license": "MIT",
+    "license_url": "https://github.com/mcheiyue/python-tool/blob/32633fbbbaf425461cc5c997bf2d423b0214c77a/LICENSE",
+    "scenes": [
+      "design-system"
+    ],
+    "tags": [
+      "桌面端",
+      "文件列表",
+      "排序",
+      "操作按钮",
+      "快捷键",
+      "键盘焦点"
+    ],
+    "use": "选中文件后用按钮或快捷键逐步调整位置，移动后仍能继续操作同一项。",
+    "evidence": "第 128–140 行把 Ctrl+↑ 和 Ctrl+↓ 限定在列表及其子控件。首尾边界决定工具栏按钮是否可用，移动方法也会拦截越界操作。移动后恢复选择，列表原有焦点时再聚焦。",
+    "limits": "只核对 Qt 源码与许可。边界处快捷键动作仍可启用，由移动方法拒绝越界。未实测各系统的快捷键映射。",
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "W09",
+    "name": "Python Tool · 图片顺序与 PDF 页序核对",
+    "url": "https://github.com/mcheiyue/python-tool/blob/32633fbbbaf425461cc5c997bf2d423b0214c77a/tests/test_drag_drop_reorder_and_focus.py#L285-L398",
+    "repo": "https://github.com/mcheiyue/python-tool",
+    "license": "MIT",
+    "license_url": "https://github.com/mcheiyue/python-tool/blob/32633fbbbaf425461cc5c997bf2d423b0214c77a/LICENSE",
+    "scenes": [
+      "design-system"
+    ],
+    "tags": [
+      "桌面端",
+      "图片",
+      "PDF",
+      "导出",
+      "排序",
+      "禁用反馈"
+    ],
+    "use": "用宽度不同的图片核对导出页序，并在转换过程中尝试再次移动。",
+    "evidence": "测试先点按钮，再直接触发快捷键对应的动作，断言导出的三页宽度与列表顺序相符。另一段测试刻意延长转换，检查列表和排序按钮停用，完成后恢复可用方向。",
+    "limits": "只读测试与许可，未运行上游测试。直接触发动作无法验证实体键盘事件。页宽比较适用于保留图片尺寸差异的导出方式。",
+    "checked": "2026-12-29"
   }
 ]

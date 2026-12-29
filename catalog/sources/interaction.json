@@ -152,5 +152,26 @@
     "repo": "https://github.com/Splidejs/splide",
     "license": "MIT",
     "license_url": "https://github.com/Splidejs/splide/blob/d7e1f08e6b4f4b02a7c6ccbfbeb2d569d85715e6/LICENSE"
+  },
+  {
+    "id": "I08",
+    "name": "W3C WCAG 2.2 · 拖动的单指针替代操作",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "无障碍",
+      "拖拽",
+      "点击",
+      "排序",
+      "列表",
+      "操作按钮"
+    ],
+    "use": "为无法持续按住并拖动的用户提供能逐次点击的排序入口。",
+    "evidence": "说明页将单指针操作和键盘操作分开讨论。排序示例允许先点选列表项，再点相邻控件上移或下移。",
+    "limits": "这是 Web 无障碍说明。桌面端可借鉴操作方式，具体焦点、快捷键和保存时机需另行设计。",
+    "checked": "2026-12-29"
   }
 ]

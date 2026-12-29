@@ -16,6 +16,8 @@
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | Web 网页 |
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
+| 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | Web 网页 |
+| 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 桌面端 |
 
 ## 电商与服务
 
@@ -24,6 +26,7 @@
 | 预约 | [预约提交时防止重复操作](cards/booking-submit.md) | 微信小程序 |
 | 购物车 | [购物车数量触及库存上限](cards/cart-quantity.md) | 微信小程序 |
 | 申请售后 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) | 微信小程序 |
+| 预约 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) | 微信小程序 |
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | Web 网页 · 移动 H5 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | Web 网页 · 移动 H5 |
@@ -57,12 +60,15 @@
 |---|---|---|
 | 预约 | [预约提交时防止重复操作](cards/booking-submit.md) | 微信小程序 |
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | Android App |
+| 预约 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) | 微信小程序 |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | Web 网页 · 移动 H5 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | Web 网页 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
+| 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | Web 网页 |
+| 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 桌面端 |
 
 ## 内容阅读
 

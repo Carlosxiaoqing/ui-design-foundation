@@ -13,6 +13,7 @@
 - [滑动长列表时避免误关底部抽屉](../../patterns/cards/drawer-scroll.md)
 - [按钮按下有反馈，移出松手可取消](../../patterns/cards/button-press.md)
 - [浏览商品轮播时，焦点移出后仍保持暂停](../../patterns/cards/carousel-playback.md)
+- [用键盘预览任务位置，确认或取消排序](../../patterns/cards/task-reorder-preview.md)
 
 ## 可查来源
 
@@ -27,6 +28,7 @@
 | [I06](../../catalog/sources/interaction.json) | [W3C APG · 轮播的播放控制与焦点](<https://www.w3.org/WAI/ARIA/apg/patterns/carousel/>)<br>轮播 · 无障碍 · 键盘焦点 · 自动播放 · 暂停 | 让键盘用户先找到播放开关，读完当前内容再决定何时继续。 | 2026-12-28 局部复核<br>核对模式说明，未测试具体产品的焦点顺序或读屏播报。 |
 | [I07](../../catalog/sources/interaction.json) | [Splide · 临时暂停与手动停止](<https://github.com/Splidejs/splide/blob/d7e1f08e6b4f4b02a7c6ccbfbeb2d569d85715e6/src/js/components/Autoplay/Autoplay.ts#L76-L147>) · [仓库](<https://github.com/Splidejs/splide>) · [MIT](<https://github.com/Splidejs/splide/blob/d7e1f08e6b4f4b02a7c6ccbfbeb2d569d85715e6/LICENSE>)<br>轮播 · 自动播放 · 悬停 · 焦点 · 暂停恢复 | 分别记录指针悬停、焦点位置与用户的停止选择，防止移出后覆盖手动停止。 | 2026-12-28 局部复核<br>只读源码与许可。仅因聚焦暂停时，失焦且指针在外可自动恢复。若按 APG 要求等待用户重启，需另行处理焦点进入。 |
 | [X01](../../catalog/sources/x.json) | [Emil Kowalski · Vaul 1.0](<https://x.com/emilkowalski/status/1839340372327305536>)<br>X · 抽屉 · React · Vaul | 从作者发布记录追溯移动端抽屉的实现。 | 2026-12-27 局部复核<br>仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。 |
+| [X07](../../catalog/sources/x.json) | [Amir Salihefendić · Todoist 键盘排序预告](<https://x.com/amix3k/status/2123463985773396106>)<br>X · Todoist · 任务列表 · 排序 · 键盘导航 · 焦点描边 | 用行轮廓标出正在移动的任务，用插入线指明目标位置。 | 2026-12-29 局部复核<br>原帖是预告。画面只支持移动中的视觉反馈，无法确认正式版本的快捷键、取消逻辑或读屏效果。 |
 | [005](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L85) | [The Motion Awards](<https://motionawards.com/>)<br>片头 · 动效 · 品牌 | 品牌动效、片头与动态表达。偏宣传视觉 | 原文 · 待验证 |
 | [009](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L141) | [Runway AI Film Festival](<https://aif.runwayml.com/>)<br>影片 · AI · 叙事 | AI 影像与新媒体叙事。非通用 UI 依据 | 原文 · 待验证 |
 | [011](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L169) | [Annecy 安纳西国际动画节](<https://www.annecyfestival.com/>)<br>动画 · 插画 · 叙事 | 动画美术和叙事节奏。用于插画及内容表达 | 原文 · 待验证 |

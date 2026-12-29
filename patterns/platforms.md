@@ -23,6 +23,7 @@
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | 办公协作 · 效率工具 · AI 助手 |
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | 办公协作 · 金融与报表 · 电商与服务 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | 办公协作 · 内容阅读 · 效率工具 |
+| 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
 
 ## 移动 H5
 
@@ -44,6 +45,7 @@
 | 预约 | [预约提交时防止重复操作](cards/booking-submit.md) | 电商与服务 · 效率工具 |
 | 购物车 | [购物车数量触及库存上限](cards/cart-quantity.md) | 电商与服务 |
 | 申请售后 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) | 电商与服务 · 办公协作 |
+| 预约 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) | 电商与服务 · 效率工具 |
 
 ## iOS App
 
@@ -67,3 +69,4 @@
 |---|---|---|
 | 暂停游戏 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) | 游戏 |
 | 自定义按键 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) | 游戏 |
+| 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 办公协作 · 效率工具 |

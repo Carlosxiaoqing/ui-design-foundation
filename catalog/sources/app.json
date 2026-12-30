@@ -148,5 +148,53 @@
     "evidence": "超限时触发 over-range。显示确认按钮时，组件把结束日提前到允许的最后一天并发出 select，点确认才发出 confirm。第 329–330 行在第二次点到更早日期时重设起点。",
     "limits": "只核对源码与许可。隐藏确认按钮时，超限分支仍发出原区间的 select，随后直接返回。取消后还原旧值需由表单处理。",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "A07",
+    "name": "Hevier · 刻度尺的拖动与读屏调节",
+    "url": "https://github.com/hamzaamry/hevier/blob/9def31f58f99680523fb6bdcbc8dc68336eff272/apps/mobile/components/measures/Scale.tsx#L47-L74",
+    "repo": "https://github.com/hamzaamry/hevier",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/hamzaamry/hevier/blob/9def31f58f99680523fb6bdcbc8dc68336eff272/LICENSE",
+    "scenes": [
+      "mobile"
+    ],
+    "tags": [
+      "Android",
+      "React Native",
+      "刻度尺",
+      "拖拽",
+      "读屏",
+      "无障碍",
+      "禁用反馈"
+    ],
+    "use": "让读屏用户按步长调节数值，锁定时同时停用拖动和增减操作。",
+    "evidence": "调节体重时刻度条平移，指针固定在中央。控件声明 adjustable 角色、名称和带单位的当前值。增减动作按步长更新草稿，锁定时禁用拖动并清空动作列表。",
+    "limits": "核对 Android 项目源码与许可。该提交晚于 v1.1.1，未实测 TalkBack 播报或其他平台。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "A08",
+    "name": "Hevier · 刻度吸附与减少动态效果",
+    "url": "https://github.com/hamzaamry/hevier/blob/9def31f58f99680523fb6bdcbc8dc68336eff272/apps/mobile/hooks/useDragValue.ts#L69-L105",
+    "repo": "https://github.com/hamzaamry/hevier",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/hamzaamry/hevier/blob/9def31f58f99680523fb6bdcbc8dc68336eff272/LICENSE",
+    "scenes": [
+      "mobile",
+      "motion"
+    ],
+    "tags": [
+      "Android",
+      "刻度尺",
+      "步长",
+      "边界反馈",
+      "触觉反馈",
+      "减少动态效果"
+    ],
+    "use": "区分轻微移动与跨格调整，减少动态效果时也保留明确的落点。",
+    "evidence": "拖动值限制在上下限之间，跨步更新草稿，越过指定间隔时请求触觉反馈。若原先没有草稿且拖动未跨格，松手后回到时间轴读数。其余情况吸附到最近一格。开启减少动态效果时回位时长为零。",
+    "limits": "仅核对源码与许可。草稿更新不能证明已保存，未验证真机触感或动画流畅度。",
+    "checked": "2026-12-30"
   }
 ]

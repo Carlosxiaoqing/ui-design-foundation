@@ -10,7 +10,7 @@
 | 下拉关闭 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
 | 中断 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
 | 保存失败 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
-| 减少动态效果 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
+| 减少动态效果 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
 | 切换主题 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 加载反馈 | [预约提交时防止重复操作](cards/booking-submit.md) |
 | 取消 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
@@ -31,9 +31,10 @@
 | 手动激活 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 手动输入 | [购物车数量触及库存上限](cards/cart-quantity.md) |
 | 手势取消 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) · [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
-| 手柄导航 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) |
+| 手柄导航 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
+| 手柄断连 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 拖出取消 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
-| 拖拽 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) · [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
+| 拖拽 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) · [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
 | 按住 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
 | 按压 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
 | 按需加载 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
@@ -48,17 +49,18 @@
 | 松开确认 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
 | 流式输出 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) · [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
 | 滚动 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
-| 点击 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
+| 点击 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 焦点恢复 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 禁用反馈 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 移除 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) |
 | 翻页 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
 | 自动滚动 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 触屏 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) |
-| 读屏 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
+| 读屏 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 跟随系统 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 输入拦截 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
-| 边界反馈 | [购物车数量触及库存上限](cards/cart-quantity.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
+| 输入设备切换 | [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
+| 边界反馈 | [购物车数量触及库存上限](cards/cart-quantity.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 连续点击 | [购物车数量触及库存上限](cards/cart-quantity.md) · [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 退格返回 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 部分失败重试 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
@@ -67,7 +69,7 @@
 | 键盘导航 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 键盘激活 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 键盘焦点 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
-| 键盘输入 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
+| 键盘输入 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
 | 阅读位置恢复 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 防误触 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 防连点 | [预约提交时防止重复操作](cards/booking-submit.md) |

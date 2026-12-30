@@ -52,6 +52,7 @@
 | 任务 | 设计案例 | 产品 |
 |---|---|---|
 | 收件箱 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) | 办公协作 · 内容阅读 |
+| 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | 效率工具 · 办公协作 |
 | 角色移动 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) | 游戏 |
 | 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | 游戏 |
 
@@ -60,6 +61,7 @@
 | 任务 | 设计案例 | 产品 |
 |---|---|---|
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | 内容阅读 · 效率工具 |
+| 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | 效率工具 · 办公协作 |
 | 角色移动 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) | 游戏 |
 | 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | 游戏 |
 
@@ -69,4 +71,6 @@
 |---|---|---|
 | 暂停游戏 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) | 游戏 |
 | 自定义按键 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) | 游戏 |
+| 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | 游戏 |
+| 查看按键提示 | [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) | 游戏 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 办公协作 · 效率工具 |

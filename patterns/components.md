@@ -6,7 +6,7 @@
 
 | 组件 | 设计案例 |
 |---|---|
-| HUD | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) |
+| HUD | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
 | 主按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
 | 价格栏 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 侧滑操作按钮 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) |
@@ -16,7 +16,8 @@
 | 冷却提示 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
 | 列表 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 列表行 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
-| 加减按钮 | [购物车数量触及库存上限](cards/cart-quantity.md) |
+| 刻度尺 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
+| 加减按钮 | [购物车数量触及库存上限](cards/cart-quantity.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
 | 加载提示 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 单选按钮 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 单选组 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
@@ -49,8 +50,9 @@
 | 步进器 | [购物车数量触及库存上限](cards/cart-quantity.md) |
 | 消息列表 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 焦点框 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
-| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
+| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 确认弹窗 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
+| 确认按钮 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
 | 结果列表 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 继续按钮 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 缩略图 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
@@ -61,7 +63,7 @@
 | 设置面板 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 设置页 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
 | 购买按钮 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
-| 轻提示 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
+| 轻提示 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 选项卡 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 通知 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 重试按钮 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |

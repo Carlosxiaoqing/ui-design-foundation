@@ -2,19 +2,20 @@
 
 # 打开暂停菜单时同时冻结单机对局
 
-[设计案例](../README.md) · Web 网页 · 移动 H5 · iOS App · Android App ｜ 游戏
+[设计案例](../README.md) · Web 网页 · 移动 H5 · iOS App · Android App · 桌面端 ｜ 游戏
 
 单机游戏显示暂停菜单后，倒计时仍在减少，点菜单还会触发底层技能。
 
 ## 建议做法
 
 1. 打开菜单时记录剩余时间，暂停角色更新和对局计时。保留当前画面作为背景，菜单单独接收输入。
-2. 在暂停菜单内调整设置时维持暂停。关闭设置只返回上一级菜单。
-3. 点击「继续游戏」后收起菜单，清理旧触点并从记录的剩余时间恢复，忽略这次点击产生的重复请求。
+2. 单人对局中，正在使用的手柄断开时提示「手柄已断开」，自动暂停。若已打开菜单，保留当前层级。重连只恢复操作能力，等玩家选择继续。
+3. 在暂停菜单内调整设置时维持暂停。关闭设置只返回上一级菜单。
+4. 点击「继续游戏」后收起菜单，清理旧触点并从记录的剩余时间恢复，忽略这次点击产生的重复请求。
 
 ## 怎么验证
 
-倒计时剩 10 秒时暂停，在设置中停留 15 秒再返回并双击继续，确认从 10 秒恢复且没有触发画面下方的技能。
+倒计时剩 10 秒时暂停，在设置中停留 15 秒再返回并双击继续，确认从 10 秒恢复且没有触发画面下方的技能。另开一局，用手柄移动时断开连接，确认只弹出一层暂停菜单。重连后计时仍停止，主动继续后才恢复。在设置中断开手柄，确认仍停留在设置页。
 
 ## 参考依据
 
@@ -36,8 +37,20 @@
 
 2026-12-27 ｜ 适用于 Godot 项目。另测安全区、手柄导航和底层游戏输入是否被拦截。引擎第三方依赖与游戏资产需分别核对。
 
+### [G09 · Knight Lore Reimagined · 输入方式切换与断连判断](<https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/game/ui/kl_gamepad_director.gd#L208-L220>) · [仓库](https://github.com/AlistairIainJohnson/knightlore-reimagined) · [MIT（原创 GDScript）](https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/LICENSE#L7-L32)
+
+第 50–61、128–135 行根据键鼠按下、手柄按下或左摇杆达到阈值切换输入方式。手柄模式下断连时先切回键鼠，仅在没有活动菜单且未判定对局结束时发出断连信号。
+
+2026-12-30 ｜ 只读核对。断连处理没有按设备编号区分多只手柄，不能据此判断断开的就是当前玩家的手柄。
+
+### [G10 · Knight Lore Reimagined · 断连提示与暂停菜单](<https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/game/knight_lore_game.gd#L695-L706>) · [仓库](https://github.com/AlistairIainJohnson/knightlore-reimagined) · [MIT（原创 GDScript）](https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/LICENSE#L7-L32)
+
+第 190–199 行连接设备切换和断连信号。切换时更新 HUD 和主菜单提示，断连时请求显示 2.5 秒提示，暂停菜单存在且未显示时才调用暂停切换。
+
+2026-12-30 ｜ 仅核对脚本与许可。未实测断连时的画面与计时，也未验证重连后的焦点。
+
 ---
 
-暂停菜单 · 设置面板 · 倒计时 · 继续按钮 · 弹层 · 输入拦截 · 暂停恢复 · 连续点击
+暂停菜单 · 设置面板 · 倒计时 · 继续按钮 · 轻提示 · 弹层 · 输入拦截 · 暂停恢复 · 连续点击 · 手柄断连
 
 `game-pause-overlay` · [返回首页](../../README.md)

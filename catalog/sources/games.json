@@ -202,5 +202,76 @@
     "limits": "适用于 Flutter 项目。此版要求 Flutter 3.41.0 或更高版本。浮层顺序、游戏循环暂停和触控拦截须分别验证。",
     "checked": "2026-12-27",
     "evidence": "只读 1.38.2 的 pubspec、Overlays 文档、game.dart 与许可。overlayBuilderMap 关联标识与组件，游戏循环另有 pauseEngine 和 resumeEngine。未运行。"
+  },
+  {
+    "id": "G09",
+    "name": "Knight Lore Reimagined · 输入方式切换与断连判断",
+    "url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/game/ui/kl_gamepad_director.gd#L208-L220",
+    "repo": "https://github.com/AlistairIainJohnson/knightlore-reimagined",
+    "license": "MIT（原创 GDScript）",
+    "license_url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/LICENSE#L7-L32",
+    "scenes": [
+      "game-ui",
+      "game-engine"
+    ],
+    "tags": [
+      "Godot",
+      "手柄",
+      "键盘",
+      "摇杆",
+      "暂停",
+      "断开连接"
+    ],
+    "use": "区分插入设备、切换输入方式和游玩中丢失控制。",
+    "evidence": "第 50–61、128–135 行根据键鼠按下、手柄按下或左摇杆达到阈值切换输入方式。手柄模式下断连时先切回键鼠，仅在没有活动菜单且未判定对局结束时发出断连信号。",
+    "limits": "只读核对。断连处理没有按设备编号区分多只手柄，不能据此判断断开的就是当前玩家的手柄。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G10",
+    "name": "Knight Lore Reimagined · 断连提示与暂停菜单",
+    "url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/game/knight_lore_game.gd#L695-L706",
+    "repo": "https://github.com/AlistairIainJohnson/knightlore-reimagined",
+    "license": "MIT（原创 GDScript）",
+    "license_url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/LICENSE#L7-L32",
+    "scenes": [
+      "game-ui",
+      "game-engine"
+    ],
+    "tags": [
+      "Godot",
+      "手柄",
+      "暂停菜单",
+      "轻提示",
+      "HUD",
+      "暂停恢复"
+    ],
+    "use": "提示玩家暂停原因，避免再次触发切换把已有的暂停菜单关掉。",
+    "evidence": "第 190–199 行连接设备切换和断连信号。切换时更新 HUD 和主菜单提示，断连时请求显示 2.5 秒提示，暂停菜单存在且未显示时才调用暂停切换。",
+    "limits": "仅核对脚本与许可。未实测断连时的画面与计时，也未验证重连后的焦点。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "G11",
+    "name": "Knight Lore Reimagined · 暂停与重玩的按键提示",
+    "url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/core/knight_lore/knight_lore_hud.gd#L699-L716",
+    "repo": "https://github.com/AlistairIainJohnson/knightlore-reimagined",
+    "license": "MIT（原创 GDScript）",
+    "license_url": "https://github.com/AlistairIainJohnson/knightlore-reimagined/blob/71ec65528affcdb21cbe7f5c971c4808c04a0a07/LICENSE#L7-L32",
+    "scenes": [
+      "game-ui"
+    ],
+    "tags": [
+      "Godot",
+      "HUD",
+      "键盘",
+      "手柄",
+      "按键提示",
+      "结算"
+    ],
+    "use": "切换输入设备时一并更新游戏中和结算页的操作提示。",
+    "evidence": "默认显示 P 暂停、Enter 或 R 重玩。手柄模式分别读取开始键和确认键的显示名，文本不同时才改写对应标签。",
+    "limits": "仅核对 HUD 脚本与许可。按键名来自另一处映射，未验证多手柄混用或自定义键位。",
+    "checked": "2026-12-30"
   }
 ]

@@ -10,6 +10,7 @@
 |---|---|---|
 | 收件箱 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) | iOS App |
 | 申请售后 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) | 微信小程序 |
+| 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | Android App · iOS App |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |
 | 批量审批 | [批量审批时，明确全选的范围](cards/paged-selection.md) | Web 网页 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |
@@ -43,7 +44,8 @@
 | 自定义按键 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) | 桌面端 |
 | 角色移动 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) | iOS App · Android App · 移动 H5 |
 | 预览技能 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) | Web 网页 · 移动 H5 |
-| 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | Web 网页 · 移动 H5 · iOS App · Android App |
+| 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | Web 网页 · 移动 H5 · iOS App · Android App · 桌面端 |
+| 查看按键提示 | [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) | 桌面端 |
 
 ## AI 助手
 
@@ -61,6 +63,7 @@
 | 预约 | [预约提交时防止重复操作](cards/booking-submit.md) | 微信小程序 |
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | Android App |
 | 预约 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) | 微信小程序 |
+| 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | Android App · iOS App |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | Web 网页 · 移动 H5 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |

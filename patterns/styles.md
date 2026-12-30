@@ -7,9 +7,9 @@
 | 视觉表现 | 设计案例 |
 |---|---|
 | 占位布局 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
-| 微动效 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
+| 微动效 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
 | 浅色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 深色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 焦点描边 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 状态标签 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
-| 静态反馈 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
+| 静态反馈 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |

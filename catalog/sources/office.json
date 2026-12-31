@@ -223,5 +223,50 @@
     "evidence": "测试先点按钮，再直接触发快捷键对应的动作，断言导出的三页宽度与列表顺序相符。另一段测试刻意延长转换，检查列表和排序按钮停用，完成后恢复可用方向。",
     "limits": "只读测试与许可，未运行上游测试。直接触发动作无法验证实体键盘事件。页宽比较适用于保留图片尺寸差异的导出方式。",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "W10",
+    "name": "WooCommerce · 按可回库数量启用复选框",
+    "url": "https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/client/legacy/js/admin/meta-boxes-order.js#L1355-L1423",
+    "repo": "https://github.com/woocommerce/woocommerce",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/license.txt",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "电商",
+      "售后",
+      "退款",
+      "库存",
+      "复选框"
+    ],
+    "use": "办理部分退款时，单列库存变化和不可回库的原因。",
+    "evidence": "只累加允许回库的正数量。合计为零时记住原选择，取消勾选并禁用，按整单未扣库存、所选行未扣库存或未填数量分别提示。重新可用时恢复上次选择，首次使用配置默认值。",
+    "limits": "这段逻辑与 11.4.2 一致。只读后台脚本，未验证实际库存变更、退款结果或跨订单保存。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "W11",
+    "name": "WooCommerce · 混合商品退款与清空重填",
+    "url": "https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/client/legacy/js/admin/test/meta-boxes-order-restock.test.js#L109-L249",
+    "repo": "https://github.com/woocommerce/woocommerce",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/license.txt",
+    "scenes": [
+      "dashboard"
+    ],
+    "tags": [
+      "售后",
+      "退款",
+      "库存",
+      "清空",
+      "禁用反馈"
+    ],
+    "use": "用已扣库存和未扣库存的两行商品一起核对预告件数。",
+    "evidence": "测试覆盖仅输入金额、取消勾选后清空重填，以及可回库行填 1 件、不可回库行填 2 件时只提示回库 1 件。",
+    "limits": "只读测试断言，未运行上游测试。示例使用模拟订单行，不能证明真实订单数据正确。",
+    "checked": "2026-12-31"
   }
 ]

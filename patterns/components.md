@@ -31,12 +31,12 @@
 | 回到底部按钮 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 固定操作区 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 图标按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
-| 复选框 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
+| 复选框 | [批量审批时，明确全选的范围](cards/paged-selection.md) · [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) |
 | 大图 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
 | 密码输入框 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
 | 对话输入框 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) |
 | 导航栏 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
-| 展开按钮 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
+| 展开按钮 | [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) · [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
 | 工具栏 | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
 | 底部抽屉 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) |
 | 开关 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
@@ -51,10 +51,10 @@
 | 搜索框 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 撤销按钮 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 操作按钮 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
-| 数字输入框 | [购物车数量触及库存上限](cards/cart-quantity.md) · [滑块设置精确值时允许直接输入](cards/range-input.md) |
+| 数字输入框 | [购物车数量触及库存上限](cards/cart-quantity.md) · [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) · [滑块设置精确值时允许直接输入](cards/range-input.md) |
 | 数据提示 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
 | 数据表 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) · [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
-| 数据表格 | [批量审批时，明确全选的范围](cards/paged-selection.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
+| 数据表格 | [批量审批时，明确全选的范围](cards/paged-selection.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) |
 | 文件上传器 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
 | 文件列表 | [上传中断后只重试失败文件](cards/upload-recovery.md) |
 | 文件选择按钮 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
@@ -65,15 +65,15 @@
 | 更多菜单 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) |
 | 标签页 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 标题 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
-| 模态对话框 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
+| 模态对话框 | [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 步进器 | [购物车数量触及库存上限](cards/cart-quantity.md) |
-| 消息列表 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
+| 消息列表 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) · [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) |
 | 滑块 | [滑块设置精确值时允许直接输入](cards/range-input.md) |
 | 焦点框 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
-| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |
+| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |
 | 登录表单 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
 | 确认弹窗 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
-| 确认按钮 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
+| 确认按钮 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) |
 | 筛选项 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) |
 | 结果列表 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 继续按钮 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |

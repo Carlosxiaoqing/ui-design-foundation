@@ -42,6 +42,7 @@
 | 批量审批 | [批量审批时，明确全选的范围](cards/paged-selection.md) | Web 网页 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
+| 处理退款 | [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) | Web 网页 |
 | 筛选商品 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) | 移动 H5 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
 | 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | Web 网页 · 移动 H5 |
@@ -70,6 +71,7 @@
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | Web 网页 · 移动 H5 |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
 | 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | Web 网页 |
+| 工具审批 | [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) | Web 网页 |
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | Web 网页 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | Web 网页 · 移动 H5 |
@@ -85,6 +87,7 @@
 | 预约 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) | 微信小程序 |
 | 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | Android App · iOS App |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
+| 工具审批 | [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) | Web 网页 |
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | Web 网页 · 移动 H5 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | Web 网页 · 移动 H5 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |

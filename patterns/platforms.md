@@ -11,6 +11,7 @@
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | AI 助手 · 社交通讯 |
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | AI 助手 · 效率工具 |
 | 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | AI 助手 · 社交通讯 |
+| 工具审批 | [逐项确认 AI 工具调用，分清已允许和已执行](cards/tool-approval.md) | AI 助手 · 效率工具 |
 | 暂停游戏 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) | 游戏 |
 | 预览技能 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) | 游戏 |
 | 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | 游戏 |
@@ -24,6 +25,7 @@
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | 办公协作 · 金融与报表 · 电商与服务 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | 办公协作 · 内容阅读 · 效率工具 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
+| 处理退款 | [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) | 电商与服务 |
 | 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |

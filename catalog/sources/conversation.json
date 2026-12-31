@@ -68,5 +68,92 @@
     "repo": "https://github.com/xingkaixin/pi-roam-plugins",
     "license": "MIT",
     "license_url": "https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/LICENSE"
+  },
+  {
+    "id": "C04",
+    "name": "Pi Roam Guard · 收起审批卡与窄屏查看",
+    "url": "https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/web.tsx#L1002-L1079",
+    "repo": "https://github.com/JupiterD/pi-roam-guard",
+    "license": "MIT",
+    "license_url": "https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/LICENSE",
+    "scenes": [
+      "ai",
+      "web"
+    ],
+    "tags": [
+      "工具审批",
+      "对话",
+      "展开",
+      "收起",
+      "弹窗"
+    ],
+    "use": "保留待审批入口，给长参数留出独立阅读空间。",
+    "evidence": "按当前会话取待审请求。宽屏可通过标题折叠卡片，空间不足时从「待审批」打开对话框，加载失败可重试。第 870–893 行把详情、拒绝和允许一次分开，提交期间禁用两项决定。",
+    "limits": "该文件与 v0.2.0 一致。只读源码，未实测软键盘遮挡和关闭后的焦点。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "C05",
+    "name": "Pi Roam Guard · 停止任务后取消审批等待",
+    "url": "https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/worker.ts#L73-L117",
+    "repo": "https://github.com/JupiterD/pi-roam-guard",
+    "license": "MIT",
+    "license_url": "https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/LICENSE",
+    "scenes": [
+      "ai"
+    ],
+    "tags": [
+      "工具审批",
+      "停止生成",
+      "并发",
+      "取消"
+    ],
+    "use": "按任务和请求识别迟到的答复，分别说明停止等待和已经执行的操作。",
+    "evidence": "待处理列表跳过已请求中止的任务，刷新时取消已移出列表的等待。第 383–415 行让排队项等待前项释放，遇到同批拒绝则拦截后续调用。",
+    "limits": "只读任务逻辑，不能据此推断收件箱会清除旧卡片、已完成的操作会回滚，或其他产品也按整批拦截。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "C06",
+    "name": "Folio AI Notes · 分别处理每条写入请求",
+    "url": "https://github.com/rafael-fu2025/folio-ai-notes/blob/199fd242cd41d59b33b9f5bb08086a800be078f3/src/components/workspace/chat/AgentToolSteps.tsx#L248-L286",
+    "repo": "https://github.com/rafael-fu2025/folio-ai-notes",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/rafael-fu2025/folio-ai-notes/blob/199fd242cd41d59b33b9f5bb08086a800be078f3/LICENSE",
+    "scenes": [
+      "ai",
+      "web"
+    ],
+    "tags": [
+      "工具审批",
+      "预览",
+      "异步反馈",
+      "失败恢复"
+    ],
+    "use": "把正在处理的决定和错误提示放回对应的笔记旁。",
+    "evidence": "第 111–150 行预览动作和目标标题。处理决定时按调用 ID 记录进度和失败原因，第 411–481 行在对应条目展示提示，忙碌时限制再次操作。",
+    "limits": "只读此提交的前端实现，未见 GitHub 发布版本。并发去重、超时后查结果需另验服务端。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "C07",
+    "name": "AI Elements · 待审批操作与决定回显",
+    "url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/confirmation.tsx#L89-L162",
+    "repo": "https://github.com/vercel/ai-elements",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE",
+    "scenes": [
+      "ai",
+      "design-system"
+    ],
+    "tags": [
+      "工具调用",
+      "确认操作",
+      "状态标签"
+    ],
+    "use": "分开显示用户决定与工具执行结果。",
+    "evidence": "请求内容和操作区只在等待审批时出现。答复后，接受与拒绝区根据决定值和调用状态选择显示，接受区在尚未返回工具输出时也能出现。",
+    "limits": "该文件与 ai-elements@1.9.1 一致。只核对组件显示条件，执行成败和提示文案由应用提供。",
+    "checked": "2026-12-31"
   }
 ]

@@ -2,14 +2,27 @@
 
 # 设计案例 · 按视觉表现
 
-[首页](../README.md) · [按产品与行业](README.md) · [按平台](platforms.md) · [按组件](components.md) · [按交互](interactions.md) · [源码与原帖](sources.md)
+[首页](../README.md) · [按产品与行业](README.md) · [按平台](platforms.md) · [按组件](components.md) · [按交互](interactions.md) · [按输入方式](inputs.md) · [动效与中断](motion.md) · [页面组合](../recipes/README.md) · [源码与原帖](sources.md)
 
 | 视觉表现 | 设计案例 |
 |---|---|
+| 加载反馈 | [提交按钮在慢网下只执行一次](cards/submit-once.md) |
 | 占位布局 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
-| 微动效 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
-| 浅色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
-| 深色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
-| 焦点描边 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
-| 状态标签 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
-| 静态反馈 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
+| 品牌 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
+| 字体层级 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
+| 对比度 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
+| 层级 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
+| 布局过渡 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
+| 微动效 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
+| 描边 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
+| 数字对齐 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) · [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) · [上传中断后只重试失败文件](cards/upload-recovery.md) · [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) · [滑块设置精确值时允许直接输入](cards/range-input.md) |
+| 文字层级 | [一屏一题，返回时保持题目顺序](cards/question-history.md) |
+| 浅色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
+| 深色模式 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
+| 焦点描边 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) · [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) · [登录和注册切换时只提交当前表单](cards/auth-switch.md) · [滑块设置精确值时允许直接输入](cards/range-input.md) |
+| 状态标签 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) · [换人前确认本轮分数已保存](cards/score-save.md) · [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) · [上传前分开显示可用文件和拒收原因](cards/file-intake.md) · [上传中断后只重试失败文件](cards/upload-recovery.md) |
+| 留白 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
+| 空间过渡 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
+| 选中标记 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) |
+| 遮罩 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
+| 静态反馈 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |

@@ -10,11 +10,20 @@
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
+## 页面组合
+
+- [上传附件并生成摘要](../../recipes/document-summary.md)
+- [回看历史时控制生成](../../recipes/chat-workspace.md)
+- [中文输入与命令菜单](../../recipes/chat-compose.md)
+
 ## 相关设计案例
 
 - [AI 回复持续生成时保留用户的阅读位置](../../patterns/cards/chat-scroll.md)
 - [发送后可以停止生成并继续编辑](../../patterns/cards/chat-stop.md)
 - [用回车确认拼音时避免误发消息](../../patterns/cards/chat-ime-enter.md)
+- [命令面板里，退格先删字再返回上层](../../patterns/cards/command-menu-back.md)
+- [上传前分开显示可用文件和拒收原因](../../patterns/cards/file-intake.md)
+- [上传中断后只重试失败文件](../../patterns/cards/upload-recovery.md)
 
 ## 可查来源
 
@@ -27,3 +36,6 @@
 | [C03](../../catalog/sources/conversation.json) | [Pi Roam IME Fix · 拼音上屏时保留草稿](<https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/pi-roam-ime-fix/guard.ts#L1-L14>) · [仓库](<https://github.com/xingkaixin/pi-roam-plugins>) · [MIT](<https://github.com/xingkaixin/pi-roam-plugins/blob/aa079242a010a93fad95b2e970c3564f5c0ecff4/LICENSE>)<br>输入法 · 拼音 · 回车 · 误发送 · WebKit | 区分确认输入与发送消息，让输入法完成上屏。 | 2026-12-28 局部复核<br>只读源码、说明与许可。判断依赖特定页面结构和旧键码。作者说明 Mac 客户端已验证，Safari 安装后效果仍待确认。 |
 | [X03](../../catalog/sources/x.json) | [歸藏 · AI 对话组件选型](<https://x.com/op7418/status/2018877411904077913>)<br>X · AI · 对话 · 输入框 · 消息 · AI-Elements | 先按输入、消息、会话定位组件，再查对应状态的处理方法。 | 2026-12-27 局部复核<br>仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。 |
 | [X05](../../catalog/sources/x.json) | [XingKaiXin · Pi Roam 回车误发](<https://x.com/xingkaixin/status/2135223580866801905>)<br>X · 输入法 · 拼音 · 回车 · 误发送 | 把中文拼音回车上屏列入消息输入框的回归检查。 | 2026-12-28 局部复核<br>原帖描述了问题和修复目标，未展示各浏览器修复后的测试结果。 |
+| [D06](../../catalog/sources/web.json) | [React Dropzone · 拖放、点选与拒收](<https://github.com/react-dropzone/react-dropzone/blob/d1d4a6e9df6705475fd60af5dee8a8d0db7addf3/README.md#L40-L120>) · [仓库](<https://github.com/react-dropzone/react-dropzone>) · [MIT](<https://github.com/react-dropzone/react-dropzone/blob/d1d4a6e9df6705475fd60af5dee8a8d0db7addf3/LICENSE>)<br>附件 · 拖放 · 文件选择 | 同时提供拖入和点选，分开显示不合格文件。 | 2026-12-30 局部复核<br>仅核对文档。服务器复核、网络进度和重试均需另外实现。 |
+| [D07](../../catalog/sources/web.json) | [Uppy · 按文件 ID 重试传输](<https://github.com/transloadit/uppy/blob/d3f3026e5c3924962b5bb64410e06d648fd5775a/packages/@uppy/core/src/Uppy.ts#L1631-L1658>) · [仓库](<https://github.com/transloadit/uppy>) · [MIT](<https://github.com/transloadit/uppy/blob/d3f3026e5c3924962b5bb64410e06d648fd5775a/LICENSE>)<br>上传 · 重试 · 文件进度 | 独立标明每个文件的传输状态，按 ID 重试。 | 2026-12-30 局部复核<br>仅核对核心源码。去重、取消后的迟到回调与服务端最终状态需在目标产品验证。 |
+| [D10](../../catalog/sources/web.json) | [cmdk · 组合输入期间跳过快捷操作](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/cmdk/src/index.tsx#L580-L638>) · [仓库](<https://github.com/dip/cmdk>) · [MIT](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md>)<br>命令面板 · 回车 · 输入法 | 中文候选确认与执行命令分开。 | 2026-12-30 局部复核<br>源码不能保证外部全局快捷键同样防护。仍需真实输入法测试。 |

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>交互实验室 · UI Design Foundation</title>
+<link rel="stylesheet" href="lab.css">
+<script defer src="lab.js"></script>
+</head>
+<body>
+<header><strong><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path fill="#563ed7" d="M1 7 15 0l14 7-14 7z"/><path fill="#927cf7" d="M1 11l14 7 14-7v5l-14 7-14-7z"/><path fill="#282443" d="m1 19 14 7 14-7v4l-14 7-14-7z"/></svg> UI Design Foundation</strong><label><input type="checkbox" id="reduce"> 减少动效</label></header>
+<div class="shell">
+<aside><p>交互实验室</p><nav aria-label="演示列表"></nav></aside>
+<main>
+<div class="line"><span id="counter"></span><button id="reset" type="button">↺　重置实验室</button></div>
+<h1 tabindex="-1"></h1>
+<p id="intro"></p>
+<div class="stage">
+<section id="upload" data-title="附件与生成" data-intro="区分本地拒收、网络失败和生成中断。所有操作都在浏览器本地模拟。" data-check="载入异常样本，移除超限项并重试失败项。生成时停止，检查附件仍在。">
+<h2>生成文档摘要</h2>
+<p>PDF 或 TXT · 每个文件不超过 5 MB</p>
+<label class="drop"><input type="file" multiple accept=".pdf,.txt" aria-label="添加文件"><svg viewBox="0 0 32 32" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 19v6q0 2 2 2h18q2 0 2-2v-6M16 21V4m-7 7 7-7 7 7"/></svg><b>选择文件或拖到这里</b></label>
+<ul id="files"></ul><button class="link" id="sample">载入异常样本</button>
+<p id="queue" role="status"></p><button class="primary wide" id="run">生成摘要</button>
+</section>
+<section hidden id="submit" data-title="提交按钮" data-intro="用回车或点击提交，观察请求数、按钮占位和失败恢复。" data-check="选择响应超时，连按两次提交。核对结果后，请求数应仍为 1。">
+<h2>保存报告</h2><form id="save"><label>报告名称<input required value="年度访客趋势" maxlength="80"></label>
+<label>模拟响应<select><option>成功</option><option>明确失败</option><option>响应超时</option></select></label>
+<button class="primary wide">保存报告</button></form><p role="status"></p>
+</section>
+<section hidden id="chart" data-title="图表读数" data-intro="在折线上移动或点按锁定日期。键盘可以用方向键调整日期。" data-check="对比 6 月 3 日与 6 月 4 日，再展开数据表检查首尾点。">
+<h2>每日访客</h2><p>6 月 1 日至 7 日 · 单位为人 · 示例数据</p>
+<output id="reading"></output>
+<svg id="plot" viewBox="0 0 350 145" aria-hidden="true"></svg>
+<input id="day" type="range" min="1" max="7" value="5" aria-label="查看日期">
+<details><summary>查看数据表</summary><table><thead><tr><th>日期</th><th>访客人数</th></tr></thead><tbody></tbody></table></details>
+</section>
+<section hidden id="command" data-title="命令面板" data-intro="按关键词过滤操作，进入子菜单或返回到上一次搜索。" data-check="输入「切换」进入工作区，再输「甲」。两次退格应先清空，再恢复原搜索。">
+<h2>快捷操作</h2><button class="primary wide" id="openCmd">搜索命令</button><p role="status"></p>
+<dialog id="cmd" aria-labelledby="cmdTitle"><div class="line"><h2 id="cmdTitle">命令</h2><button id="backCmd">关闭</button></div><input type="search" autofocus aria-label="搜索命令" placeholder="输入命令名称"><div id="choices"></div></dialog>
+</section>
+<section hidden id="theme" data-title="外观偏好" data-intro="选中项代表保存的偏好，下方文字表示实际外观。配色只作用于示例区域。" data-check="选择跟随系统，再改变系统配色。固定深色后重复，实际外观应保持不变。">
+<h2>阅读外观</h2><div class="segments"><label><input type="radio" name="theme" value="system">跟随系统</label><label><input type="radio" name="theme" value="light">浅色</label><label><input type="radio" name="theme" value="dark">深色</label></div>
+<p role="status"></p><article><b>午后的海岸</b><p>潮水退去，几只白鹭在浅滩上停下。</p></article>
+</section>
+<section hidden id="auth" data-title="登录与注册" data-intro="切换模式只保留共享字段。此处使用示例邮箱，不收集密码。" data-check="注册时填写昵称，切回登录按回车，核对模拟提交字段不含昵称。">
+<h2>体验账户</h2><div class="segments"><button aria-pressed="true">登录</button><button aria-pressed="false">注册</button></div>
+<form><label hidden>昵称<input disabled required maxlength="40"></label><label>示例邮箱<input type="email" required value="demo@example.org"></label><button class="primary wide">登录</button></form><p role="status"></p>
+</section>
+<section hidden id="nav" data-title="下拉导航" data-intro="比较指针移入和按钮点开的行为。菜单支持回车、空格和 Esc。" data-check="移向子链接并切换另一组，然后用 Esc 收起，检查焦点回到对应标题。">
+<h2>浏览资源</h2><div class="menus"><div><button aria-expanded="false">产品 ⌄</button><div hidden><a href="#upload">文档工具</a><a href="#chart">数据分析</a></div></div><div><button aria-expanded="false">设置 ⌄</button><div hidden><a href="#theme">阅读外观</a><a href="#command">快捷操作</a></div></div></div>
+</section>
+<section hidden id="dock" data-title="工具栏反馈" data-intro="悬停或聚焦时只放大图形。当前工具始终保留选中标记。" data-check="快速扫过图标，再用 Tab 和空格选择工具，检查按钮边界没有移动。">
+<h2>标注工具</h2><div class="tools" role="group" aria-label="选择工具"></div><p role="status"></p>
+</section>
+<section hidden id="gallery" data-title="图片预览" data-intro="打开大图并关闭，焦点应回到触发预览的缩略图。" data-check="用键盘打开第二张图，按 Esc。开启减少动效再次尝试。">
+<h2>色彩研究</h2><div class="thumbs"></div><dialog aria-labelledby="artTitle"><div class="line"><h2 id="artTitle"></h2><button>关闭</button></div><div class="art"></div></dialog>
+</section>
+<section hidden id="range" data-title="滑块与数值" data-intro="滑动预览，也可以直接输入数字。两个控件共享一个有效值。" data-check="输入 120 再确认。修正为 7 后用方向键微调，核对显示和保存结果。">
+<h2>观察时长</h2><form><label>天数（1 至 90）<input type="number" min="1" max="90" required value="30"></label><input type="range" aria-label="调整天数" min="1" max="90" value="30"><button class="primary wide">确认时长</button></form><p role="status"></p>
+</section>
+<section hidden id="skill" data-title="技能按键" data-intro="按住预览，拖出取消，松开时再判断是否生效。这是游戏控件的浏览器示意。" data-check="按住拖出后松开，次数应保持不变。再次按下，移出再移回后松开，冷却中连点不重复施放。">
+<h2>范围技能</h2><div class="arena"><button id="cast" aria-label="施放脉冲">脉冲</button></div>
+<p role="status">已施放 0 次</p>
+</section>
+<section hidden id="booking" data-title="预约查单" data-intro="模拟小程序提交成功但回包丢失。这里只演示状态变化，不发起真实预约。" data-check="确认后连点，响应超时后查询原结果，核对时段与编号没有变化。">
+<h2>预约体验</h2><label>可选时段<select><option>上午 10:00</option><option>下午 14:00</option></select></label>
+<button class="primary wide">确认预约</button><p role="status">请选择一个时段</p>
+</section>
+</div>
+<footer><b>试一试</b><span id="check"></span></footer>
+</main></div></body></html>

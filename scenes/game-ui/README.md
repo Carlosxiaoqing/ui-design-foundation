@@ -13,6 +13,13 @@
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
+## 页面组合
+
+- [触屏游戏移动与施放](../../recipes/touch-play.md)
+- [手柄暂停和返回](../../recipes/controller-menu.md)
+- [桌面游戏改键与恢复](../../recipes/key-settings.md)
+- [聚会问答与回合计分](../../recipes/party-round.md)
+
 ## 相关设计案例
 
 - [用手柄进入菜单，返回时找回原焦点](../../patterns/cards/game-menu-focus.md)
@@ -21,6 +28,9 @@
 - [按住预览技能，拖出松手取消](../../patterns/cards/game-skill-release.md)
 - [打开暂停菜单时同时冻结单机对局](../../patterns/cards/game-pause-overlay.md)
 - [切换键鼠和手柄时，按最近的操作更新按键提示](../../patterns/cards/game-input-prompts.md)
+- [倒计时暂停后保留本轮剩余时间](../../patterns/cards/round-clock.md)
+- [换人前确认本轮分数已保存](../../patterns/cards/score-save.md)
+- [一屏一题，返回时保持题目顺序](../../patterns/cards/question-history.md)
 
 ## 可查来源
 
@@ -39,7 +49,6 @@
 | [K01](../../catalog/sources/controls.json) | [Godot 文档 · 键盘与手柄导航](<https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/tutorials/ui/gui_navigation.rst#L27-L81>) · [仓库](<https://github.com/godotengine/godot-docs>) · [CC BY 3.0](<https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/LICENSE.txt>)<br>Godot · 暂停菜单 · 手柄 · 十字键 · 键盘 · 焦点 · 方向键 · 无障碍 | 为菜单指定初始焦点，在多列布局中明确每个方向键会选中哪一项。关闭子菜单时优先回到打开它的按钮。 | 2026-12-27 局部复核<br>文档署名为 Juan Linietsky, Ariel Manzur and the Godot community。返回时选中哪一项取决于菜单层级，需用目标手柄验证。 |
 | [K02](../../catalog/sources/controls.json) | [Godot 示例 · 自定义键位按钮](<https://github.com/godotengine/godot-demo-projects/blob/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e/gui/input_mapping/ActionRemapButton.gd#L13-L50>) · [仓库](<https://github.com/godotengine/godot-demo-projects>) · [MIT](<https://github.com/godotengine/godot-demo-projects/blob/64e8cd6dd1495acf1dfa1461d632b9b18abeab0e/LICENSE.md>)<br>Godot · 设置 · 改键 · 按键 · 键位绑定 · 快捷键 · 键盘 · 焦点 | 在原按钮内提示玩家输入新按键。改键完成后更新键名并恢复焦点，方便继续修改下一项。 | 2026-12-27 局部复核<br>该示例针对键盘，回车键留给菜单导航。取消、冲突确认、写入失败以及手柄绑定需要另行设计。 |
 | [K03](../../catalog/sources/controls.json) | [PixiJS · 按钮外松开的事件处理](<https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/src/events/EventBoundary.ts#L952-L1025>) · [仓库](<https://github.com/pixijs/pixijs>) · [MIT](<https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/LICENSE>)<br>PixiJS · H5 · 技能按钮 · 触控 · 按住 · 拖出取消 · 松开 · 误触 | 按住技能时预览效果，移出按钮显示取消提示，在外部松开时清除预览。父容器要区分取消与普通点击。 | 2026-12-27 局部复核<br>该段代码只说明事件分发。画布外松开、系统打断、技能消耗和冷却逻辑都需要在实际设备上验证。 |
-| [058](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1382) | Game UI Database<br>游戏 · 状态 · 受限 · 人工 | 游戏功能与状态分类的人工线索。仅供人工核对 | 人工参考 |
 | [006](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L99) | [Apple Design Awards](<https://developer.apple.com/design/awards/>)<br>获奖 · iOS · 体验 · 触控 | 苹果平台获奖产品。研究平台特性与体验理由 | 原文 · 待验证 |
 | [020](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L304) | [Sakugabooru](<https://www.sakugabooru.com/>)<br>动作 · 角色 · 动画 | 动作片段与节奏。只在角色动画需求时研究 | 原文 · 待验证 |
 | [024](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L369) | [Oddfellows](<https://oddfellows.tv/>)<br>插画 · 角色 · 2D | 原文称插画与 2D 角色动画方向。需实看 | 原文 · 待验证 |

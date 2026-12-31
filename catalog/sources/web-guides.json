@@ -1,0 +1,74 @@
+[
+  {
+    "id": "D13",
+    "name": "MDN · 表单提交入口",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "表单",
+      "提交",
+      "回车"
+    ],
+    "use": "统一处理点击与输入框回车引发的提交。",
+    "evidence": "输入框内的回车在相应条件下可触发默认提交按钮，提交事件发生在表单。",
+    "limits": "文档未提供服务端幂等保证。需核对默认按钮和程序触发路径。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D14",
+    "name": "W3C WAI · 图表等价数据",
+    "url": "https://www.w3.org/WAI/tutorials/images/complex/",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "图表",
+      "数据表",
+      "读屏"
+    ],
+    "use": "在图形旁提供结构化数据入口。",
+    "evidence": "示例将图形与标题、趋势和数值表关联，说明纯文本描述的结构限制。",
+    "limits": "页面展示的是复杂图像说明。动态筛选与同步需要单独验证。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D15",
+    "name": "W3C APG · 展开和收起",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "展开",
+      "导航",
+      "键盘"
+    ],
+    "use": "用有展开状态的按钮显隐链接组。",
+    "evidence": "Enter 或空格切换内容，aria-expanded 对应内容是否展开。",
+    "limits": "适用于披露控件，不能代替整套应用菜单的键盘规则。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D16",
+    "name": "W3C APG · 滑块调节",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "滑块",
+      "键盘",
+      "边界"
+    ],
+    "use": "给连续值提供键盘微调和端点跳转。",
+    "evidence": "方向键按步进调整，Home 和 End 到达端点。指南提醒实测触屏辅助技术。",
+    "limits": "示例不能保证特定设备兼容，应提供可替代的数值输入。",
+    "checked": "2026-12-30"
+  }
+]

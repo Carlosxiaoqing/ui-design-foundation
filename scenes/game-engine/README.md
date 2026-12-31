@@ -15,6 +15,10 @@
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
+## 页面组合
+
+- [触屏游戏移动与施放](../../recipes/touch-play.md)
+
 ## 相关设计案例
 
 - [用手柄进入菜单，返回时找回原焦点](../../patterns/cards/game-menu-focus.md)

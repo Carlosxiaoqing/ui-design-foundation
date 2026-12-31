@@ -1,12 +1,16 @@
 # 设计系统、组件、字体与配色
 
-[首页](../../README.md) · [移动端](../mobile/README.md) · [后台](../dashboard/README.md)
+[首页](../../README.md) · [跨场景视觉选型](visual.md) · [移动端](../mobile/README.md) · [后台](../dashboard/README.md)
 
 先列已有组件与语义变量。用 053 区分复选、开关和按钮的职责，050 或 049 对齐目标平台，090 调整字号间距，093 检查状态色。仅需要某个页面时，不必重做全套设计系统。
 
 **交付一张状态表**　组件、用途、输入方式、焦点、禁用原因、错误恢复与可访问名称各写一列。颜色先按背景、表面、正文、弱化、描边、强调和危险命名。把同一套组件放到长中文、负数、暗色、大字和键盘输入中验证。英文字体示例须另测中文覆盖，字体许可按实际文件核对。
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
+
+## 页面组合
+
+- [从命令面板进入外观设置](../../recipes/command-settings.md)
 
 ## 相关设计案例
 
@@ -26,6 +30,16 @@
 - [归档提示保留足够时间让用户撤销](../../patterns/cards/undo-toast-pause.md)
 - [用键盘预览任务位置，确认或取消排序](../../patterns/cards/task-reorder-preview.md)
 - [合并图片为 PDF 时，让导出页序跟随列表](../../patterns/cards/pdf-page-order.md)
+- [筛选抽屉关闭前区分暂选和已应用](../../patterns/cards/filter-apply.md)
+- [倒计时暂停后保留本轮剩余时间](../../patterns/cards/round-clock.md)
+- [提交按钮在慢网下只执行一次](../../patterns/cards/submit-once.md)
+- [上传前分开显示可用文件和拒收原因](../../patterns/cards/file-intake.md)
+- [官网导航在标题和下拉面板间移动时保持展开](../../patterns/cards/nav-disclosure.md)
+- [工具栏图标靠近时放大而点击区不跳动](../../patterns/cards/dock-focus.md)
+- [登录和注册切换时只提交当前表单](../../patterns/cards/auth-switch.md)
+- [从图库放大预览再返回原缩略图](../../patterns/cards/gallery-return.md)
+- [外观设置分清固定主题和跟随系统](../../patterns/cards/theme-choice.md)
+- [滑块设置精确值时允许直接输入](../../patterns/cards/range-input.md)
 
 ## 可查来源
 
@@ -35,6 +49,8 @@
 |---|---|---|---|
 | [M01](../../catalog/sources/mobile.json) | [Vant · CountDown 手动计时](<https://github.com/youzan/vant/blob/6deb2e944d956243729e56f895712a7f629ccf80/packages/vant/src/count-down/README.zh-CN.md#L94-L128>) · [仓库](<https://github.com/youzan/vant>) · [MIT](<https://github.com/youzan/vant/blob/6deb2e944d956243729e56f895712a7f629ccf80/LICENSE>)<br>触控 · 离线 · H5 · 暂停 · 倒计时 · 恢复 | 明确区分开始、暂停和结束。到时提示用户，保留当前内容和后续操作。 | 2026-12-27 局部复核<br>上游依赖 Vue。原生 H5 复用状态设计即可，定时器精度和退后台行为须另测。 |
 | [M02](../../catalog/sources/mobile.json) | [Ant Design Mobile · Selector 分组选择](<https://github.com/ant-design/ant-design-mobile/blob/6b73acf340a02e1d0d94476c040e4f9007452dc0/src/components/selector/index.zh.md#L17-L35>) · [仓库](<https://github.com/ant-design/ant-design-mobile>) · [MIT](<https://github.com/ant-design/ant-design-mobile/blob/6b73acf340a02e1d0d94476c040e4f9007452dc0/LICENSE.txt>)<br>移动端 · 触控 · 单选 · 筛选 · 分组 · H5 | 将常用筛选项平铺，显示当前选项和不可选原因。 | 2026-12-27 局部复核<br>参考选择行为。React 组件不直接导入离线原生页面，窄屏需另测。 |
+| [D11](../../catalog/sources/web.json) | [React Toggle Dark Mode · 二态日月开关](<https://github.com/JoseRFelix/react-toggle-dark-mode/blob/a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a/src/index.tsx#L145-L172>) · [仓库](<https://github.com/JoseRFelix/react-toggle-dark-mode>) · [MIT](<https://github.com/JoseRFelix/react-toggle-dark-mode/blob/a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a/LICENSE>)<br>主题 · 开关 · 深色模式 | 公开当前开关状态，点击后交给外层决定新值。 | 2026-12-30 局部复核<br>不含三态偏好、页面配色和持久化。仅核对组件源码。 |
+| [D12](../../catalog/sources/web.json) | [next-themes · 偏好与实际主题](<https://github.com/pacocoursey/next-themes/blob/a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb/next-themes/src/index.tsx#L48-L126>) · [仓库](<https://github.com/pacocoursey/next-themes>) · [MIT](<https://github.com/pacocoursey/next-themes/blob/a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb/license.md>)<br>跟随系统 · 主题 · 外观设置 | 独立展示已选偏好与实际外观。 | 2026-12-30 局部复核<br>只读源码。存储不可用、首屏闪烁和跨窗口变化需按项目复测。 |
 | [I04](../../catalog/sources/interaction.json) | [W3C APG · 按钮键盘行为](<https://www.w3.org/WAI/ARIA/apg/patterns/button/>)<br>按钮 · 键盘 · 空格 · 回车 · 焦点 · 无障碍 | 使键盘与指针能完成同一操作，按操作结果决定焦点落点。 | 2026-12-27 局部复核<br>只读模式说明。需在实际浏览器和辅助技术下验证。 |
 | [I05](../../catalog/sources/interaction.json) | [W3C APG · 模态窗口](<https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/>)<br>对话框 · 弹窗 · 焦点 · 键盘 | 让焦点留在当前模态窗口，关闭时有明确去向。 | 2026-12-27 局部复核<br>只读模式说明。初始位置应结合内容长度、风险和用户下一步动作。 |
 | [I06](../../catalog/sources/interaction.json) | [W3C APG · 轮播的播放控制与焦点](<https://www.w3.org/WAI/ARIA/apg/patterns/carousel/>)<br>轮播 · 无障碍 · 键盘焦点 · 自动播放 · 暂停 | 让键盘用户先找到播放开关，读完当前内容再决定何时继续。 | 2026-12-28 局部复核<br>核对模式说明，未测试具体产品的焦点顺序或读屏播报。 |
@@ -49,6 +65,11 @@
 | [A05](../../catalog/sources/app.json) | [Vant Weapp · 多文件上传](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/uploader/README.md#L109-L138>) · [仓库](<https://github.com/youzan/vant-weapp>) · [MIT](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE>)<br>微信小程序 · 上传 · 附件 · 缩略图 · 进度 · 失败重试 · 售后 | 给每个附件独立显示上传状态，让用户只处理失败项。 | 2026-12-27 局部复核<br>只核对文档与许可。实际传输、单项重试和服务端去重由接入方实现。 |
 | [A06](../../catalog/sources/app.json) | [Vant Weapp · 日历区间超限](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/packages/calendar/index.ts#L370-L430>) · [仓库](<https://github.com/youzan/vant-weapp>) · [MIT](<https://github.com/youzan/vant-weapp/blob/5856ed6b1bc4fc8e9cdac73e61ebbf0df0be134f/LICENSE>)<br>微信小程序 · 日历 · 预约 · 日期区间 · 边界反馈 · 确认 | 区分日历中暂选的日期和业务表单已确认的日期。 | 2026-12-29 局部复核<br>只核对源码与许可。隐藏确认按钮时，超限分支仍发出原区间的 select，随后直接返回。取消后还原旧值需由表单处理。 |
 | [C02](../../catalog/sources/conversation.json) | [AI Elements · 发送与停止](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/packages/elements/src/prompt-input.tsx#L1211-L1263>) · [仓库](<https://github.com/vercel/ai-elements>) · [Apache-2.0](<https://github.com/vercel/ai-elements/blob/3f8282d135ca36a51120a3400c9ff5e12bc1dc51/LICENSE>)<br>AI · 输入框 · 发送按钮 · 停止生成 · 流式输出 | 将等待首字、持续输出和可再次发送区分开，明确停止动作的作用对象。 | 2026-12-28 局部复核 · [记录](../../research/reviews/2026-12-28-prompt-input.json)<br>只核对源码与许可。停止按钮的点击处理无法单独保证回车也被拦截。需另测表单提交、真实输入法事件顺序和中止后的草稿。 |
+| [D03](../../catalog/sources/web.json) | [Radix Navigation Menu · 展开与离开延迟](<https://github.com/radix-ui/primitives/blob/c86dc05ec93f24ef1a1475d551124abd7335365a/packages/react/navigation-menu/src/navigation-menu.tsx#L145-L211>) · [仓库](<https://github.com/radix-ui/primitives>) · [MIT](<https://github.com/radix-ui/primitives/blob/c86dc05ec93f24ef1a1475d551124abd7335365a/LICENSE>)<br>导航菜单 · 悬停 · 延迟 | 从标题进入下拉内容时留出指针移动时间。 | 2026-12-30 局部复核<br>这组数值属于该版本。未实测斜移路径、触屏和自定义菜单间距。 |
+| [D05](../../catalog/sources/web.json) | [Motion · 减少动态效果偏好](<https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/packages/framer-motion/src/utils/reduced-motion/use-reduced-motion.ts#L12-L57>) · [仓库](<https://github.com/motiondivision/motion>) · [MIT](<https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/LICENSE.md>)<br>静态反馈 · 减少动态效果 | 提供直接切换或静态反馈路径。 | 2026-12-30 局部复核<br>未验证运行中更改系统设置能否实时更新，请分别测首次加载和切换。 |
+| [D13](../../catalog/sources/web-guides.json) | [MDN · 表单提交入口](<https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event>)<br>表单 · 提交 · 回车 | 统一处理点击与输入框回车引发的提交。 | 2026-12-30 局部复核<br>文档未提供服务端幂等保证。需核对默认按钮和程序触发路径。 |
+| [D15](../../catalog/sources/web-guides.json) | [W3C APG · 展开和收起](<https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/>)<br>展开 · 导航 · 键盘 | 用有展开状态的按钮显隐链接组。 | 2026-12-30 局部复核<br>适用于披露控件，不能代替整套应用菜单的键盘规则。 |
+| [D16](../../catalog/sources/web-guides.json) | [W3C APG · 滑块调节](<https://www.w3.org/WAI/ARIA/apg/patterns/slider/>)<br>滑块 · 键盘 · 边界 | 给连续值提供键盘微调和端点跳转。 | 2026-12-30 局部复核<br>示例不能保证特定设备兼容，应提供可替代的数值输入。 |
 | [I02](../../catalog/sources/interaction.json) | [Motion · 按压与取消](<https://github.com/motiondivision/motion/blob/95c12c662dafdc03a923567d930a132b33e585f4/packages/framer-motion/src/gestures/press.ts#L9-L52>) · [仓库](<https://github.com/motiondivision/motion>) · [MIT](<https://github.com/motiondivision/motion/blob/95c12c662dafdc03a923567d930a132b33e585f4/LICENSE.md>)<br>Web · 动效 · 按钮 · 取消 · 按压 | 在按下时给出可逆的视觉反馈，区分完成与取消。 | 2026-12-27 局部复核<br>只读源码及许可。实际反馈幅度、时长与触控命中范围需按设备测试。 |
 | [I08](../../catalog/sources/interaction.json) | [W3C WCAG 2.2 · 拖动的单指针替代操作](<https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html>)<br>无障碍 · 拖拽 · 点击 · 排序 · 列表 · 操作按钮 | 为无法持续按住并拖动的用户提供能逐次点击的排序入口。 | 2026-12-29 局部复核<br>这是 Web 无障碍说明。桌面端可借鉴操作方式，具体焦点、快捷键和保存时机需另行设计。 |
 | [W01](../../catalog/sources/office.json) | [TanStack Table · 分页表格的选择范围](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/docs/framework/react/guide/row-selection.md#L37-L54>) · [仓库](<https://github.com/TanStack/table>) · [MIT](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/LICENSE>)<br>Web · 办公 · 审批 · 表格 · 复选框 · 跨页全选 · 批量操作 · 筛选 | 为批量审批区分当前页、手动勾选项和全部筛选结果。翻页后仍显示所选总数。 | 2026-12-27 局部复核<br>全表操作受已加载数据限制。处理全部筛选结果需要服务端支持筛选条件、排除项和权限复核。 |
@@ -70,7 +91,6 @@
 | [093](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1996) | [Radix Colors](<https://www.radix-ui.com/colors>)<br>深色 · 色阶 · 状态 · 对比度 | 按用途分层的浅深色阶。组件状态逐项检查 | 原文 · 待验证 |
 | [094](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L2010) | [tweakcn](<https://tweakcn.com/>)<br>shadcn · 主题 | shadcn 主题调整线索。先看现有技术栈 | 原文 · 待验证 |
 | [010](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L155) | [Tokyo TDC](<https://tokyotypedirectorsclub.org/>)<br>字体 · 排版 · 可读性 | 实验字体与视觉排版。需验证屏幕可读性 | 原文 · 待验证 |
-| [045](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L794) | [Refero](<https://refero.design/>)<br>组件 · 页面 · 分类 | 页面/组件分类与 DESIGN.md 线索。主库及子站分别核验 | 原文 · 历史受限 |
 | [049](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L948) | [Apple 人机界面指南（HIG）](<https://developer.apple.com/design/human-interface-guidelines/>)<br>iOS · 触控 · 导航 · 输入 | 苹果平台惯例、导航与组件用途。按实际平台核验 | 原文 · 历史已核 |
 | [050](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L999) | [Material Design 3](<https://m3.material.io/>)<br>Android · 组件 · token · 自适应 · 色彩 | 颜色角色、token、组件状态与自适应体系 | 原文 · 历史已核 |
 | [051](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1049) | [Vercel Web Interface Guidelines](<https://vercel.com/design/guidelines>)<br>无障碍 · 表单 · 键盘 · 交互 · 性能 | Web 交互、表单、可访问性与性能检查 | 原文 · 历史已核 |

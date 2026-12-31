@@ -2,7 +2,7 @@
 
 # 设计案例 · 按平台
 
-[首页](../README.md) · [按产品与行业](README.md) · [按组件](components.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [源码与原帖](sources.md)
+[首页](../README.md) · [按产品与行业](README.md) · [按组件](components.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [按输入方式](inputs.md) · [动效与中断](motion.md) · [页面组合](../recipes/README.md) · [源码与原帖](sources.md)
 
 ## Web 网页
 
@@ -24,6 +24,18 @@
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | 办公协作 · 金融与报表 · 电商与服务 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | 办公协作 · 内容阅读 · 效率工具 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
+| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
+| 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |
+| 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | AI 助手 · 效率工具 · 办公协作 |
+| 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | 内容阅读 · 效率工具 · 电商与服务 |
+| 导航菜单 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) | 内容阅读 · 效率工具 · 电商与服务 |
+| Dock | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) | 效率工具 · 办公协作 |
+| 登录 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) | 效率工具 · 电商与服务 · 社交通讯 |
+| 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | 金融与报表 · 办公协作 · 效率工具 |
+| 图片预览 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) | 内容阅读 · 电商与服务 · 效率工具 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | 效率工具 · 内容阅读 · AI 助手 · 办公协作 |
+| 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | 效率工具 · 教育 · 金融与报表 |
 
 ## 移动 H5
 
@@ -37,6 +49,21 @@
 | 选择配送地址 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) | 电商与服务 · 效率工具 |
 | 确认操作 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) | 效率工具 · 电商与服务 · 办公协作 |
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | 电商与服务 · 内容阅读 |
+| 筛选商品 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) | 电商与服务 · 效率工具 |
+| 计时 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) | 游戏 · 教育 |
+| 计分 | [换人前确认本轮分数已保存](cards/score-save.md) | 游戏 |
+| 答题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) | 教育 · 游戏 |
+| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
+| 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |
+| 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | AI 助手 · 效率工具 · 办公协作 |
+| 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | 内容阅读 · 效率工具 · 电商与服务 |
+| 导航菜单 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) | 内容阅读 · 效率工具 · 电商与服务 |
+| 登录 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) | 效率工具 · 电商与服务 · 社交通讯 |
+| 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | 金融与报表 · 办公协作 · 效率工具 |
+| 图片预览 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) | 内容阅读 · 电商与服务 · 效率工具 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | 效率工具 · 内容阅读 · AI 助手 · 办公协作 |
+| 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | 效率工具 · 教育 · 金融与报表 |
 
 ## 微信小程序
 

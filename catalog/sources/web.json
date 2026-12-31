@@ -1,0 +1,270 @@
+[
+  {
+    "id": "D01",
+    "name": "Magic UI · Dock 邻近放大",
+    "repo": "https://github.com/magicuidesign/magicui",
+    "url": "https://github.com/magicuidesign/magicui/blob/2d92361b27c10137b4f130ca9e7fb0bbf2f0777e/apps/www/registry/magicui/dock.tsx#L134-L156",
+    "license": "MIT",
+    "license_url": "https://github.com/magicuidesign/magicui/blob/2d92361b27c10137b4f130ca9e7fb0bbf2f0777e/LICENSE.md",
+    "scenes": [
+      "motion",
+      "web"
+    ],
+    "tags": [
+      "工具栏",
+      "悬停",
+      "Dock"
+    ],
+    "use": "按指针到图标中心的距离调整强调幅度。",
+    "evidence": "第 80–81 行记录鼠标横坐标，离开时重置。距离映射到大小后用 Motion 弹簧平滑。",
+    "limits": "仅核对源码。图标名称、键盘导航、触屏替代和固定点击区需另做。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D02",
+    "name": "Magic UI · 首屏主行动和动效取舍",
+    "repo": "https://github.com/magicuidesign/magicui",
+    "url": "https://github.com/magicuidesign/magicui/blob/2d92361b27c10137b4f130ca9e7fb0bbf2f0777e/skills/magic-ui/references/recipes.md#L7-L34",
+    "license": "MIT",
+    "license_url": "https://github.com/magicuidesign/magicui/blob/2d92361b27c10137b4f130ca9e7fb0bbf2f0777e/LICENSE.md",
+    "scenes": [
+      "web",
+      "brand"
+    ],
+    "tags": [
+      "官网",
+      "首屏",
+      "主按钮"
+    ],
+    "use": "控制首屏视觉焦点，保持文字对比。",
+    "evidence": "组合指南分别指定背景、标题、主行动，建议保留一个主行动和一个次行动，限制强动效叠加。",
+    "limits": "是作者给出的组合示例，不能据此断定转化率或任一风格适合所有品牌。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D03",
+    "name": "Radix Navigation Menu · 展开与离开延迟",
+    "repo": "https://github.com/radix-ui/primitives",
+    "url": "https://github.com/radix-ui/primitives/blob/c86dc05ec93f24ef1a1475d551124abd7335365a/packages/react/navigation-menu/src/navigation-menu.tsx#L145-L211",
+    "license": "MIT",
+    "license_url": "https://github.com/radix-ui/primitives/blob/c86dc05ec93f24ef1a1475d551124abd7335365a/LICENSE",
+    "scenes": [
+      "web",
+      "design-system"
+    ],
+    "tags": [
+      "导航菜单",
+      "悬停",
+      "延迟"
+    ],
+    "use": "从标题进入下拉内容时留出指针移动时间。",
+    "evidence": "该版本首次展开延迟默认 200ms，跳过延迟的窗口为 300ms。关闭定时器为 150ms，重新进入可清除它。",
+    "limits": "这组数值属于该版本。未实测斜移路径、触屏和自定义菜单间距。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D04",
+    "name": "Motion · AnimatePresence 退出顺序",
+    "repo": "https://github.com/motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/packages/framer-motion/src/components/AnimatePresence/index.tsx#L150-L198",
+    "license": "MIT",
+    "license_url": "https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/LICENSE.md",
+    "scenes": [
+      "motion",
+      "web"
+    ],
+    "tags": [
+      "表单",
+      "切换",
+      "退出"
+    ],
+    "use": "区分同时过渡和等待退场，避免两个表单一起接收输入。",
+    "evidence": "按子项 key 识别退出项，wait 分支在有退出动画时保留退出项，并对多个子项发出提示。",
+    "limits": "源码只处理呈现时序。焦点、字段保留和提交锁由应用实现。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D05",
+    "name": "Motion · 减少动态效果偏好",
+    "repo": "https://github.com/motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/packages/framer-motion/src/utils/reduced-motion/use-reduced-motion.ts#L12-L57",
+    "license": "MIT",
+    "license_url": "https://github.com/motiondivision/motion/blob/4a149e2eb8cefef2336191655e98ad809673872d/LICENSE.md",
+    "scenes": [
+      "motion",
+      "design-system"
+    ],
+    "tags": [
+      "静态反馈",
+      "减少动态效果"
+    ],
+    "use": "提供直接切换或静态反馈路径。",
+    "evidence": "示例在偏好减少动态效果时将关闭位移归零。钩子从当前偏好初始化状态。",
+    "limits": "未验证运行中更改系统设置能否实时更新，请分别测首次加载和切换。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D06",
+    "name": "React Dropzone · 拖放、点选与拒收",
+    "repo": "https://github.com/react-dropzone/react-dropzone",
+    "url": "https://github.com/react-dropzone/react-dropzone/blob/d1d4a6e9df6705475fd60af5dee8a8d0db7addf3/README.md#L40-L120",
+    "license": "MIT",
+    "license_url": "https://github.com/react-dropzone/react-dropzone/blob/d1d4a6e9df6705475fd60af5dee8a8d0db7addf3/LICENSE",
+    "scenes": [
+      "web",
+      "ai"
+    ],
+    "tags": [
+      "附件",
+      "拖放",
+      "文件选择"
+    ],
+    "use": "同时提供拖入和点选，分开显示不合格文件。",
+    "evidence": "示例绑定根区域与文件输入，根据 isDragActive 改文案。可按文件对象移除 acceptedFiles 或 fileRejections 中的项。第 325–327 行说明不传输文件。",
+    "limits": "仅核对文档。服务器复核、网络进度和重试均需另外实现。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D07",
+    "name": "Uppy · 按文件 ID 重试传输",
+    "repo": "https://github.com/transloadit/uppy",
+    "url": "https://github.com/transloadit/uppy/blob/d3f3026e5c3924962b5bb64410e06d648fd5775a/packages/@uppy/core/src/Uppy.ts#L1631-L1658",
+    "license": "MIT",
+    "license_url": "https://github.com/transloadit/uppy/blob/d3f3026e5c3924962b5bb64410e06d648fd5775a/LICENSE",
+    "scenes": [
+      "web",
+      "ai"
+    ],
+    "tags": [
+      "上传",
+      "重试",
+      "文件进度"
+    ],
+    "use": "独立标明每个文件的传输状态，按 ID 重试。",
+    "evidence": "retryUpload 清除目标文件的错误和暂停状态，发出 upload-retry，为仅含该 ID 的数组创建上传。第 1887–1889 行分别订阅进度和成功。",
+    "limits": "仅核对核心源码。去重、取消后的迟到回调与服务端最终状态需在目标产品验证。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D08",
+    "name": "Apache ECharts · 轴提示定位",
+    "repo": "https://github.com/apache/echarts",
+    "url": "https://github.com/apache/echarts/blob/61b75dc7795a78056ba6296446084fafa0b82665/src/component/tooltip/TooltipView.ts#L955-L978",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/apache/echarts/blob/61b75dc7795a78056ba6296446084fafa0b82665/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "图表",
+      "折线图",
+      "提示框"
+    ],
+    "use": "读出日期和数值时避免提示框被边缘截断。",
+    "evidence": "第 221–229 行依据 triggerOn 处理触发，第 533 行进入轴提示逻辑。启用位置约束时，移动提示框前按视图和内容大小修正坐标。",
+    "limits": "未实测渲染。缺失值、单位、触屏入口和可读的数据表由接入方核对。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D09",
+    "name": "Anime.js · 布局变化前后记录",
+    "repo": "https://github.com/juliangarnier/anime",
+    "url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/src/layout/layout.js#L1779-L1785",
+    "license": "MIT",
+    "license_url": "https://github.com/juliangarnier/anime/blob/271ec6787976305647d63cb4d406a8b3ca4fe447/LICENSE.md",
+    "scenes": [
+      "motion",
+      "web"
+    ],
+    "tags": [
+      "图片",
+      "预览",
+      "布局过渡"
+    ],
+    "use": "在缩略图和大图间保留空间关系。",
+    "evidence": "Layout 的 update 按记录、执行修改回调、调用 animate 的顺序工作。第 1215–1226 行记录前处理已有动画。",
+    "limits": "仅核对布局实现。图库、遮罩、关闭焦点和加载错误需自行处理。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D10",
+    "name": "cmdk · 组合输入期间跳过快捷操作",
+    "repo": "https://github.com/dip/cmdk",
+    "url": "https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/cmdk/src/index.tsx#L580-L638",
+    "license": "MIT",
+    "license_url": "https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md",
+    "scenes": [
+      "dashboard",
+      "ai"
+    ],
+    "tags": [
+      "命令面板",
+      "回车",
+      "输入法"
+    ],
+    "use": "中文候选确认与执行命令分开。",
+    "evidence": "按键处理先检查 isComposing、键码 229 和 defaultPrevented，再处理包含 Enter 在内的按键。",
+    "limits": "源码不能保证外部全局快捷键同样防护。仍需真实输入法测试。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D11",
+    "name": "React Toggle Dark Mode · 二态日月开关",
+    "repo": "https://github.com/JoseRFelix/react-toggle-dark-mode",
+    "url": "https://github.com/JoseRFelix/react-toggle-dark-mode/blob/a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a/src/index.tsx#L145-L172",
+    "license": "MIT",
+    "license_url": "https://github.com/JoseRFelix/react-toggle-dark-mode/blob/a3cc623a837a7f3eefbc14af7aec1b5d68d7df9a/LICENSE",
+    "scenes": [
+      "design-system",
+      "web"
+    ],
+    "tags": [
+      "主题",
+      "开关",
+      "深色模式"
+    ],
+    "use": "公开当前开关状态，点击后交给外层决定新值。",
+    "evidence": "按钮默认使用 switch 角色和 aria-checked，支持可访问名称。未阻止默认行为时调用反转布尔值的回调。",
+    "limits": "不含三态偏好、页面配色和持久化。仅核对组件源码。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "D12",
+    "name": "next-themes · 偏好与实际主题",
+    "repo": "https://github.com/pacocoursey/next-themes",
+    "url": "https://github.com/pacocoursey/next-themes/blob/a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb/next-themes/src/index.tsx#L48-L126",
+    "license": "MIT",
+    "license_url": "https://github.com/pacocoursey/next-themes/blob/a7eeabc39cfb37d74ea3d82eac674d0e1851b1cb/license.md",
+    "scenes": [
+      "design-system",
+      "web"
+    ],
+    "tags": [
+      "跟随系统",
+      "主题",
+      "外观设置"
+    ],
+    "use": "独立展示已选偏好与实际外观。",
+    "evidence": "theme 与 resolvedTheme 分开保存，系统模式下解析实际主题，媒体查询变化仅在相应条件下重新应用。",
+    "limits": "只读源码。存储不可用、首屏闪烁和跨窗口变化需按项目复测。",
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "X09",
+    "name": "jackluos · 八个前端项目演示",
+    "url": "https://x.com/jackluos3lpo/status/2137803210048110672",
+    "scenes": [
+      "motion"
+    ],
+    "tags": [
+      "短片",
+      "组件",
+      "微动效"
+    ],
+    "checked": "2026-12-30",
+    "evidence": "约 24 秒短片依次展示 Dock、导航、登录注册、文件上传、图表读数、图片预览、命令搜索与外观切换。",
+    "use": "从短片提取用户操作，再核对组件负责的范围。",
+    "limits": "分段观察画面，不能确定实际依赖、动画参数、网络状态或键盘行为。"
+  }
+]

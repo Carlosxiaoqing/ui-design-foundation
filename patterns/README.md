@@ -2,7 +2,7 @@
 
 # 设计案例 · 按产品与行业
 
-[首页](../README.md) · [按平台](platforms.md) · [按组件](components.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [源码与原帖](sources.md)
+[首页](../README.md) · [按平台](platforms.md) · [按组件](components.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [按输入方式](inputs.md) · [动效与中断](motion.md) · [页面组合](../recipes/README.md) · [源码与原帖](sources.md)
 
 ## 办公协作
 
@@ -19,6 +19,13 @@
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | Web 网页 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 桌面端 |
+| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
+| 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | Web 网页 · 移动 H5 |
+| 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | Web 网页 · 移动 H5 |
+| Dock | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) | Web 网页 |
+| 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | Web 网页 · 移动 H5 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | Web 网页 · 移动 H5 |
 
 ## 电商与服务
 
@@ -35,6 +42,12 @@
 | 批量审批 | [批量审批时，明确全选的范围](cards/paged-selection.md) | Web 网页 |
 | 编辑记录 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) | Web 网页 |
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
+| 筛选商品 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) | 移动 H5 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
+| 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | Web 网页 · 移动 H5 |
+| 导航菜单 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) | Web 网页 · 移动 H5 |
+| 登录 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) | Web 网页 · 移动 H5 |
+| 图片预览 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) | Web 网页 · 移动 H5 |
 
 ## 游戏
 
@@ -46,6 +59,9 @@
 | 预览技能 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) | Web 网页 · 移动 H5 |
 | 暂停游戏 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) | Web 网页 · 移动 H5 · iOS App · Android App · 桌面端 |
 | 查看按键提示 | [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) | 桌面端 |
+| 计时 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) | 移动 H5 |
+| 计分 | [换人前确认本轮分数已保存](cards/score-save.md) | 移动 H5 |
+| 答题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) | 移动 H5 |
 
 ## AI 助手
 
@@ -55,6 +71,10 @@
 | 发送消息 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) | Web 网页 · 移动 H5 |
 | 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | Web 网页 |
 | 搜索命令 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) | Web 网页 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
+| 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | Web 网页 · 移动 H5 |
+| 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | Web 网页 · 移动 H5 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | Web 网页 · 移动 H5 |
 
 ## 效率工具
 
@@ -72,6 +92,18 @@
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | Web 网页 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 桌面端 |
+| 筛选商品 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) | 移动 H5 |
+| 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
+| 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | Web 网页 · 移动 H5 |
+| 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | Web 网页 · 移动 H5 |
+| 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | Web 网页 · 移动 H5 |
+| 导航菜单 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) | Web 网页 · 移动 H5 |
+| Dock | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) | Web 网页 |
+| 登录 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) | Web 网页 · 移动 H5 |
+| 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | Web 网页 · 移动 H5 |
+| 图片预览 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) | Web 网页 · 移动 H5 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | Web 网页 · 移动 H5 |
+| 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | Web 网页 · 移动 H5 |
 
 ## 内容阅读
 
@@ -82,12 +114,19 @@
 | 浏览详情 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) | Web 网页 · 移动 H5 |
 | 浏览详情 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) | Web 网页 |
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
+| 官网 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) | Web 网页 · 移动 H5 |
+| 导航菜单 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) | Web 网页 · 移动 H5 |
+| 图片预览 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) | Web 网页 · 移动 H5 |
+| 主题 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) | Web 网页 · 移动 H5 |
 
 ## 金融与报表
 
 | 任务 | 设计案例 | 平台 |
 |---|---|---|
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
+| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
+| 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | Web 网页 · 移动 H5 |
+| 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | Web 网页 · 移动 H5 |
 
 ## 社交通讯
 
@@ -95,3 +134,12 @@
 |---|---|---|
 | 回看对话 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) | Web 网页 · 移动 H5 |
 | 发送消息 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) | Web 网页 |
+| 登录 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) | Web 网页 · 移动 H5 |
+
+## 教育
+
+| 任务 | 设计案例 | 平台 |
+|---|---|---|
+| 计时 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) | 移动 H5 |
+| 答题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) | 移动 H5 |
+| 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | Web 网页 · 移动 H5 |

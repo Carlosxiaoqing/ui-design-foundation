@@ -12,6 +12,11 @@
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
+## 页面组合
+
+- [微信小程序预约与查单](../../recipes/booking-flow.md)
+- [小程序售后凭证与数量](../../recipes/claim-flow.md)
+
 ## 相关设计案例
 
 - [预约提交时防止重复操作](../../patterns/cards/booking-submit.md)

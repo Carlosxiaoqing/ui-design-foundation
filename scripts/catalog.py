@@ -13,6 +13,7 @@ from urllib.parse import quote, urlsplit
 from urllib.request import HTTPRedirectHandler, build_opener
 
 import patterns
+import guidance
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = "archive/stations.csv"
@@ -34,6 +35,8 @@ SCENES = {
 }
 MARK = "<!-- catalog: 自动生成，编辑对应来源后运行 build -->"
 BLOCKED = "058"
+# Keep film, digital art and historic sites in the archive for explicit research.
+INSPIRATION = {"009", "021", "035", "068"}
 
 
 def require(ok, message):
@@ -126,6 +129,8 @@ def load():
 def status(row):
     if row["id"] == BLOCKED:
         return "人工参考"
+    if row["id"] in INSPIRATION:
+        return "仅供风格研究"
     return row["checked"] + " 局部复核" if row.get("checked") else "原文 · " + row["state"]
 
 
@@ -163,30 +168,45 @@ def table(rows):
     return "\n".join(lines) + "\n"
 
 
+def manual(row):
+    return (row["id"] == BLOCKED or row["id"] in INSPIRATION
+            or (row.get("state") == "历史受限" and not row.get("review")))
+
+
 def load_cards(rows):
-    sources = {r["id"]: r for r in rows if r["id"] != BLOCKED}
+    sources = {r["id"]: r for r in rows if not manual(r)}
     cards = patterns.validate(records("catalog/patterns"), sources)
     return cards, sources
 
 
 def build(rows, write):
     cards, sources = load_cards(rows)
+    recipes = guidance.validate(records("catalog/recipes"), cards, SCENES)
+    demo_html = text(ROOT / "demos/index.html")
+    for card in cards:
+        if "demo" in card:
+            require(f'id="{card["demo"]}"' in demo_html, f"{card['id']} 演示缺失")
     pages = dict(patterns.pages(cards, sources))
+    pages.update(guidance.pages(recipes, cards))
     for scene in SCENES:
         path = ROOT / "scenes" / scene / "README.md"
         doc = text(path)
         intro, mark, _ = doc.partition(MARK)
         require(mark and intro.strip(), f"{path} 缺手工介绍或生成标记")
-        group = sorted((r for r in rows if scene in r["scenes"]), key=lambda r: rank(r, scene))
+        group = sorted((r for r in sources.values() if scene in r["scenes"]), key=lambda r: rank(r, scene))
         require(group, f"{scene} 尚无来源")
         matches = [c for c in cards if any(scene in sources[k]["scenes"] for k in c["refs"])]
         links = "\n".join(f"- [{c['title']}](../../patterns/cards/{c['id']}.md)" for c in matches)
         doc = table(group)
         if links:
             doc = doc.replace("## 可查来源", f"## 相关设计案例\n\n{links}\n\n## 可查来源", 1)
+        plans = [f"- [{r['title']}](../../recipes/{r['id']}.md)" for r in recipes if scene in r["scenes"]]
+        if plans:
+            doc = doc.replace(MARK, MARK + "\n\n## 页面组合\n\n" + "\n".join(plans), 1)
         pages[str(path.relative_to(ROOT))] = intro.rstrip() + "\n\n" + doc
-    for path in (ROOT / "patterns/cards").glob("*.md"):
-        require(str(path.relative_to(ROOT)) in pages, f"请检查已移除或改名的条目 {path.name}")
+    for folder in ("patterns/cards", "recipes"):
+        for path in (ROOT / folder).glob("*.md"):
+            require(str(path.relative_to(ROOT)) in pages, f"请检查已移除或改名的条目 {path.name}")
     changed = []
     for name, content in pages.items():
         path = ROOT / name
@@ -196,7 +216,7 @@ def build(rows, write):
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(content, encoding="utf-8")
     require(write or not changed, f"请运行 build 更新 {', '.join(changed)}")
-    print(f"已检查 {len(cards)} 条设计案例、{len(rows)} 条来源、{len(SCENES)} 个场景。写入 {len(changed)} 页。")
+    print(f"已检查 {len(cards)} 条设计案例、{len(recipes)} 个组合、{len(rows)} 条来源、{len(SCENES)} 个场景。写入 {len(changed)} 页。")
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -248,22 +268,27 @@ def updates(rows, ids):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["pattern", "find", "due", "build", "check", "updates"],
+    parser.add_argument("action", choices=["recommend", "pattern", "find", "due", "build", "check", "updates"],
                         help="仅 updates 明确指定编号后联网查询 GitHub 公开元数据")
     parser.add_argument("terms", nargs="*", help="关键词取交集，支持编号和中文")
     parser.add_argument("--scene", choices=SCENES)
     parser.add_argument("--platform", choices=patterns.PLATFORMS)
     parser.add_argument("--product", choices=patterns.PRODUCTS)
+    parser.add_argument("--input", choices=patterns.INPUTS, help="限定输入方式，推荐单项案例")
+    parser.add_argument("--kind", choices=["pattern", "recipe"], help="推荐单项案例或页面组合")
     for key in ("task", "component", "interaction", "style"):
         parser.add_argument("--" + key, help="按设计条目的对应字段做包含匹配")
     parser.add_argument("--tag", default=[], action="append", help="精确标签，可多次指定")
     parser.add_argument("--days", type=int, default=90, help="due 复核间隔，默认 90 天")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--json", action="store_true", help="含范围、限制和出处")
-    parser.add_argument("--include-manual", action="store_true", help="仅展示 058 限制提示")
+    parser.add_argument("--include-manual", action="store_true", help="find 包含人工参考和历史受限来源")
     args = parser.parse_intermixed_args()
-    facets = (args.product, args.platform, args.component, args.interaction, args.style, args.task)
-    require(not any(facets) or args.action == "pattern", "按平台等条件筛选案例时请使用 pattern 命令")
+    require(not (args.kind or args.input) or args.action == "recommend", "输入方式和类型仅用于 recommend")
+    require(not (args.input and args.kind == "recipe"), "输入方式仅用于单项案例")
+    require(not (args.platform or args.product) or args.action in ("recommend", "pattern"), "平台与产品用于 pattern 或 recommend")
+    require(not any((args.component, args.interaction, args.style, args.task)) or args.action == "pattern",
+            "按组件等字段精确筛选请用 pattern")
     rows = sorted(load(), key=lambda r: rank(r, args.scene))
     if args.action in ("check", "build"):
         return build(rows, args.action == "build")
@@ -271,6 +296,22 @@ def main():
         return updates(rows, args.terms)
     require(args.days >= 0 and (args.limit is None or args.limit > 0), "间隔不得为负，条数应为正")
     cards, sources = load_cards(rows)
+    if args.action == "recommend":
+        require(not args.tag, "按标签筛选请用 pattern 或 find")
+        require(any(t.strip() for t in args.terms) or args.product or args.scene or args.input,
+                "请给出任务关键词、产品、场景或输入方式")
+        recipes = guidance.validate(records("catalog/recipes"), cards, SCENES)
+        result = guidance.recommend(cards, recipes, sources, args)
+        if args.json:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+        else:
+            print(result["note"])
+            for hit in result["matches"] + result["transfer"]:
+                print(f"{hit['id']}  {hit['title']}  [{patterns.labels(hit, 'platforms')}]")
+                print("  命中 · " + " · ".join(hit["reasons"]))
+                print("  " + hit["path"])
+                print("  验收 · " + hit["test"])
+        return
     if args.action == "pattern":
         matches = [c for c in cards if patterns.match(c, args.terms, args, sources)]
         results = [dict(c, path=f"patterns/cards/{c['id']}.md",
@@ -296,7 +337,9 @@ def main():
     cutoff = (date.today() - timedelta(days=args.days)).isoformat()
     matches = []
     for row in rows:
-        if row["id"] == BLOCKED and (not args.include_manual or args.action == "due"):
+        if args.action == "find" and manual(row) and not args.include_manual:
+            continue
+        if args.action == "due" and row["id"] == BLOCKED:
             continue
         if args.scene and args.scene not in row["scenes"]:
             continue

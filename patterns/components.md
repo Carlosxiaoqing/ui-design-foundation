@@ -2,17 +2,21 @@
 
 # 设计案例 · 按组件
 
-[首页](../README.md) · [按产品与行业](README.md) · [按平台](platforms.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [源码与原帖](sources.md)
+[首页](../README.md) · [按产品与行业](README.md) · [按平台](platforms.md) · [按交互](interactions.md) · [按视觉表现](styles.md) · [按输入方式](inputs.md) · [动效与中断](motion.md) · [页面组合](../recipes/README.md) · [源码与原帖](sources.md)
 
 | 组件 | 设计案例 |
 |---|---|
 | HUD | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
-| 主按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
+| 上一题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) |
+| 下一题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) |
+| 主按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
+| 产品预览 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
 | 价格栏 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 侧滑操作按钮 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) |
-| 倒计时 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
+| 保存按钮 | [换人前确认本轮分数已保存](cards/score-save.md) |
+| 倒计时 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) · [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) |
 | 停止按钮 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) |
-| 关闭按钮 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
+| 关闭按钮 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
 | 冷却提示 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
 | 列表 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 列表行 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
@@ -20,51 +24,74 @@
 | 加减按钮 | [购物车数量触及库存上限](cards/cart-quantity.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
 | 加载提示 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
 | 单选按钮 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
-| 单选组 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
+| 单选组 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) · [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
 | 发送按钮 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) |
 | 命令面板 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 商品图片 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) · [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) |
 | 回到底部按钮 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 固定操作区 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
-| 图标按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) |
+| 图标按钮 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
 | 复选框 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
+| 大图 | [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
+| 密码输入框 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
 | 对话输入框 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) |
-| 底部抽屉 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) |
+| 导航栏 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
+| 展开按钮 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
+| 工具栏 | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
+| 底部抽屉 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) |
+| 开关 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
 | 弹窗 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 批量操作栏 | [批量审批时，明确全选的范围](cards/paged-selection.md) |
 | 技能按钮 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) · [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
+| 折线图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
 | 拖动手柄 | [滑动长列表时避免误关底部抽屉](cards/drawer-scroll.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
-| 按钮 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) |
-| 提交按钮 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) |
+| 拖放区 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
+| 指标卡 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) |
+| 提交按钮 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |
 | 搜索框 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 撤销按钮 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
 | 操作按钮 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
-| 数字输入框 | [购物车数量触及库存上限](cards/cart-quantity.md) |
+| 数字输入框 | [购物车数量触及库存上限](cards/cart-quantity.md) · [滑块设置精确值时允许直接输入](cards/range-input.md) |
+| 数据提示 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
+| 数据表 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) · [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
 | 数据表格 | [批量审批时，明确全选的范围](cards/paged-selection.md) · [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
-| 文件上传器 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) |
+| 文件上传器 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
+| 文件列表 | [上传中断后只重试失败文件](cards/upload-recovery.md) |
+| 文件选择按钮 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) |
 | 日历 | [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) |
+| 日月图标 | [外观设置分清固定主题和跟随系统](cards/theme-choice.md) |
+| 暂停按钮 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) |
 | 暂停菜单 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 更多菜单 | [邮件侧滑归档失败后恢复原行](cards/swipe-archive.md) |
 | 标签页 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
+| 标题 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
 | 模态对话框 | [关闭编辑弹窗后，回到列表中的操作位置](cards/dialog-focus-return.md) |
 | 步进器 | [购物车数量触及库存上限](cards/cart-quantity.md) |
 | 消息列表 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
+| 滑块 | [滑块设置精确值时允许直接输入](cards/range-input.md) |
 | 焦点框 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
-| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
+| 状态提示 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |
+| 登录表单 | [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
 | 确认弹窗 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
 | 确认按钮 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) |
+| 筛选项 | [筛选抽屉关闭前区分暂选和已应用](cards/filter-apply.md) |
 | 结果列表 | [命令面板里，退格先删字再返回上层](cards/command-menu-back.md) |
 | 继续按钮 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
-| 缩略图 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
+| 缩略图 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) · [从图库放大预览再返回原缩略图](cards/gallery-return.md) |
 | 范围指示器 | [按住预览技能，拖出松手取消](cards/game-skill-release.md) |
+| 菜单项 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) |
 | 虚拟摇杆 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) |
-| 表单 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) |
+| 表单 | [预约提交时防止重复操作](cards/booking-submit.md) · [预约天数超限时，提示调整后的结束日](cards/booking-date-range.md) · [提交按钮在慢网下只执行一次](cards/submit-once.md) |
+| 计分板 | [换人前确认本轮分数已保存](cards/score-save.md) |
 | 设置弹窗 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 设置面板 | [用手柄进入菜单，返回时找回原焦点](cards/game-menu-focus.md) · [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 设置页 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
 | 购买按钮 | [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |
 | 轻提示 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
-| 选项卡 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
+| 进度条 | [上传中断后只重试失败文件](cards/upload-recovery.md) |
+| 选项卡 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) · [登录和注册切换时只提交当前表单](cards/auth-switch.md) |
 | 通知 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) |
-| 重试按钮 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) |
+| 重试按钮 | [上传多张凭证时只重试失败项](cards/attachment-retry.md) · [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) · [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) · [上传中断后只重试失败文件](cards/upload-recovery.md) |
+| 链接组 | [官网导航在标题和下拉面板间移动时保持展开](cards/nav-disclosure.md) |
 | 键位按钮 | [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) |
+| 题卡 | [一屏一题，返回时保持题目顺序](cards/question-history.md) |

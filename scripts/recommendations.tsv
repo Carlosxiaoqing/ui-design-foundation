@@ -1,0 +1,121 @@
+# 平台	关键词（空格取交集）	前三项应含	可选约束
+web	按钮	button-press
+web	按钮	button-press	--kind pattern
+web	微动效	button-press
+web	登录	auth-switch
+web	官网	product-home
+web	上传	file-intake
+web	图表	chart-probe
+web	主题	theme-choice
+web	命令面板	command-menu-back
+miniapp	上传	attachment-retry
+miniapp	防连点	booking-submit
+android	主题	appearance-preference
+ios	侧滑	swipe-archive
+desktop	手柄	game-menu-focus
+h5	摇杆	game-joystick-multitouch
+web	停止生成	chat-stop	--product ai
+web	跨页	paged-selection	--product office
+web	提交按钮	submit-once
+web	button	button-press
+web	主按钮	button-press	--input pointer
+web	按压	button-press	--input keyboard
+h5	拖出取消	button-press	--input touch
+web	回车 提交	submit-once
+h5	防连点	submit-once
+web	重复提交	submit-once
+web	拒收	file-intake
+h5	附件	file-intake
+web	断网	upload-recovery
+web	重传 上传	upload-recovery
+web	文件列表	upload-recovery
+web	首屏	site-hero
+h5	着陆页	site-hero
+web	试用	site-hero
+web	导航菜单	nav-disclosure
+h5	展开按钮	nav-disclosure
+web	悬停 导航	nav-disclosure
+web	工具栏	dock-focus
+web	dock	dock-focus
+web	键盘聚焦	dock-focus
+web	登录框	auth-switch
+h5	注册	auth-switch
+web	折线图	chart-probe	--product finance
+web	行情	chart-probe
+h5	读图	chart-probe	--input reader
+web	灯箱	gallery-return
+h5	相册	gallery-return
+web	放大 图片	gallery-return
+web	换肤	theme-choice
+web	暗色	theme-choice
+h5	跟随系统	theme-choice
+web	滑块	range-input
+h5	精确输入	range-input
+web	无数据	report-empty
+h5	指标卡	report-empty
+miniapp	预约	booking-submit
+miniapp	日期区间	booking-date-range
+miniapp	日历	booking-date-range
+miniapp	库存	cart-quantity
+miniapp	步进器	cart-quantity
+miniapp	补交附件	attachment-retry
+android	跟随系统	appearance-preference
+ios	归档	swipe-archive
+ios	刻度尺	ruler-adjustment	--input reader
+android	微调	ruler-adjustment
+web	自动滚动	chat-scroll
+h5	回看对话	chat-scroll
+web	中止回答	chat-stop
+web	拼音	chat-ime-enter
+desktop	改键	game-key-rebinding
+desktop	按键冲突	game-key-rebinding
+desktop	手柄断连	game-pause-overlay	--input gamepad
+desktop	按键提示	game-input-prompts
+desktop	返回上级	game-menu-focus
+h5	技能按钮	game-skill-release
+h5	多指触控	game-joystick-multitouch
+ios	角色移动	game-joystick-multitouch
+h5	下拉关闭	drawer-scroll
+h5	购买按钮	stable-actions
+web	轮播	carousel-playback
+web	全选	paged-selection
+web	弹框	dialog-focus-return
+web	快捷面板	command-menu-back
+web	退格	command-menu-back
+web	手动激活	manual-report-tabs
+web	撤销	undo-toast-pause
+web	调整任务顺序	task-reorder-preview
+desktop	PDF	pdf-page-order
+h5	清空	filter-apply
+h5	回合倒计时	round-clock
+h5	存档	score-save
+h5	上一题	question-history
+web	生成摘要	document-summary	--kind recipe
+h5	产品首页	product-home	--kind recipe
+web	账号入口	account-entry	--kind recipe
+web	数据看板	dashboard-read	--kind recipe
+h5	趋势对比	mobile-trend	--kind recipe
+web	命令搜索	command-settings	--kind recipe
+web	图片工具	tool-desk	--kind recipe
+web	商品详情	product-detail	--kind recipe
+web	批量审批	approval-flow	--kind recipe
+web	任务排序	task-board	--kind recipe
+h5	对话页	chat-workspace	--kind recipe
+web	聊天输入	chat-compose	--kind recipe
+miniapp	预约流程	booking-flow	--kind recipe
+miniapp	售后	claim-flow	--kind recipe
+android	安卓设置	mobile-settings	--kind recipe
+h5	战斗操作	touch-play	--kind recipe
+desktop	手柄菜单	controller-menu	--kind recipe
+desktop	键位设置	key-settings	--kind recipe
+h5	轮流计分	party-round	--kind recipe
+h5	移动购物	filter-store	--kind recipe
+web	登录 动画	auth-switch
+web	图表交互	chart-probe
+web	金融 看板	dashboard-read
+web	按键反馈	button-press
+web	按钮动效	button-press
+desktop	按键	game-input-prompts	--input gamepad
+h5	技能 动效	game-skill-release
+h5	文件 动画	upload-recovery
+web	主题 切换	theme-choice

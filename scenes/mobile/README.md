@@ -13,6 +13,13 @@
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
+## 页面组合
+
+- [聚会问答与回合计分](../../recipes/party-round.md)
+- [Android 外观和目标时长](../../recipes/mobile-settings.md)
+- [移动商品筛选与详情返回](../../recipes/filter-store.md)
+- [手机查看指标变化](../../recipes/mobile-trend.md)
+
 ## 相关设计案例
 
 - [用单选组区分跟随系统和固定主题](../../patterns/cards/appearance-preference.md)
@@ -22,6 +29,11 @@
 - [按住预览技能，拖出松手取消](../../patterns/cards/game-skill-release.md)
 - [滑动长列表时避免误关底部抽屉](../../patterns/cards/drawer-scroll.md)
 - [图片和价格陆续加载时保持购买按钮稳定](../../patterns/cards/stable-actions.md)
+- [筛选抽屉关闭前区分暂选和已应用](../../patterns/cards/filter-apply.md)
+- [倒计时暂停后保留本轮剩余时间](../../patterns/cards/round-clock.md)
+- [换人前确认本轮分数已保存](../../patterns/cards/score-save.md)
+- [一屏一题，返回时保持题目顺序](../../patterns/cards/question-history.md)
+- [官网首屏用一个主行动说明下一步](../../patterns/cards/site-hero.md)
 
 ## 可查来源
 
@@ -45,9 +57,6 @@
 | [K03](../../catalog/sources/controls.json) | [PixiJS · 按钮外松开的事件处理](<https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/src/events/EventBoundary.ts#L952-L1025>) · [仓库](<https://github.com/pixijs/pixijs>) · [MIT](<https://github.com/pixijs/pixijs/blob/6c08915bf8e585260852e92762c13fa557fd97bf/LICENSE>)<br>PixiJS · H5 · 技能按钮 · 触控 · 按住 · 拖出取消 · 松开 · 误触 | 按住技能时预览效果，移出按钮显示取消提示，在外部松开时清除预览。父容器要区分取消与普通点击。 | 2026-12-27 局部复核<br>该段代码只说明事件分发。画布外松开、系统打断、技能消耗和冷却逻辑都需要在实际设备上验证。 |
 | [X04](../../catalog/sources/x.json) | [Emil Kowalski · 慢网布局检查](<https://x.com/emilkowalski/status/2127799873571336547>)<br>X · 固定操作区 · 按钮 · 慢网 · 布局偏移 | 在窄屏和宽屏分别模拟慢网，记录资源抵达后按钮是否发生位移。 | 2026-12-27 局部复核<br>仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。 |
 | [006](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L99) | [Apple Design Awards](<https://developer.apple.com/design/awards/>)<br>获奖 · iOS · 体验 · 触控 | 苹果平台获奖产品。研究平台特性与体验理由 | 原文 · 待验证 |
-| [043](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L715) | [Mobbin](<https://mobbin.com/>)<br>流程 · 引导 · 订阅 · 表单 | 真实产品单屏与流程研究入口。不能虚构主库案例 | 原文 · 历史受限 |
-| [044](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L758) | [Page Flows](<https://pageflows.com/>)<br>流程 · 录屏 · 引导 · 支付 | 端到端用户流程研究入口。需要实际观看录屏 | 原文 · 历史受限 |
-| [045](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L794) | [Refero](<https://refero.design/>)<br>组件 · 页面 · 分类 | 页面/组件分类与 DESIGN.md 线索。主库及子站分别核验 | 原文 · 历史受限 |
 | [049](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L948) | [Apple 人机界面指南（HIG）](<https://developer.apple.com/design/human-interface-guidelines/>)<br>iOS · 触控 · 导航 · 输入 | 苹果平台惯例、导航与组件用途。按实际平台核验 | 原文 · 历史已核 |
 | [050](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L999) | [Material Design 3](<https://m3.material.io/>)<br>Android · 组件 · token · 自适应 · 色彩 | 颜色角色、token、组件状态与自适应体系 | 原文 · 历史已核 |
 | [051](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1049) | [Vercel Web Interface Guidelines](<https://vercel.com/design/guidelines>)<br>无障碍 · 表单 · 键盘 · 交互 · 性能 | Web 交互、表单、可访问性与性能检查 | 原文 · 历史已核 |

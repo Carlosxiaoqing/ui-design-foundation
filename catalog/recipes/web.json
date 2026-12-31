@@ -1,0 +1,397 @@
+[
+  {
+    "id": "document-summary",
+    "title": "上传附件并生成摘要",
+    "platforms": [
+      "web",
+      "h5"
+    ],
+    "products": [
+      "ai",
+      "tools"
+    ],
+    "scenes": [
+      "ai",
+      "web"
+    ],
+    "tasks": [
+      "文档摘要",
+      "生成摘要",
+      "上传文件"
+    ],
+    "cards": [
+      "file-intake",
+      "upload-recovery",
+      "submit-once",
+      "chat-stop"
+    ],
+    "goal": "让读者知道哪些文件会被处理，并能安全停止。",
+    "avoid": "纯本地预览无需传输队列。",
+    "layout": [
+      "入口写明文件限制，选择后折叠为添加按钮。",
+      "逐项展示状态，拒收项允许换文件，网络失败只重试本项。",
+      "在「生成摘要」旁解释未就绪原因。接受请求后按能力显示停止或查看结果。"
+    ],
+    "narrow": "点选代替拖放，键盘弹出时保留错误提示和主操作。",
+    "test": "混入超限与网络失败文件，修复后连点生成再停止。确认只发一次，文件顺序和草稿不变。"
+  },
+  {
+    "id": "product-home",
+    "title": "产品官网与试用入口",
+    "platforms": [
+      "web",
+      "h5"
+    ],
+    "products": [
+      "content",
+      "tools"
+    ],
+    "scenes": [
+      "brand",
+      "web"
+    ],
+    "tasks": [
+      "官网",
+      "产品首页",
+      "首屏"
+    ],
+    "cards": [
+      "nav-disclosure",
+      "site-hero",
+      "stable-actions"
+    ],
+    "goal": "让新访客理解用途并打开示例。",
+    "avoid": "高频操作的管理首页优先展示任务。",
+    "layout": [
+      "页头只放主要栏目与已有用户入口。",
+      "标题写用户结果，用一张输出样例佐证。",
+      "主按钮直达试用，次行动显示操作说明。"
+    ],
+    "narrow": "折叠导航，标题与入口排在预览前。",
+    "test": "慢网、长中文、键盘浏览下打开导航再试用，确认按钮不跳位。"
+  },
+  {
+    "id": "account-entry",
+    "title": "从试用进入登录或注册",
+    "platforms": [
+      "web",
+      "h5"
+    ],
+    "products": [
+      "tools",
+      "social"
+    ],
+    "scenes": [
+      "web"
+    ],
+    "tasks": [
+      "注册流程",
+      "账号入口"
+    ],
+    "cards": [
+      "auth-switch",
+      "submit-once",
+      "button-press"
+    ],
+    "goal": "保留用户原本要访问的位置。",
+    "avoid": "组织强制单点登录时直接引导到对应入口。",
+    "layout": [
+      "简述继续后要去哪里。",
+      "模式切换置于共享字段前，错误跟随字段。",
+      "提交后冻结当前模式，失败时保留可复用内容。"
+    ],
+    "narrow": "单列排布，软键盘打开时能滚到主按钮。",
+    "test": "快速切换模式后回车，核对请求目标唯一且返回正确页面。"
+  },
+  {
+    "id": "dashboard-read",
+    "title": "报表看板的筛选与读数",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "finance",
+      "office"
+    ],
+    "scenes": [
+      "dashboard"
+    ],
+    "tasks": [
+      "报表",
+      "看板",
+      "数据看板",
+      "行情"
+    ],
+    "cards": [
+      "manual-report-tabs",
+      "chart-probe",
+      "report-empty"
+    ],
+    "goal": "比较同一口径的趋势和明细。",
+    "avoid": "逐笔密集交易操作需要专门的实时核对流程。",
+    "layout": [
+      "顶栏放区间、单位和数据时间。",
+      "确认报表后才刷新摘要与图表。",
+      "图下明细沿用同一范围，错误时保留条件。"
+    ],
+    "narrow": "日期和值移到图外，表格保留关键列。",
+    "test": "快速切换两份报表，后请求先返回，确认标题、图和表始终对应。"
+  },
+  {
+    "id": "mobile-trend",
+    "title": "手机查看指标变化",
+    "platforms": [
+      "h5"
+    ],
+    "products": [
+      "finance",
+      "tools"
+    ],
+    "scenes": [
+      "mobile",
+      "dashboard"
+    ],
+    "tasks": [
+      "移动看板",
+      "趋势对比"
+    ],
+    "cards": [
+      "chart-probe",
+      "report-empty",
+      "range-input"
+    ],
+    "goal": "选定区间后读出单日数据。",
+    "avoid": "需要同时核对大量序列时改用并排表格。",
+    "layout": [
+      "先列时间范围与单位。",
+      "调节观察天数，确认后更新图和列表。",
+      "固定显示选中日期和值。"
+    ],
+    "narrow": "数字输入作为滑块替代，图上点选不阻断垂直滚动。",
+    "test": "改变天数使选中日期越界，确认旧读数清除，缺失和零分开。"
+  },
+  {
+    "id": "command-settings",
+    "title": "从命令面板进入外观设置",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "ai",
+      "tools",
+      "office"
+    ],
+    "scenes": [
+      "dashboard",
+      "design-system"
+    ],
+    "tasks": [
+      "设置面板",
+      "命令搜索",
+      "外观"
+    ],
+    "cards": [
+      "command-menu-back",
+      "theme-choice",
+      "dialog-focus-return"
+    ],
+    "goal": "快捷找到设置并能回到原工作位置。",
+    "avoid": "只有一个选项时直接展示。",
+    "layout": [
+      "入口保留可点的搜索按钮。",
+      "搜索「外观」进入设置，移交焦点并记住来源。",
+      "标明偏好与实际主题，返回时恢复搜索。"
+    ],
+    "narrow": "用整行单选与明确返回入口。",
+    "test": "候选回车不执行，确认进入后换主题再返回，搜索词和焦点仍在。"
+  },
+  {
+    "id": "tool-desk",
+    "title": "工具栏打开图片预览",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "tools",
+      "content"
+    ],
+    "scenes": [
+      "web",
+      "motion"
+    ],
+    "tasks": [
+      "工具栏",
+      "图片工具"
+    ],
+    "cards": [
+      "dock-focus",
+      "gallery-return",
+      "dialog-focus-return"
+    ],
+    "goal": "在多个工具和预览之间保持上下文。",
+    "avoid": "触屏优先用带文字的固定按钮。",
+    "layout": [
+      "工具栏保留动作名称。",
+      "打开预览只显示相关工具，清晰标出关闭。",
+      "关闭回到原缩略图。"
+    ],
+    "narrow": "可用宽度不足时隐藏放大效果，改为固定命中区。",
+    "test": "放大中按 Esc，然后立即打开另一张，核对图片、焦点和背景输入。"
+  },
+  {
+    "id": "product-detail",
+    "title": "商品详情与图片浏览",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "commerce"
+    ],
+    "scenes": [
+      "web"
+    ],
+    "tasks": [
+      "商品详情",
+      "商品图片"
+    ],
+    "cards": [
+      "carousel-playback",
+      "gallery-return",
+      "stable-actions"
+    ],
+    "goal": "放大查看细节后继续购买。",
+    "avoid": "单张说明图无需轮播。",
+    "layout": [
+      "保留主图比例，操作区与价格相邻。",
+      "轮播先停稳再打开大图。",
+      "关闭回到原图，保留已选规格。"
+    ],
+    "narrow": "把购买区留在安全区内，图片支持点按。",
+    "test": "键盘选第二张后放大再返回，轮播不自动跳走，价格迟到不挤走按钮。"
+  },
+  {
+    "id": "approval-flow",
+    "title": "跨页审批与异常修复",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "office"
+    ],
+    "scenes": [
+      "dashboard"
+    ],
+    "tasks": [
+      "批量审批",
+      "跨页全选"
+    ],
+    "cards": [
+      "paged-selection",
+      "dialog-focus-return",
+      "undo-toast-pause"
+    ],
+    "goal": "准确知道批准了哪些记录。",
+    "avoid": "不可撤销业务不能承诺撤销。",
+    "layout": [
+      "范围提示紧邻计数，分开当前页与全部结果。",
+      "确认前展示影响，完成后单列失败项。",
+      "打开失败项修正，返回原行，仅在后端支持时给撤销。"
+    ],
+    "narrow": "关键列常驻，批量操作显示数量。",
+    "test": "批准 236 项中两项失败，修正一行再返回，重试不重复处理成功项。"
+  },
+  {
+    "id": "task-board",
+    "title": "任务排序与撤销",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "office",
+      "tools"
+    ],
+    "scenes": [
+      "dashboard"
+    ],
+    "tasks": [
+      "任务排序",
+      "看板排序"
+    ],
+    "cards": [
+      "task-reorder-preview",
+      "undo-toast-pause"
+    ],
+    "goal": "移动前能预览，落位后能核对。",
+    "avoid": "后端强制排序时不要提供自由拖动。",
+    "layout": [
+      "展示顺序规则与入口。",
+      "移动时播报目标位置，允许取消。",
+      "保存后展示新位置，支持恢复时提供撤销。"
+    ],
+    "narrow": "用上移下移替代长距离拖动。",
+    "test": "先取消再移动到末尾，暂停提示并撤销，核对服务端顺序。"
+  },
+  {
+    "id": "chat-workspace",
+    "title": "回看历史时控制生成",
+    "platforms": [
+      "web",
+      "h5"
+    ],
+    "products": [
+      "ai"
+    ],
+    "scenes": [
+      "ai"
+    ],
+    "tasks": [
+      "AI对话",
+      "对话页",
+      "消息流"
+    ],
+    "cards": [
+      "chat-scroll",
+      "chat-stop"
+    ],
+    "goal": "输出不抢走阅读位置或下一条草稿。",
+    "avoid": "一次性返回完整结果时无需流式跟随。",
+    "layout": [
+      "消息区按回复分组。",
+      "离开底部后显示新内容入口。",
+      "生成与停止共享操作区，独立保存下一条草稿。"
+    ],
+    "narrow": "输入区留安全边距，收键盘后保留原段落。",
+    "test": "离开底部、编辑下一条、停止并回到最新，核对没有误发或串流。"
+  },
+  {
+    "id": "chat-compose",
+    "title": "中文输入与命令菜单",
+    "platforms": [
+      "web"
+    ],
+    "products": [
+      "ai"
+    ],
+    "scenes": [
+      "ai"
+    ],
+    "tasks": [
+      "聊天输入",
+      "输入法"
+    ],
+    "cards": [
+      "chat-ime-enter",
+      "chat-stop",
+      "command-menu-back"
+    ],
+    "goal": "区分候选、执行命令和发消息。",
+    "avoid": "纯按钮交互无需聊天快捷键。",
+    "layout": [
+      "输入框说明换行方式。",
+      "面板打开时接管命令导航，输入法组词优先。",
+      "关闭面板后恢复草稿，停止与发送按焦点区分。"
+    ],
+    "narrow": "命令入口可点击，长命令换行。",
+    "test": "中文候选、命令确认、发送各按一次回车，核对每次只有一个接收对象。"
+  }
+]

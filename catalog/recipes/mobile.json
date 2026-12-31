@@ -1,0 +1,124 @@
+[
+  {
+    "id": "booking-flow",
+    "title": "微信小程序预约与查单",
+    "platforms": [
+      "miniapp"
+    ],
+    "products": [
+      "commerce",
+      "tools"
+    ],
+    "scenes": [
+      "miniapp"
+    ],
+    "tasks": [
+      "预约流程",
+      "预约查单"
+    ],
+    "cards": [
+      "booking-date-range",
+      "booking-submit"
+    ],
+    "goal": "修正日期后能确认同一笔预约。",
+    "avoid": "仅浏览余量时无需提交锁。",
+    "layout": [
+      "日历旁说明可选范围。",
+      "展示调整后的日期和总天数。",
+      "确认预约，超时先查原编号。"
+    ],
+    "narrow": "底部操作避开安全区，错误可回到日期控件。",
+    "test": "超限后确认调整，连点并模拟响应丢失，核对只产生一个凭证。"
+  },
+  {
+    "id": "claim-flow",
+    "title": "小程序售后凭证与数量",
+    "platforms": [
+      "miniapp"
+    ],
+    "products": [
+      "commerce"
+    ],
+    "scenes": [
+      "miniapp"
+    ],
+    "tasks": [
+      "售后",
+      "补交凭证"
+    ],
+    "cards": [
+      "cart-quantity",
+      "attachment-retry"
+    ],
+    "goal": "按可申请件数整理售后材料。",
+    "avoid": "库存上限不能直接当作可退数量，必须使用订单规则。",
+    "layout": [
+      "展示商品和可申请数量。",
+      "步进调整后列所需材料，逐项上传。",
+      "提交前核对件数和已完成凭证。"
+    ],
+    "narrow": "保留原因和补传按钮，文件名可换行。",
+    "test": "数量触顶后第二张失败，补传只发一次，已选件数不变。"
+  },
+  {
+    "id": "mobile-settings",
+    "title": "Android 外观和目标时长",
+    "platforms": [
+      "android"
+    ],
+    "products": [
+      "tools"
+    ],
+    "scenes": [
+      "mobile"
+    ],
+    "tasks": [
+      "安卓设置",
+      "目标偏好"
+    ],
+    "cards": [
+      "appearance-preference",
+      "ruler-adjustment"
+    ],
+    "goal": "在同一设置页调整外观和时长。",
+    "avoid": "即时计费等敏感数值需额外确认。",
+    "layout": [
+      "设置行展示当前值和单位。",
+      "用独立选择面板显示主题偏好。",
+      "刻度调节后确认保存，取消时还原。"
+    ],
+    "narrow": "大字换行，整行可聚焦，提供步进替代。",
+    "test": "读屏调整一分钟并取消，再切换系统主题，核对时长和偏好独立。"
+  },
+  {
+    "id": "filter-store",
+    "title": "移动商品筛选与详情返回",
+    "platforms": [
+      "h5"
+    ],
+    "products": [
+      "commerce"
+    ],
+    "scenes": [
+      "mobile"
+    ],
+    "tasks": [
+      "商品筛选",
+      "移动购物"
+    ],
+    "cards": [
+      "filter-apply",
+      "drawer-scroll",
+      "stable-actions"
+    ],
+    "goal": "调整筛选并查看商品后能回到原列表。",
+    "avoid": "选项很少时直接平铺。",
+    "layout": [
+      "入口显示已应用数量。",
+      "抽屉内暂选并确认，长列表单独滚动。",
+      "详情预留价格和操作空间，返回还原列表。"
+    ],
+    "narrow": "底部操作不能挡住末项，保留关闭按钮。",
+    "test": "滚动中段下拉、取消、重新筛选再进入详情，返回后条件与位置不变。"
+  }
+]

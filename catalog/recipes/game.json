@@ -1,0 +1,132 @@
+[
+  {
+    "id": "touch-play",
+    "title": "触屏游戏移动与施放",
+    "platforms": [
+      "h5"
+    ],
+    "products": [
+      "game"
+    ],
+    "scenes": [
+      "game-ui",
+      "game-engine"
+    ],
+    "tasks": [
+      "触屏游戏",
+      "战斗操作",
+      "技能按键"
+    ],
+    "cards": [
+      "game-joystick-multitouch",
+      "game-skill-release",
+      "game-pause-overlay"
+    ],
+    "goal": "移动时可瞄准、取消或暂停。",
+    "avoid": "不适合依赖全局暂停的联网对战。",
+    "layout": [
+      "摇杆和技能区分开追踪。",
+      "预览范围避开手指，拖出取消。",
+      "暂停截断触点，继续需要新的按下。"
+    ],
+    "narrow": "横竖屏变化先取消旧操作，重算边距。",
+    "test": "一指移动另一指施放，暂停后松手，恢复不补发技能。"
+  },
+  {
+    "id": "controller-menu",
+    "title": "手柄暂停和返回",
+    "platforms": [
+      "desktop"
+    ],
+    "products": [
+      "game"
+    ],
+    "scenes": [
+      "game-ui"
+    ],
+    "tasks": [
+      "手柄菜单",
+      "断连恢复",
+      "暂停菜单"
+    ],
+    "cards": [
+      "game-menu-focus",
+      "game-pause-overlay",
+      "game-input-prompts"
+    ],
+    "goal": "切换输入设备后继续原任务。",
+    "avoid": "多人共享时间轴先明确暂停权限。",
+    "layout": [
+      "暂停选中继续。",
+      "切入设置记住来源，提示随有效设备输入变化。",
+      "断连保持当前层级，重连由用户继续。"
+    ],
+    "narrow": "长键名缩成两行，焦点不能被裁掉。",
+    "test": "设置中拔掉手柄，重连再返回，焦点回设置且倒计时未走。"
+  },
+  {
+    "id": "key-settings",
+    "title": "桌面游戏改键与恢复",
+    "platforms": [
+      "desktop"
+    ],
+    "products": [
+      "game"
+    ],
+    "scenes": [
+      "game-ui"
+    ],
+    "tasks": [
+      "游戏按键",
+      "键位设置",
+      "按键冲突"
+    ],
+    "cards": [
+      "game-key-rebinding",
+      "game-menu-focus",
+      "game-input-prompts"
+    ],
+    "goal": "改键后同步提示，避免失去返回路径。",
+    "avoid": "仅支持固定映射的设备提供说明即可。",
+    "layout": [
+      "动作名和绑定并排。",
+      "等待新键时保留取消，冲突时解释交换后果。",
+      "成功后刷新提示，失败恢复旧值。"
+    ],
+    "narrow": "保留确认与取消键名，提示文字可换行。",
+    "test": "键盘改键先取消再确认，切回手柄查看提示，验证两套绑定互不覆盖。"
+  },
+  {
+    "id": "party-round",
+    "title": "聚会问答与回合计分",
+    "platforms": [
+      "h5"
+    ],
+    "products": [
+      "game",
+      "education"
+    ],
+    "scenes": [
+      "mobile",
+      "game-ui"
+    ],
+    "tasks": [
+      "聚会问答",
+      "轮流计分"
+    ],
+    "cards": [
+      "question-history",
+      "round-clock",
+      "score-save"
+    ],
+    "goal": "传手机时不漏题、不重计。",
+    "avoid": "在线竞赛需独立服务端计时。",
+    "layout": [
+      "开始前展示队名与回合。",
+      "作答期间题目占主位，暂停停止计时。",
+      "到时锁定分数，保存后交接。"
+    ],
+    "narrow": "题干可滚动，分数与下一队同屏。",
+    "test": "暂停回看前题，恢复到时模拟存储失败，重试后分数仅记一次。"
+  }
+]

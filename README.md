@@ -2,12 +2,17 @@
 
 给设计师、开发者和 AI 助手用的 UI/UX 设计知识库。按用户要完成的动作查找页面、组件和交互方案，每条案例都附有**建议做法、验收步骤和可追溯的参考依据**。
 
-[按产品找案例](patterns/README.md) · [按平台](patterns/platforms.md) · [按组件](patterns/components.md) · [按交互](patterns/interactions.md) · [按视觉表现](patterns/styles.md) · [源码与原帖](patterns/sources.md) · [使用 Skill](SKILL.md)
+[页面组合](recipes/README.md) · [视觉选型](scenes/design-system/visual.md) · [动效与中断](patterns/motion.md) · [离线交互实验室](demos/README.md) · [使用 Skill](SKILL.md)
+
+按 [产品](patterns/README.md)、[平台](patterns/platforms.md)、[输入方式](patterns/inputs.md)、[组件](patterns/components.md)、[交互](patterns/interactions.md) 或 [视觉表现](patterns/styles.md) 查案例。可回查 [源码与原帖](patterns/sources.md) 和 [资料取舍](research/curation.md)。
 
 ## 从一个问题开始
 
 | 你在设计什么 | 可以先看 | 接着看 |
 |---|---|---|
+| 文档生成 | [文件格式错误和传输失败怎么区分](patterns/cards/file-intake.md) | [上传、生成与停止](recipes/document-summary.md) |
+| 产品官网 | [用户第一眼应该看到什么](patterns/cards/site-hero.md) | [从导航到试用](recipes/product-home.md) |
+| 数据看板 | [怎样区分零和未采集](patterns/cards/chart-probe.md) | [筛选与明细同步](recipes/dashboard-read.md) |
 | 游戏设置 | [手柄返回菜单后焦点去哪](patterns/cards/game-menu-focus.md) | [修改键位遇到冲突怎么办](patterns/cards/game-key-rebinding.md) |
 | 触屏游戏 | [一边移动一边释放技能](patterns/cards/game-joystick-multitouch.md) | [按住预览，拖出取消](patterns/cards/game-skill-release.md) |
 | Web 办公审批 | [勾选本页还是全部结果](patterns/cards/paged-selection.md) | [关闭弹窗后如何继续处理下一行](patterns/cards/dialog-focus-return.md) |
@@ -39,12 +44,15 @@
 在仓库根目录使用 Python 3.10 或更高版本，以下命令均可离线运行，仅依赖标准库。
 
 ```sh
+python3 scripts/catalog.py recommend --platform web 提交按钮
+python3 scripts/catalog.py recommend --platform h5 --kind recipe 触屏游戏 --json
+python3 scripts/catalog.py recommend --platform desktop --input gamepad 手柄
 python3 scripts/catalog.py pattern --platform web --product office 跨页
 python3 scripts/catalog.py pattern --component 按钮 --interaction 取消
 python3 scripts/catalog.py pattern --platform miniapp 预约 --json
 python3 scripts/catalog.py find --scene game-ui 手柄
 ```
 
-`pattern` 返回设计案例，`find` 返回参考来源。`--json` 可让 AI 同时读取案例依据、核对日期与适用范围。
+`recommend` 给出匹配理由并区分直接适用和跨平台借鉴。`pattern` 按原条件筛选设计案例，`find` 查参考来源。`--json` 可让 AI 读取组合步骤、案例依据、核对日期与适用范围。
 
 [如何添加设计条目](catalog/README.md) · [初始资料索引与出处](archive/README.md)

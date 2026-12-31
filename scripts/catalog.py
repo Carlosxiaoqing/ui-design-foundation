@@ -36,7 +36,8 @@ SCENES = {
 MARK = "<!-- catalog: 自动生成，编辑对应来源后运行 build -->"
 BLOCKED = "058"
 # Keep film, digital art and historic sites in the archive for explicit research.
-INSPIRATION = {"009", "021", "035", "068"}
+INSPIRATION = {"009", "012", "016", "018", "019", "021", "035", "039", "042", "068"}
+NEEDS_REVIEW = {"026"}
 
 
 def require(ok, message):
@@ -131,6 +132,8 @@ def status(row):
         return "人工参考"
     if row["id"] in INSPIRATION:
         return "仅供风格研究"
+    if row["id"] in NEEDS_REVIEW and not row.get("review"):
+        return "摘要待复核"
     return row["checked"] + " 局部复核" if row.get("checked") else "原文 · " + row["state"]
 
 
@@ -170,7 +173,8 @@ def table(rows):
 
 def manual(row):
     return (row["id"] == BLOCKED or row["id"] in INSPIRATION
-            or (row.get("state") == "历史受限" and not row.get("review")))
+            or ((row.get("state") == "历史受限" or row["id"] in NEEDS_REVIEW)
+                and not row.get("review")))
 
 
 def load_cards(rows):
@@ -195,7 +199,7 @@ def build(rows, write):
         require(mark and intro.strip(), f"{path} 缺手工介绍或生成标记")
         group = sorted((r for r in sources.values() if scene in r["scenes"]), key=lambda r: rank(r, scene))
         require(group, f"{scene} 尚无来源")
-        matches = [c for c in cards if any(scene in sources[k]["scenes"] for k in c["refs"])]
+        matches = [c for c in cards if patterns.in_scene(c, scene, sources)]
         links = "\n".join(f"- [{c['title']}](../../patterns/cards/{c['id']}.md)" for c in matches)
         doc = table(group)
         if links:

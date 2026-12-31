@@ -7,7 +7,7 @@ ALIASES = {
     "按钮": ("主按钮", "图标按钮"), "button": ("按钮",), "cta": ("主按钮", "主行动"),
     "首页": ("首屏",), "弹窗": ("对话框",), "弹框": ("弹窗",), "暗黑": ("深色",),
     "暗色": ("深色",), "换肤": ("主题",), "拖放": ("拖入",), "附件": ("文件",),
-    "数据看板": ("看板",), "行情": ("图表",), "游戏按键": ("按键提示", "键位"),
+    "数据看板": ("看板",), "游戏按键": ("按键提示", "键位"),
     "表单动效": ("切换表单",), "过渡动画": ("过渡",), "图表交互": ("读图",),
     "按键反馈": ("按压", "按键提示"), "按钮动画": ("按压",), "按钮动效": ("按压",),
     "按键": ("键位", "按键提示"), "防连点": ("重复提交",), "动画": ("动效",),
@@ -104,7 +104,7 @@ def recommend(cards, recipes, sources, args):
         if args.product and args.product not in item["products"]:
             continue
         if args.scene and not (args.scene in item["scenes"] if recipe else
-                               any(args.scene in sources[k]["scenes"] for k in item["refs"])):
+                               patterns.in_scene(item, args.scene, sources)):
             continue
         if args.input and (recipe or args.input not in item.get("inputs", [])):
             continue

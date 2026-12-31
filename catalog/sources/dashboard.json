@@ -1,0 +1,67 @@
+[
+  {
+    "id": "D17",
+    "name": "TanStack Query · 请求结果和后台刷新",
+    "url": "https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/docs/framework/react/guides/queries.md#L45-L57",
+    "repo": "https://github.com/TanStack/query",
+    "license": "MIT",
+    "license_url": "https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "查询状态",
+      "空状态",
+      "失败重试",
+      "后台刷新"
+    ],
+    "use": "把首次等待、失败、有结果和后台刷新分开显示。",
+    "evidence": "文档列出 pending、error、success 三种查询状态。isFetching 也会在已有结果的后台刷新期间为真。",
+    "limits": "只核对文档。成功返回的空数组和数值零需要按接口含义区分。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "D18",
+    "name": "TanStack Query · 随条件变化区分查询",
+    "url": "https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/docs/framework/react/guides/query-keys.md#L77-L94",
+    "repo": "https://github.com/TanStack/query",
+    "license": "MIT",
+    "license_url": "https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "查询标识",
+      "筛选",
+      "切换标的"
+    ],
+    "use": "把影响结果的条件纳入查询标识，避免混用不同筛选的结果。",
+    "evidence": "查询函数使用的可变依赖应包含在查询键中，示例用 ID 分隔缓存。",
+    "limits": "只核对文档。查询键不能替代实时订阅管理，迟到消息、断线和恢复需另测。",
+    "checked": "2026-12-31"
+  },
+  {
+    "id": "D19",
+    "name": "Apache ECharts · K 线四价与影线",
+    "url": "https://github.com/apache/echarts/blob/4988b61e378a33f7f754a838fc2e5af63f79c7a8/src/chart/candlestick/candlestickLayout.ts#L72-L120",
+    "repo": "https://github.com/apache/echarts",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/apache/echarts/blob/4988b61e378a33f7f754a838fc2e5af63f79c7a8/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "行情",
+      "K线",
+      "自选股",
+      "图表"
+    ],
+    "use": "用四个不同的值验证提示、实体、上下影线和明细的映射。",
+    "evidence": "该布局从映射后的四个值维度依次读取开、收、最低、最高，用开和收的较大与较小值确定实体端点。",
+    "limits": "只读该版本源码。映射顺序不代表业务接口返回顺序。行情时效、断线和跨标的更新由接入方验证。",
+    "checked": "2026-12-31"
+  }
+]

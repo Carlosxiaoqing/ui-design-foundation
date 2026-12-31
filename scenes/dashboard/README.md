@@ -9,6 +9,8 @@
 | 找到待处理项 | 区分空库、筛选无结果和加载失败。标明当前筛选及范围 |
 | 批处理 | 写出本页选中与跨页全选差别，提交前提示影响范围，部分失败能仅重试失败项 |
 | 返回队列 | 保留排序、筛选、滚动位置与焦点。窄屏优先保留识别和决策列 |
+| 阅读报表 | 区分数值零、未采集、结果为空和请求失败，返回旧值时标出原来的范围 |
+| 查看行情 | 同时核对市场、代码、周期与数据时间，断线和切换标的时防止新标题配旧报价 |
 
 交付时至少展示普通角色、只读角色和请求失败三种状态。
 
@@ -17,6 +19,7 @@
 ## 页面组合
 
 - [报表看板的筛选与读数](../../recipes/dashboard-read.md)
+- [自选股、实时行情与 K 线联动](../../recipes/watchlist-quotes.md)
 - [手机查看指标变化](../../recipes/mobile-trend.md)
 - [从命令面板进入外观设置](../../recipes/command-settings.md)
 - [跨页审批与异常修复](../../recipes/approval-flow.md)
@@ -31,7 +34,8 @@
 - [归档提示保留足够时间让用户撤销](../../patterns/cards/undo-toast-pause.md)
 - [用键盘预览任务位置，确认或取消排序](../../patterns/cards/task-reorder-preview.md)
 - [部分退款时，单独确认有几件商品回库](../../patterns/cards/refund-restock.md)
-- [看板没有数据时区分空结果、零和加载失败](../../patterns/cards/report-empty.md)
+- [区分看板的零值、未采集、空结果和请求失败](../../patterns/cards/report-empty.md)
+- [自选股切换时让 K 线、报价与时间对应同一标的](../../patterns/cards/quote-candles.md)
 - [折线图在边缘也能读出日期、数值和单位](../../patterns/cards/chart-probe.md)
 - [从图库放大预览再返回原缩略图](../../patterns/cards/gallery-return.md)
 
@@ -44,6 +48,9 @@
 | [D08](../../catalog/sources/web.json) | [Apache ECharts · 轴提示定位](<https://github.com/apache/echarts/blob/61b75dc7795a78056ba6296446084fafa0b82665/src/component/tooltip/TooltipView.ts#L955-L978>) · [仓库](<https://github.com/apache/echarts>) · [Apache-2.0](<https://github.com/apache/echarts/blob/61b75dc7795a78056ba6296446084fafa0b82665/LICENSE>)<br>图表 · 折线图 · 提示框 | 读出日期和数值时避免提示框被边缘截断。 | 2026-12-30 局部复核<br>未实测渲染。缺失值、单位、触屏入口和可读的数据表由接入方核对。 |
 | [D10](../../catalog/sources/web.json) | [cmdk · 组合输入期间跳过快捷操作](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/cmdk/src/index.tsx#L580-L638>) · [仓库](<https://github.com/dip/cmdk>) · [MIT](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md>)<br>命令面板 · 回车 · 输入法 | 中文候选确认与执行命令分开。 | 2026-12-30 局部复核<br>源码不能保证外部全局快捷键同样防护。仍需真实输入法测试。 |
 | [D14](../../catalog/sources/web-guides.json) | [W3C WAI · 图表等价数据](<https://www.w3.org/WAI/tutorials/images/complex/>)<br>图表 · 数据表 · 读屏 | 在图形旁提供结构化数据入口。 | 2026-12-30 局部复核<br>页面展示的是复杂图像说明。动态筛选与同步需要单独验证。 |
+| [D17](../../catalog/sources/dashboard.json) | [TanStack Query · 请求结果和后台刷新](<https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/docs/framework/react/guides/queries.md#L45-L57>) · [仓库](<https://github.com/TanStack/query>) · [MIT](<https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/LICENSE>)<br>查询状态 · 空状态 · 失败重试 · 后台刷新 | 把首次等待、失败、有结果和后台刷新分开显示。 | 2026-12-31 局部复核<br>只核对文档。成功返回的空数组和数值零需要按接口含义区分。 |
+| [D18](../../catalog/sources/dashboard.json) | [TanStack Query · 随条件变化区分查询](<https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/docs/framework/react/guides/query-keys.md#L77-L94>) · [仓库](<https://github.com/TanStack/query>) · [MIT](<https://github.com/TanStack/query/blob/294671ddd0ec85a935279821775d6e055ba1db2c/LICENSE>)<br>查询标识 · 筛选 · 切换标的 | 把影响结果的条件纳入查询标识，避免混用不同筛选的结果。 | 2026-12-31 局部复核<br>只核对文档。查询键不能替代实时订阅管理，迟到消息、断线和恢复需另测。 |
+| [D19](../../catalog/sources/dashboard.json) | [Apache ECharts · K 线四价与影线](<https://github.com/apache/echarts/blob/4988b61e378a33f7f754a838fc2e5af63f79c7a8/src/chart/candlestick/candlestickLayout.ts#L72-L120>) · [仓库](<https://github.com/apache/echarts>) · [Apache-2.0](<https://github.com/apache/echarts/blob/4988b61e378a33f7f754a838fc2e5af63f79c7a8/LICENSE>)<br>行情 · K线 · 自选股 · 图表 | 用四个不同的值验证提示、实体、上下影线和明细的映射。 | 2026-12-31 局部复核<br>只读该版本源码。映射顺序不代表业务接口返回顺序。行情时效、断线和跨标的更新由接入方验证。 |
 | [W01](../../catalog/sources/office.json) | [TanStack Table · 分页表格的选择范围](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/docs/framework/react/guide/row-selection.md#L37-L54>) · [仓库](<https://github.com/TanStack/table>) · [MIT](<https://github.com/TanStack/table/blob/1c9b27536fba1a39c809392a47a0554dbcabbf9e/LICENSE>)<br>Web · 办公 · 审批 · 表格 · 复选框 · 跨页全选 · 批量操作 · 筛选 | 为批量审批区分当前页、手动勾选项和全部筛选结果。翻页后仍显示所选总数。 | 2026-12-27 局部复核<br>全表操作受已加载数据限制。处理全部筛选结果需要服务端支持筛选条件、排除项和权限复核。 |
 | [W03](../../catalog/sources/office.json) | [cmdk · 多级命令菜单](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/README.md#L289-L333>) · [仓库](<https://github.com/dip/cmdk>) · [MIT](<https://github.com/dip/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md>)<br>Web · 办公 · 搜索 · 命令面板 · 快捷键 · 键盘 · 返回 · 空状态 | 在命令面板里先选操作，再搜对象。输入有内容时退格删字，输入为空时再退回上层。 | 2026-12-27 局部复核<br>示例展示了可自定义的按键逻辑。根层退出、中文输入法、各层搜索词恢复及异步请求需要单独处理。 |
 | [W10](../../catalog/sources/office.json) | [WooCommerce · 按可回库数量启用复选框](<https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/client/legacy/js/admin/meta-boxes-order.js#L1355-L1423>) · [仓库](<https://github.com/woocommerce/woocommerce>) · [GPL-3.0-or-later](<https://github.com/woocommerce/woocommerce/blob/d162c360ff0310cccc439d6d4a6f246951e6a2dc/plugins/woocommerce/license.txt>)<br>电商 · 售后 · 退款 · 库存 · 复选框 | 办理部分退款时，单列库存变化和不可回库的原因。 | 2026-12-31 局部复核<br>这段逻辑与 11.4.2 一致。只读后台脚本，未验证实际库存变更、退款结果或跨订单保存。 |

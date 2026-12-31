@@ -17,12 +17,15 @@ description: 在设计、实现、调整或评审 Web、H5、iOS、Android、微
 python3 -B scripts/catalog.py recommend --platform web --kind recipe 生成摘要 --json
 python3 -B scripts/catalog.py recommend --platform web --input keyboard 提交按钮 --json
 python3 -B scripts/catalog.py recommend --platform desktop --input gamepad 手柄 --json
+python3 -B scripts/catalog.py recommend --platform h5 --scene motion 技能 --json
 python3 -B scripts/catalog.py pattern --platform miniapp --component 提交按钮 --json
 python3 -B scripts/catalog.py find --scene dashboard 图表 --json
 ```
 
 - 按页面查 [组合](recipes/README.md)，检查目标、排除场景、区块顺序、窄屏和联合验收。按 `steps` 的路径读相关案例及依据。
 - 按控件查 [组件](patterns/components.md)、[输入](patterns/inputs.md)、[交互](patterns/interactions.md)、[动效](patterns/motion.md) 或 [视觉](patterns/styles.md)。需要观察操作时用 [本地演示](demos/README.md)。
+- 查动效用 `pattern --scene motion` 或 `recommend --scene motion`，同时覆盖案例的动效建议与引用的动效资料。查出处用 `find --scene motion`。区分本库的静态替代方案、源码能证明的行为和视频里能看到的变化。
+- 数据看板先判断数据更新方式。按条件查询用 [报表看板](recipes/dashboard-read.md)，实时行情用 [自选股与 K 线](recipes/watchlist-quotes.md)。业务允许的动作由项目规则决定，尤其要核对可退数量、撤回权限与工具调用的实际结果。
 - `matches` 表示符合库内分类的建议。逐条核对证据、日期和限制。只有 `transfer` 时只迁移通用行为，列出需要换用的本地控件和未验证之处。输入冲突时不放宽输入限制。无结果时缩短关键词，尝试 [场景资料](README.md#查设计规范和开源实现)，说明证据缺口。
 - 保留平台边界。Web 键盘支持焦点和取消，触屏保留可点入口，原生和小程序回查宿主组件，游戏区分触点、重映射、断连及暂停。开源示例只用于理解实现，新增依赖前核对兼容性、必要性和许可。
 

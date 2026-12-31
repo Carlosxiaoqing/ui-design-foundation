@@ -23,6 +23,7 @@ python3 scripts/catalog.py find W01 --json
 - `recommend` 按编号、任务、标题、组件、交互和视觉关键词排序，同义词见 [guidance.py](../scripts/guidance.py)。默认最多三项。仅在无同平台结果时单列 `transfer`。指定输入方式后只返回符合条件的案例，不能与组合模式并用。组合通过 `steps` 关联案例路径和依据编号。
 - `pattern` 查案例。平台与产品使用英文分类名，可用 `--help` 查看。任务、组件、交互和视觉表现支持部分匹配。结果中的 `sources` 提供完整来源记录。
 - `find` 查来源，也能通过关联案例的关键词命中。`--scene` 限定资料场景，`--tag` 精确匹配标签。结果中的 `patterns` 列出关联案例。
+- `pattern --scene motion` 和 `recommend --kind pattern --scene motion` 包括有动效字段或关联动效来源的案例。组合按自身场景筛选，来源按自身分类筛选。给案例补动效时，无需给原始来源追加动效分类。
 - 多个条件取交集。关键词用空格分隔，英文忽略大小写。`--limit 3` 限制输出条数，`--json` 便于程序读取。
 
 ## 收录一条新经验
@@ -50,7 +51,7 @@ git diff --check
 
 `build` 从数据生成案例、动效、组合、分类页和各场景中的参考表。再次构建应写入零页。场景页开头的导读可以直接编辑，生成范围由页内的 HTML 注释标识。`check` 只读校验编号、引用、分类、日期、历史清单和生成结果。修改条目短名时，同步调整阅读页文件名与手写链接。
 
-[推荐回归清单](../scripts/recommendations.tsv) 每行包含平台、关键词、预期前三项中的编号和可选筛选条件。补案例时加入实际问法与容易混淆的反例。已配好 Node、Playwright 和 Chromium 时，可另跑 `node scripts/test_demos.cjs`。使用已有 Chrome 时令环境变量 `CHROME_BIN` 指向可执行文件。浏览器测试独立于 Python 离线索引。
+[推荐回归清单](../scripts/recommendations.tsv) 每行包含平台、关键词、预期前三项中的编号和可选筛选条件。每个案例与组合至少覆盖一个实际问法。另测容易混淆的反例。已配好 Node、Playwright 和 Chromium 时，可另跑 `node scripts/test_demos.cjs`。使用已有 Chrome 时令环境变量 `CHROME_BIN` 指向可执行文件。浏览器测试独立于 Python 离线索引。
 
 ## 复查来源
 
@@ -63,4 +64,4 @@ python3 scripts/catalog.py updates W01 A01
 
 在 `research/reviews/YYYY-MM-DD-topic.json` 用数组保存复核记录，每项包含 `id`、`checked`、`url`、`evidence` 和 `limits`。同一来源每天合并为一条。检索和案例页采用最近一次核对的依据，初始链接保留在原记录。若交互行为变化，同步修订关联案例。
 
-[初始资料](../archive/README.md)的标签和场景维护在 [stations.csv](stations.csv)。人工参考、历史受限和限定为风格研究的来源不参与常规检索和案例引用。用 `find --include-manual 068` 按编号查阅。058 继续仅供人工核对。
+[初始资料](../archive/README.md)的标签和场景维护在 [stations.csv](stations.csv)。人工参考、历史受限、摘要待复核和限定为风格研究的来源不参与常规检索和案例引用。用 `find --include-manual 026` 按编号查阅。026 的原始摘要疑似错位，完成复核并登记后才重新开放。058 继续仅供人工核对。

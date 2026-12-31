@@ -1,6 +1,6 @@
 # 3D、图形与渲染
 
-[首页](../../README.md) · [运行时](../game-engine/README.md) · [影像](../motion/README.md)
+[首页](../../README.md) · [运行时](../game-engine/README.md) · [界面动效](../motion/README.md) · [品牌与影像](../brand/README.md)
 
 先回答是否需要三维才能看清产品。需要材质和灯光时看 029、034，网页渲染看 072，着色器原理看 074。将构图、模型、表面、光源分别验证，避免用更复杂的渲染掩盖不清晰的主体。
 
@@ -29,4 +29,3 @@
 | [074](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1685) | [The Book of Shaders](<https://thebookofshaders.com/>)<br>着色器 · 光照 · 噪声 | 着色器学习路径。未读章节不可假称掌握 | 原文 · 历史已核 |
 | [075](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1722) | [Bruno Simon](<https://bruno-simon.com/>)<br>3D · 游戏化 · 作品集 | 游戏化三维作品集。适合展览型体验线索 | 原文 · 待验证 |
 | [076](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1736) | [Lusion](<https://lusion.co/>)<br>WebGL · 性能 · 工作室 | 创意 WebGL 工作室。设性能与降级要求 | 原文 · 待验证 |
-| [042](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L697) | [American Cinematographer](<https://theasc.com/>)<br>摄影 · 灯光 | 摄影与灯光决策访谈。适合影像视觉研究 | 原文 · 待验证 |

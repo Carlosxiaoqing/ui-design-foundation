@@ -41,7 +41,7 @@ web	键盘聚焦	dock-focus
 web	登录框	auth-switch
 h5	注册	auth-switch
 web	折线图	chart-probe	--product finance
-web	行情	chart-probe
+web	行情	watchlist-quotes
 h5	读图	chart-probe	--input reader
 web	灯箱	gallery-return
 h5	相册	gallery-return
@@ -119,3 +119,19 @@ desktop	按键	game-input-prompts	--input gamepad
 h5	技能 动效	game-skill-release
 h5	文件 动画	upload-recovery
 web	主题 切换	theme-choice
+web	工具审批	tool-approval	--product ai
+web	逐项审批	tool-approval	--input keyboard
+web	部分退款	refund-restock	--product commerce
+web	退款回库	refund-restock	--input keyboard
+web	技能	game-skill-release	--scene motion
+web	提交按钮	submit-once	--scene motion
+h5	主题	theme-choice	--scene motion
+web	图表	chart-probe	--scene motion
+web	排序	task-reorder-preview	--scene motion
+web	行情	quote-candles	--kind pattern
+web	K线	quote-candles	--product finance
+h5	自选股	watchlist-quotes	--kind recipe
+h5	实时行情	quote-candles	--input touch
+web	报表	dashboard-read	--kind recipe
+android	阅读目标	mobile-settings	--kind recipe
+miniapp	可退数量	claim-flow	--kind recipe

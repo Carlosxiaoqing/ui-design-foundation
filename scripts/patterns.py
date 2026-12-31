@@ -66,6 +66,13 @@ def context(card):
     return " ".join(words).casefold()
 
 
+def in_scene(card, scene, sources):
+    """动效方案可以来自本库的交互设计，来源仍按其实际内容分类。"""
+    if scene == "motion" and card.get("motion"):
+        return True
+    return any(scene in sources[key]["scenes"] for key in card["refs"])
+
+
 def match(card, terms, args, sources):
     if args.platform and args.platform not in card["platforms"]:
         return False
@@ -76,7 +83,7 @@ def match(card, terms, args, sources):
         if keyword and not any(keyword.casefold() in v.casefold() for v in card.get(field + "s", [])):
             return False
     rows = [sources[k] for k in card["refs"]]
-    if args.scene and not any(args.scene in r["scenes"] for r in rows):
+    if args.scene and not in_scene(card, args.scene, sources):
         return False
     if not set(args.tag).issubset(tag for r in rows for tag in r["tags"]):
         return False

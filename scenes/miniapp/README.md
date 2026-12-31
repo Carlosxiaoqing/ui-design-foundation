@@ -15,7 +15,7 @@
 ## 页面组合
 
 - [微信小程序预约与查单](../../recipes/booking-flow.md)
-- [小程序售后凭证与数量](../../recipes/claim-flow.md)
+- [小程序售后按订单可退数量补交凭证](../../recipes/claim-flow.md)
 
 ## 相关设计案例
 

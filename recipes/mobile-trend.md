@@ -25,5 +25,5 @@
 ## 组件案例与依据
 
 - [折线图在边缘也能读出日期、数值和单位](../patterns/cards/chart-probe.md)
-- [看板没有数据时区分空结果、零和加载失败](../patterns/cards/report-empty.md)
+- [区分看板的零值、未采集、空结果和请求失败](../patterns/cards/report-empty.md)
 - [滑块设置精确值时允许直接输入](../patterns/cards/range-input.md)

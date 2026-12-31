@@ -1,12 +1,19 @@
-# 动效、交互与影像
+# 界面动效与操作反馈
 
 [首页](../../README.md) · [游戏界面](../game-ui/README.md) · [图形](../graphics/README.md)
 
-先按 [动效与中断](../../patterns/motion.md) 查行为，再用 [交互实验室](../../demos/README.md) 对照静态路径。产品演示查 015、017、041，网页叙事查 069、071。没有实际播放时，只能把视频目录当线索。
+先按 [动效与中断](../../patterns/motion.md) 查动作和停止条件，再用 [交互实验室](../../demos/README.md) 对照静态路径。需要更多实现线索时查 054、079。宣传片与风格帧见 [品牌参考](../brand/README.md)。
+
+| 用户正在做什么 | 观察什么 | 复测 |
+|---|---|---|
+| [按下按钮](../../patterns/cards/button-press.md) | 按下即时反馈，命中区不移位 | 拖出后松开，操作次数为零 |
+| [预览技能](../../patterns/cards/game-skill-release.md) | 手指移出时让取消提示可见 | 移出再移回只施放一次 |
+| [阅读报表](../../patterns/cards/chart-probe.md) | 指示线随目标日期变化 | 快速扫过时不重播整图入场 |
+| [切换外观](../../patterns/cards/theme-choice.md) | 区分选中偏好和当前外观 | 关掉过渡仍能读出选中状态 |
 
 本地演示用 160ms 调整按钮底色与图标，210ms 显示预览。它们是可调的示例值。导航的等待用于容错，计时器的剩余时间来自业务状态，两者都应独立于动画时长。用产品原有的时序与缓动替换示例值。
 
-**逐个动作记录**　谁触发、哪个对象变化、多久能继续操作、如何中断、用户减少动态效果时显示什么。用连续点击、反向手势和低性能设备复测。视频只在需要镜头叙事时采用，避免给高频操作增加等待。
+**查找范围**　案例包含动效建议或引用了动效来源即可入选。下方来源表只列动效资料。组件行为查源码，视觉表现可查短片，未测量的时长不作为通用参数。
 
 <!-- catalog: 自动生成，编辑对应来源后运行 build -->
 
@@ -16,15 +23,41 @@
 
 ## 相关设计案例
 
+- [预约提交时防止重复操作](../../patterns/cards/booking-submit.md)
+- [用单选组区分跟随系统和固定主题](../../patterns/cards/appearance-preference.md)
+- [邮件侧滑归档失败后恢复原行](../../patterns/cards/swipe-archive.md)
+- [上传多张凭证时只重试失败项](../../patterns/cards/attachment-retry.md)
 - [用刻度尺设置时长，让读屏值与显示值一致](../../patterns/cards/ruler-adjustment.md)
+- [AI 回复持续生成时保留用户的阅读位置](../../patterns/cards/chat-scroll.md)
+- [发送后可以停止生成并继续编辑](../../patterns/cards/chat-stop.md)
+- [用手柄进入菜单，返回时找回原焦点](../../patterns/cards/game-menu-focus.md)
+- [双指操作时保持摇杆连续移动](../../patterns/cards/game-joystick-multitouch.md)
+- [按住预览技能，拖出松手取消](../../patterns/cards/game-skill-release.md)
+- [打开暂停菜单时同时冻结单机对局](../../patterns/cards/game-pause-overlay.md)
+- [切换键鼠和手柄时，按最近的操作更新按键提示](../../patterns/cards/game-input-prompts.md)
 - [滑动长列表时避免误关底部抽屉](../../patterns/cards/drawer-scroll.md)
 - [按钮按下有反馈，移出松手可取消](../../patterns/cards/button-press.md)
+- [图片和价格陆续加载时保持购买按钮稳定](../../patterns/cards/stable-actions.md)
 - [浏览商品轮播时，焦点移出后仍保持暂停](../../patterns/cards/carousel-playback.md)
+- [关闭编辑弹窗后，回到列表中的操作位置](../../patterns/cards/dialog-focus-return.md)
+- [命令面板里，退格先删字再返回上层](../../patterns/cards/command-menu-back.md)
+- [报表标签页先移动焦点，确认后再加载](../../patterns/cards/manual-report-tabs.md)
+- [归档提示保留足够时间让用户撤销](../../patterns/cards/undo-toast-pause.md)
 - [用键盘预览任务位置，确认或取消排序](../../patterns/cards/task-reorder-preview.md)
 - [筛选抽屉关闭前区分暂选和已应用](../../patterns/cards/filter-apply.md)
+- [倒计时暂停后保留本轮剩余时间](../../patterns/cards/round-clock.md)
+- [一屏一题，返回时保持题目顺序](../../patterns/cards/question-history.md)
+- [提交按钮在慢网下只执行一次](../../patterns/cards/submit-once.md)
+- [上传前分开显示可用文件和拒收原因](../../patterns/cards/file-intake.md)
+- [上传中断后只重试失败文件](../../patterns/cards/upload-recovery.md)
+- [官网首屏用一个主行动说明下一步](../../patterns/cards/site-hero.md)
+- [官网导航在标题和下拉面板间移动时保持展开](../../patterns/cards/nav-disclosure.md)
 - [工具栏图标靠近时放大而点击区不跳动](../../patterns/cards/dock-focus.md)
 - [登录和注册切换时只提交当前表单](../../patterns/cards/auth-switch.md)
+- [折线图在边缘也能读出日期、数值和单位](../../patterns/cards/chart-probe.md)
 - [从图库放大预览再返回原缩略图](../../patterns/cards/gallery-return.md)
+- [外观设置分清固定主题和跟随系统](../../patterns/cards/theme-choice.md)
+- [滑块设置精确值时允许直接输入](../../patterns/cards/range-input.md)
 
 ## 可查来源
 
@@ -47,34 +80,9 @@
 | [X01](../../catalog/sources/x.json) | [Emil Kowalski · Vaul 1.0](<https://x.com/emilkowalski/status/1839340372327305536>)<br>X · 抽屉 · React · Vaul | 从作者发布记录追溯移动端抽屉的实现。 | 2026-12-27 局部复核<br>仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。 |
 | [X07](../../catalog/sources/x.json) | [Amir Salihefendić · Todoist 键盘排序预告](<https://x.com/amix3k/status/2123463985773396106>)<br>X · Todoist · 任务列表 · 排序 · 键盘导航 · 焦点描边 | 用行轮廓标出正在移动的任务，用插入线指明目标位置。 | 2026-12-29 局部复核<br>原帖是预告。画面只支持移动中的视觉反馈，无法确认正式版本的快捷键、取消逻辑或读屏效果。 |
 | [X08](../../catalog/sources/x.json) | [Native Cook · 项目工时刻度尺](<https://x.com/nativecookdev/status/2128490332686070150>)<br>X · 刻度尺 · 时间选择 · 微动效 · 确认 | 让目标时长和单位固定在视线内，用相邻刻度提示增减方向。 | 2026-12-30 局部复核<br>只核对原帖文字与视频画面。无法确认箭头的步长、保存时机、读屏或减少动态效果的表现。 |
-| [005](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L85) | [The Motion Awards](<https://motionawards.com/>)<br>片头 · 动效 · 品牌 | 品牌动效、片头与动态表达。偏宣传视觉 | 原文 · 待验证 |
-| [011](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L169) | [Annecy 安纳西国际动画节](<https://www.annecyfestival.com/>)<br>动画 · 插画 · 叙事 | 动画美术和叙事节奏。用于插画及内容表达 | 原文 · 待验证 |
-| [012](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L183) | [Ciclope Festival](<https://www.ciclopefestival.com/>)<br>影片 · 剪辑 · 摄影 | 按导演、摄影、剪辑等工种研究表达。非组件参考 | 原文 · 待验证 |
-| [013](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L201) | [Motionographer](<https://motionographer.com/>)<br>动效 · 作品 · 幕后 | 动态作品与幕后思路。适合品牌运动语言 | 原文 · 待验证 |
-| [014](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L215) | [STASH](<https://www.stashmedia.tv/>)<br>动效 · 商业 · 幕后 | 商业动态片库及幕后。有历史付费标记 | 原文 · 待验证 |
-| [015](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L234) | [Art of the Title](<https://www.artofthetitle.com/>)<br>片头 · 分镜 · 转场 | 片头设计与创作过程。可借叙事分拍 | 原文 · 待验证 |
-| [016](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L248) | [Vimeo Staff Picks](<https://vimeo.com/channels/staffpicks>)<br>短片 · 镜头 · 节奏 | 精选短片的镜头和节奏。偏内容表达 | 原文 · 待验证 |
-| [017](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L262) | [Behance 动态设计专区](<https://www.behance.net/galleries/motion>)<br>分镜 · 情绪板 · 风格帧 | 情绪板、风格帧、分镜到成片的组织方法 | 原文 · 待验证 |
-| [018](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L276) | [Short of the Week](<https://www.shortoftheweek.com/>)<br>短片 · 叙事 | 独立短片叙事。辅助解释复杂内容 | 原文 · 待验证 |
-| [019](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L290) | [Directors Notes](<https://directorsnotes.com/>)<br>制作 · 镜头 · 访谈 | 导演访谈与制作约束。偏影像生产参考 | 原文 · 待验证 |
-| [020](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L304) | [Sakugabooru](<https://www.sakugabooru.com/>)<br>动作 · 角色 · 动画 | 动作片段与节奏。只在角色动画需求时研究 | 原文 · 待验证 |
-| [026](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L405) | [Ordinary Folk](<https://www.ordinaryfolk.co/>)<br>工作室 · 待纠错 | 工作室官网。原文摘要疑似错位，能力待补核 | 原文 · 待验证 |
-| [036](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L608) | [ShotDeck](<https://shotdeck.com/>)<br>电影 · 构图 · 场景 | 按场景条件查影视画面。有历史付费标记 | 原文 · 待验证 |
-| [037](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L627) | [FILMGRAB](<https://film-grab.com/>)<br>电影 · 构图 · 色彩 | 单片关键帧的色彩、光线和构图研究 | 原文 · 待验证 |
-| [038](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L641) | [StillsLab](<https://stillslab.com/>)<br>电影 · 情绪板 | 影视画面条件检索。用于视觉情绪板 | 原文 · 待验证 |
-| [039](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L655) | [Flim](<https://flim.ai/>)<br>电影 · 画面 · 搜索 | 语义检索影视画面。不替代产品流程依据 | 原文 · 待验证 |
-| [040](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L669) | [EyeCannndy](<https://eyecannndy.com/>)<br>剪辑 · 镜头 · 转场 | 镜头与剪辑手法词汇。用于宣传或动效沟通 | 原文 · 待验证 |
-| [041](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L683) | [StudioBinder 镜头语言指南](<https://www.studiobinder.com/blog/ultimate-guide-to-camera-shots/>)<br>机位 · 镜头 · 分镜 | 景别、机位和运镜概念。非页面组件规范 | 原文 · 待验证 |
-| [042](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L697) | [American Cinematographer](<https://theasc.com/>)<br>摄影 · 灯光 | 摄影与灯光决策访谈。适合影像视觉研究 | 原文 · 待验证 |
 | [079](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1778) | [Motion 官方示例](<https://motion.dev/examples>)<br>动效 · 示例 · 交互 | 界面动效实现示例。部分源码历史标为付费 | 原文 · 待验证 |
 | [080](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1797) | [React Bits](<https://reactbits.dev/>)<br>React · 动效 · 组件 | React 视觉动画组件线索。只选有任务价值的效果 | 原文 · 待验证 |
 | [004](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L71) | [The FWA](<https://thefwa.com/>)<br>实验 · 互动 · WebGL · 声音 | 实验交互、声音与 WebGL 方向。评估实现成本 | 原文 · 待验证 |
-| [022](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L333) | [BUCK](<https://buck.co/>)<br>品牌 · 动效 · 工作室 | 工作室作品集。候选品牌与动态表达研究 | 原文 · 待验证 |
-| [023](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L351) | [ManvsMachine](<https://mvsm.com/>)<br>3D · 动效 · 工作室 | 工作室作品集。候选三维动态视觉研究 | 原文 · 待验证 |
-| [024](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L369) | [Oddfellows](<https://oddfellows.tv/>)<br>插画 · 角色 · 2D | 原文称插画与 2D 角色动画方向。需实看 | 原文 · 待验证 |
-| [025](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L387) | [Golden Wolf](<https://www.goldenwolf.tv/>)<br>角色 · 卡通 · 色彩 | 原文称高饱和街头卡通方向。需实看 | 原文 · 待验证 |
-| [031](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L504) | [befores & afters](<https://beforesandafters.com/>)<br>特效 · 对比 · 幕后 | 视效前后对照与幕后。偏效果解释 | 原文 · 待验证 |
-| [032](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L518) | [fxguide](<https://www.fxguide.com/>)<br>视效 · 技术 · 管线 | 视效技术与生产管线。面向专业实现 | 原文 · 待验证 |
 | [054](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1204) | [60fps](<https://60fps.design/>)<br>手势 · 微交互 · 反馈 · 动效 | 按手势、模式、效果和元素研究微交互。视频另看 | 原文 · 历史已核 |
 | [055](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1251) | [Spotted in Prod](<https://www.spottedinprod.com/>)<br>iOS · 手势 · 录屏 | iOS 真实交互片段候选。原文未实际播放 | 原文 · 待验证 |
 | [069](https://github.com/Carlosxiaoqing/ui-design-foundation/blob/15c8869721a4b9fabb1abbd61810223bdc640cc7/100%E8%AE%BE%E8%AE%A1%E7%AB%99-%E5%8E%9F%E5%A7%8B%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%83%BD%E5%8A%9B%E7%B4%A2%E5%BC%95-2026-12-06.md?plain=1#L1591) | [Codrops](<https://tympanus.net/codrops/>)<br>实验 · 交互 · 源码 | 创意前端教程、演示和源码线索 | 原文 · 待验证 |

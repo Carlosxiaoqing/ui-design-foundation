@@ -1,8 +1,8 @@
-# 本轮取舍与验收
+# 资料取舍与验收
 
 [首页](../README.md) · [原始资料](../archive/README.md) · [维护方法](../catalog/README.md)
 
-基线为 [df393a3](https://github.com/Carlosxiaoqing/ui-design-foundation/commit/df393a37e19015dff3d41e7caa259fd0806c21a7)。本轮核对了 [jackluos 的短片](https://x.com/jackluos3lpo/status/2137803210048110672) 和对应仓库的具体文档或源码。来源 D01–D12 在 [记录](../catalog/sources/web.json) 中固定了提交、行号、许可及阅读边界。X09 记录视频观察。上游未安装运行。
+第一轮的基线为 [df393a3](https://github.com/Carlosxiaoqing/ui-design-foundation/commit/df393a37e19015dff3d41e7caa259fd0806c21a7)。当时核对了 [jackluos 的短片](https://x.com/jackluos3lpo/status/2137803210048110672) 和对应仓库的具体文档或源码。来源 D01–D12 在 [记录](../catalog/sources/web.json) 中固定了提交、行号、许可及阅读边界。X09 记录视频观察。上游未安装运行。
 
 ## 从项目提取的行为
 
@@ -23,16 +23,33 @@
 - 009、021、035 属于影片或数字艺术，068 适合历史网页风格研究。它们与可用性依据有明显距离，改为显式查阅。原始索引保留，运行 `python3 -B scripts/catalog.py find 068 --include-manual` 即可查到。058 保持原有人工限制。
 - 原有 27 个任务保留稳定链接。「游戏菜单」里过宽的「按钮」改为「菜单项」，避免把查普通按钮的人引向游戏暂停。按压动作、刻度尺与侧滑归档中重复的替代说明已合并。
 
-## 可以考虑进一步精简的内容
+## 存量复核
 
-| 候选 | 现有问题 | 建议与保留条件 |
+以 [4df0a76](https://github.com/Carlosxiaoqing/ui-design-foundation/commit/4df0a762f3a87ff0b256bcac03de87e6fc71cc89) 为基线，保留原有 45 个案例、20 个组合的链接和 100 条原始索引。分类调整见 [场景与标签](../catalog/stations.csv)。
+
+### 收紧动效来源，补全案例检索
+
+[界面动效](../scenes/motion/README.md) 的默认来源从 51 条减到 26 条。移出的 25 条仍可按编号查阅。
+
+| 去向 | 编号 | 用途 |
 |---|---|---|
-| 015、017、041 在交互动效导读中的位置 | 标题设计、影片和镜头语言容易把高频操作引向演示效果 | 如后续只服务产品界面，可将这三个入口集中到品牌参考。仍需产品宣传片时保留 |
-| X07 键盘排序预告 | 预告能证明画面，无法证明正式版快捷键和读屏效果 | 若不再需要视觉出处，可从排序卡移除预告引用，保留 W06、W07、I08 的交互依据 |
-| 043–047 的历史记录 | 主库访问情况尚未重新核实 | 维持归档。若有可直接引用的具体流程，优先用它替换泛站链接 |
+| [品牌](../scenes/brand/README.md) | 005、011、013–015、017、022、024、025、036–038、040、041 | 叙事、分镜、构图和视觉定调。片头节奏无法决定控件响应时间 |
+| [图形](../scenes/graphics/README.md) | 023、031、032 | 三维和视效制作 |
+| [游戏](../scenes/game-ui/README.md) | 020 | 角色动作研究。按键反馈另查操作案例 |
+| 仅供风格研究 | 012、016、018、019、039、042 | 摄影、导演与影视制作，按需加 `--include-manual` 查阅 |
+| 摘要待复核 | 026 | 资料疑似错位，登记复核后再开放 |
+
+按动效查案例时，同时检查案例自身的动效说明和来源分类。命令行检索、推荐和场景页使用同一规则，原有的 35 个动效案例全部可查，修复前按场景只能查到 9 个。案例中的设计建议仍需在目标产品验证。
+
+### 调整引用和页面组合
+
+- [抽屉](../patterns/cards/drawer-scroll.md) 移除 X01，[聊天跟随](../patterns/cards/chat-scroll.md) 与 [停止生成](../patterns/cards/chat-stop.md) 移除 X03。发布消息和项目简介无法证明操作条件。[任务排序](../patterns/cards/task-reorder-preview.md) 保留 X07 作为画面参考，交互依据见 W06、W07、I08。
+- [报表空状态](../patterns/cards/report-empty.md) 移除 D08，提示框定位仍见 [图表读数](../patterns/cards/chart-probe.md)。新增的 [D17–D19](../catalog/sources/dashboard.json) 分别记录 TanStack Query 的请求状态、查询标识与 ECharts 的 K 线字段映射。空值和零的含义由业务接口定义。
+- [报表看板](../recipes/dashboard-read.md) 聚焦筛选和读数。新增 [自选股行情](../recipes/watchlist-quotes.md) 和 [切换标的案例](../patterns/cards/quote-candles.md)，单独验证迟到报价、断线提示及四价映射。此处只提供设计与验收步骤，未接入真实行情。
+- [跨页审批](../recipes/approval-flow.md) 按权限和时限决定能否撤回。[小程序售后](../recipes/claim-flow.md) 使用订单可退数量。[Android 阅读设置](../recipes/mobile-settings.md) 统一刻度、按钮和读屏调整步长。
 
 ## 复测边界
 
-- 从 27 个旧案例扩至 43 个任务，新增 20 个组合。基线 Web「登录」「官网」「上传」「图表」「主题」「提交按钮」未命中案例。本轮 [推荐清单](../scripts/recommendations.tsv) 用任务和组件约束验证目标排入前三。多词取交集，仅对配置过的别名扩展。清单验证固定问法，不能代表自由语言查询的准确率。
+- 本次复核后共 46 个案例、21 个组合和 179 条来源，来源总数包含人工查阅项。[推荐清单](../scripts/recommendations.tsv) 的 136 组固定查询覆盖所有案例与组合，检查目标是否排入前三。多词取交集，仅对配置过的别名扩展。结果不能代表自由语言查询的准确率。
 - [浏览器回归](../scripts/test_demos.cjs) 使用独立 Chrome 会话，在 1280 像素鼠标环境和 360 像素触屏模拟、减少动效环境走完 [12 个示例](../demos/README.md)。包括上传拒收、超时查单、缺值、模拟组词事件、焦点恢复、按键移出取消等。脚本断言无外部页面请求。
 - 浏览器示意不覆盖微信宿主、原生 App、物理手柄、真实读屏软件、真实输入法、服务器去重或上游运行时。移植后在目标平台按卡片中的步骤重测。

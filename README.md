@@ -12,7 +12,8 @@
 |---|---|---|
 | 文档生成 | [文件格式错误和传输失败怎么区分](patterns/cards/file-intake.md) | [上传、生成与停止](recipes/document-summary.md) |
 | 产品官网 | [用户第一眼应该看到什么](patterns/cards/site-hero.md) | [从导航到试用](recipes/product-home.md) |
-| 数据看板 | [怎样区分零和未采集](patterns/cards/chart-probe.md) | [筛选与明细同步](recipes/dashboard-read.md) |
+| 数据看板 | [怎样区分零、未采集和请求失败](patterns/cards/report-empty.md) | [筛选与明细同步](recipes/dashboard-read.md) |
+| 自选股行情 | [切换股票后防止旧报价混入](patterns/cards/quote-candles.md) | [自选股、报价与 K 线联动](recipes/watchlist-quotes.md) |
 | 游戏设置 | [手柄返回菜单后焦点去哪](patterns/cards/game-menu-focus.md) | [修改键位遇到冲突怎么办](patterns/cards/game-key-rebinding.md) |
 | 触屏游戏 | [一边移动一边释放技能](patterns/cards/game-joystick-multitouch.md) | [按住预览，拖出取消](patterns/cards/game-skill-release.md) |
 | Web 办公审批 | [勾选本页还是全部结果](patterns/cards/paged-selection.md) | [关闭弹窗后如何继续处理下一行](patterns/cards/dialog-focus-return.md) |
@@ -45,6 +46,8 @@
 
 ```sh
 python3 scripts/catalog.py recommend --platform web 提交按钮
+python3 scripts/catalog.py recommend --scene motion --platform h5 技能
+python3 scripts/catalog.py recommend --platform web --kind recipe 行情
 python3 scripts/catalog.py recommend --platform h5 --kind recipe 触屏游戏 --json
 python3 scripts/catalog.py recommend --platform desktop --input gamepad 手柄
 python3 scripts/catalog.py pattern --platform web --product office 跨页

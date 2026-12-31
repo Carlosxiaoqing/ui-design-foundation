@@ -6,7 +6,7 @@
 
 比较同一口径的趋势和明细。
 
-**不适用场景**　逐笔密集交易操作需要专门的实时核对流程。
+**不适用场景**　自选股切换、K 线和持续报价使用独立的行情流程。
 
 ## 页面顺序
 
@@ -26,4 +26,4 @@
 
 - [报表标签页先移动焦点，确认后再加载](../patterns/cards/manual-report-tabs.md)
 - [折线图在边缘也能读出日期、数值和单位](../patterns/cards/chart-probe.md)
-- [看板没有数据时区分空结果、零和加载失败](../patterns/cards/report-empty.md)
+- [区分看板的零值、未采集、空结果和请求失败](../patterns/cards/report-empty.md)

@@ -19,7 +19,7 @@
 | 归档文档 | [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) | Web 网页 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | Web 网页 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 桌面端 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | Web 网页 · 移动 H5 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | Web 网页 · 移动 H5 |
 | 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | Web 网页 · 移动 H5 |
@@ -127,7 +127,8 @@
 | 任务 | 设计案例 | 平台 |
 |---|---|---|
 | 浏览报表 | [报表标签页先移动焦点，确认后再加载](cards/manual-report-tabs.md) | Web 网页 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | Web 网页 · 移动 H5 |
+| 自选股 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) | Web 网页 · 移动 H5 |
 | 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | Web 网页 · 移动 H5 |
 | 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | Web 网页 · 移动 H5 |
 

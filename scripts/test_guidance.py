@@ -36,6 +36,56 @@ class GuidanceTest(unittest.TestCase):
                 covered.add(expected)
         self.assertGreaterEqual(len(seen), 100)
         self.assertTrue({r["id"] for r in self.recipes} <= covered)
+        self.assertTrue({c["id"] for c in self.cards} <= covered)
+
+    def test_motion_paths_agree(self):
+        # Sources keep their own scenes. Authored motion guidance also qualifies a card.
+        expected = {c["id"] for c in self.cards if c.get("motion") or
+                    any("motion" in self.sources[k]["scenes"] for k in c["refs"])}
+        self.assertIn("game-skill-release", expected)
+        self.assertTrue(patterns.in_scene({"refs": ["D01"]}, "motion", self.sources))
+        self.assertFalse(patterns.in_scene({"refs": ["D14"]}, "motion", self.sources))
+        self.assertEqual(expected, {c["id"] for c in results("pattern", "--scene", "motion")})
+        hits = results("recommend", "--scene", "motion", "--kind", "pattern",
+                       "--limit", str(len(self.cards)))["matches"]
+        self.assertEqual(expected, {c["id"] for c in hits})
+        scene = (catalog.ROOT / "scenes/motion/README.md").read_text()
+        for card in self.cards:
+            self.assertEqual(card["id"] in expected, f"cards/{card['id']}.md)" in scene)
+        self.assertFalse(results("recommend", "--scene", "motion", "--input", "keyboard",
+                                 "--platform", "web", "技能")["matches"])
+
+    def test_motion_source_routes(self):
+        moved = set("005 011 012 013 014 015 016 017 018 019 020 022 023 024 025 "
+                    "026 031 032 036 037 038 039 040 041 042".split())
+        active = {r["id"] for r in results("find", "--scene", "motion")}
+        self.assertFalse(moved & active)
+        self.assertTrue({"054", "079", "X07", "D01"} <= active)
+        all_rows = {r["id"]: r for r in results("find", "--include-manual")}
+        self.assertTrue(moved <= all_rows.keys())
+        for key in moved:
+            self.assertNotIn("motion", all_rows[key]["scenes"])
+        self.assertIn("brand", all_rows["015"]["scenes"])
+        self.assertIn("graphics", all_rows["031"]["scenes"])
+        self.assertIn("角色动画", all_rows["020"]["tags"])
+
+    def test_reference_pruning(self):
+        for key, expected in (("X01", []), ("X03", []), ("X07", ["task-reorder-preview"]),
+                              ("D08", ["chart-probe"])):
+            self.assertEqual(results("find", key)[0]["patterns"], expected)
+        cards = {c["id"]: c for c in self.cards}
+        self.assertTrue({"D17", "D18"} <= set(cards["report-empty"]["refs"]))
+        self.assertTrue({"W06", "W07", "I08", "X07"} <= set(cards["task-reorder-preview"]["refs"]))
+        self.assertNotIn("undo-toast-pause", next(r["cards"] for r in self.recipes
+                                                  if r["id"] == "approval-flow"))
+
+    def test_watchlist_is_distinct_from_reports(self):
+        for platform in ("web", "h5"):
+            for term in ("行情", "K线", "K 线", "自选股"):
+                cards = results("pattern", "--platform", platform, term)
+                self.assertEqual([c["id"] for c in cards], ["quote-candles"])
+                hits = results("recommend", "--platform", platform, term)["matches"]
+                self.assertEqual({h["id"] for h in hits}, {"watchlist-quotes", "quote-candles"})
 
     def test_transfer_and_empty(self):
         resp = results("recommend", "--platform", "ios", "跟随系统")
@@ -65,7 +115,8 @@ class GuidanceTest(unittest.TestCase):
                 patterns.validate([(dict(sample, **changes), "invalid")], self.sources)
 
     def test_manual_sources(self):
-        for key in ("009", "021", "035", "043", "044", "045", "046", "047", "058", "068"):
+        for key in ("009", "012", "016", "018", "019", "021", "026", "035", "039", "042",
+                    "043", "044", "045", "046", "047", "058", "068"):
             self.assertNotIn(key, self.sources)
             self.assertEqual(results("find", key), [])
             self.assertEqual(results("find", key, "--include-manual")[0]["id"], key)
@@ -74,7 +125,7 @@ class GuidanceTest(unittest.TestCase):
         ids = {ref for card in self.cards for ref in card["refs"]}
         demo_ids = {card["demo"] for card in self.cards if "demo" in card}
         self.assertGreaterEqual(len(demo_ids), 12)
-        for n in range(1, 17):
+        for n in range(1, 20):
             key = f"D{n:02}"
             self.assertIn(key, ids)
             source = self.sources[key]

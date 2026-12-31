@@ -16,7 +16,7 @@
 ## 页面组合
 
 - [聚会问答与回合计分](../../recipes/party-round.md)
-- [Android 外观和目标时长](../../recipes/mobile-settings.md)
+- [Android 阅读设置与每日阅读目标](../../recipes/mobile-settings.md)
 - [移动商品筛选与详情返回](../../recipes/filter-store.md)
 - [手机查看指标变化](../../recipes/mobile-trend.md)
 

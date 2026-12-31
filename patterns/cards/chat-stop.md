@@ -43,12 +43,6 @@
 
 2026-12-28 ｜ 只核对源码与许可。停止按钮的点击处理无法单独保证回车也被拦截。需另测表单提交、真实输入法事件顺序和中止后的草稿。
 
-### [X03 · 歸藏 · AI 对话组件选型](<https://x.com/op7418/status/2018877411904077913>)
-
-作者介绍基于 shadcn/ui 的 AI Elements，提及对话和消息组件及 Skill。
-
-2026-12-27 ｜ 仅核对原帖可见文字。交互细节见同条设计案例的实现或指南。
-
 ### [C05 · Pi Roam Guard · 停止任务后取消审批等待](<https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/worker.ts#L73-L117>) · [仓库](https://github.com/JupiterD/pi-roam-guard) · [MIT](https://github.com/JupiterD/pi-roam-guard/blob/359ca01e27a276e16a0cdc915a330a2ea4e864ef/LICENSE)
 
 待处理列表跳过已请求中止的任务，刷新时取消已移出列表的等待。第 383–415 行让排队项等待前项释放，遇到同批拒绝则拦截后续调用。

@@ -23,7 +23,8 @@
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 办公协作 · 效率工具 |
 | 处理退款 | [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) | 电商与服务 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 自选股 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) | 金融与报表 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |
 | 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | AI 助手 · 效率工具 · 办公协作 |
@@ -59,7 +60,8 @@
 | 计时 | [倒计时暂停后保留本轮剩余时间](cards/round-clock.md) | 游戏 · 教育 |
 | 计分 | [换人前确认本轮分数已保存](cards/score-save.md) | 游戏 |
 | 答题 | [一屏一题，返回时保持题目顺序](cards/question-history.md) | 教育 · 游戏 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 自选股 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) | 金融与报表 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |
 | 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | AI 助手 · 效率工具 · 办公协作 |
@@ -93,7 +95,8 @@
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
 | 图片排序 | [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) | 办公协作 · 效率工具 |
 | 处理退款 | [部分退款时，单独确认有几件商品回库](cards/refund-restock.md) | 电商与服务 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 自选股 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) | 金融与报表 |
 | 提交按钮 | [提交按钮在慢网下只执行一次](cards/submit-once.md) | 办公协作 · 电商与服务 · 效率工具 · AI 助手 |
 | 上传文件 | [上传前分开显示可用文件和拒收原因](cards/file-intake.md) | 效率工具 · AI 助手 · 办公协作 |
 | 上传附件 | [上传中断后只重试失败文件](cards/upload-recovery.md) | AI 助手 · 效率工具 · 办公协作 |
@@ -121,6 +124,7 @@
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | 内容阅读 · 效率工具 |
 | 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | 效率工具 · 办公协作 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |
-| 空状态 | [看板没有数据时区分空结果、零和加载失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 空状态 | [区分看板的零值、未采集、空结果和请求失败](cards/report-empty.md) | 金融与报表 · 办公协作 |
+| 自选股 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) | 金融与报表 |
 | 读图 | [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) | 金融与报表 · 办公协作 · 效率工具 |
 | 调节范围 | [滑块设置精确值时允许直接输入](cards/range-input.md) | 效率工具 · 教育 · 金融与报表 |

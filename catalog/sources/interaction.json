@@ -173,5 +173,52 @@
     "evidence": "说明页将单指针操作和键盘操作分开讨论。排序示例允许先点选列表项，再点相邻控件上移或下移。",
     "limits": "这是 Web 无障碍说明。桌面端可借鉴操作方式，具体焦点、快捷键和保存时机需另行设计。",
     "checked": "2026-12-29"
+  },
+  {
+    "id": "I09",
+    "name": "Material UI · 抽屉松手时关闭或回弹",
+    "url": "https://github.com/mui/material-ui/blob/595a6eb64f2c629d0bfaaad43aca86862e963d7c/packages/mui-material/src/SwipeableDrawer/SwipeableDrawer.js#L286-L307",
+    "repo": "https://github.com/mui/material-ui",
+    "license": "MIT",
+    "license_url": "https://github.com/mui/material-ui/blob/595a6eb64f2c629d0bfaaad43aca86862e963d7c/LICENSE",
+    "scenes": [
+      "mobile",
+      "web",
+      "motion"
+    ],
+    "tags": [
+      "H5",
+      "抽屉",
+      "滚动",
+      "拖拽",
+      "手势取消"
+    ],
+    "use": "让列表先处理可滚动的方向。拖动抽屉再反向时，按松手位置和速度决定落点。",
+    "evidence": "v9.6.0 第 104–140、383–397 行检查滚动方向和剩余空间。抽屉已展开时，松手朝关闭方向的速度或最终位移占比超过相应阈值就请求关闭，否则回到展开位置。第 238–245 行按位移调整遮罩透明度。",
+    "limits": "只读源码。反向后若位移仍超限，仍可能关闭。遮罩联动可关闭，实际手感和嵌套滚动需在目标设备验证。",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "I10",
+    "name": "Material UI · 从手指松开的位置继续收起",
+    "url": "https://github.com/mui/material-ui/blob/595a6eb64f2c629d0bfaaad43aca86862e963d7c/packages/mui-material/src/Slide/Slide.js#L188-L224",
+    "repo": "https://github.com/mui/material-ui",
+    "license": "MIT",
+    "license_url": "https://github.com/mui/material-ui/blob/595a6eb64f2c629d0bfaaad43aca86862e963d7c/LICENSE",
+    "scenes": [
+      "motion",
+      "mobile",
+      "web"
+    ],
+    "tags": [
+      "抽屉",
+      "拖拽",
+      "退出动效",
+      "减少动态效果"
+    ],
+    "use": "从手势结束的位置开始退出，避免抽屉先跳回展开位置。",
+    "evidence": "v9.6.0 的 Slide 在退出时读取减少动态效果的过渡时间设置。识别到手势留下的双轴 translate 后，计算退出位置时保留该位移，退出完成后清除保留标记。",
+    "limits": "只核对退出路径。重新按住正在回弹的抽屉能否平滑接手，以及自定义变换下的表现，需单独验证。",
+    "checked": "2027-01-01"
   }
 ]

@@ -196,5 +196,29 @@
     "evidence": "拖动值限制在上下限之间，跨步更新草稿，越过指定间隔时请求触觉反馈。若原先没有草稿且拖动未跨格，松手后回到时间轴读数。其余情况吸附到最近一格。开启减少动态效果时回位时长为零。",
     "limits": "仅核对源码与许可。草稿更新不能证明已保存，未验证真机触感或动画流畅度。",
     "checked": "2026-12-30"
+  },
+  {
+    "id": "A09",
+    "name": "TDesign MiniProgram · 加减按钮的读屏标签",
+    "url": "https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/packages/components/stepper/stepper.wxml#L7-L38",
+    "repo": "https://github.com/Tencent/tdesign-miniprogram",
+    "license": "MIT",
+    "license_url": "https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/LICENSE",
+    "scenes": [
+      "miniapp",
+      "design-system"
+    ],
+    "tags": [
+      "微信小程序",
+      "购物车",
+      "步进器",
+      "加减按钮",
+      "读屏",
+      "无障碍"
+    ],
+    "use": "让读屏用户知道每次加减几件、哪个方向已到上限或下限。",
+    "evidence": "1.18.2 的模板把减号和加号标为按钮，名称由「减少」或「增加」加步长组成。数量达到上下限时，对应按钮的禁用样式与 aria-disabled 使用相同条件。",
+    "limits": "静态核对模板。标签未包含商品名，禁用标记本身不能阻止点击。商品行的上下文和微信真机播报需另验。",
+    "checked": "2027-01-01"
   }
 ]

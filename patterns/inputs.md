@@ -121,6 +121,7 @@
 
 | 任务 | 设计案例 | 产品 |
 |---|---|---|
+| 购物车 | [购物车数量触及库存上限](cards/cart-quantity.md) | 电商与服务 |
 | 外观设置 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) | 内容阅读 · 效率工具 |
 | 设置目标时长 | [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) | 效率工具 · 办公协作 |
 | 调整任务顺序 | [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) | 办公协作 · 效率工具 |

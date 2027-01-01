@@ -83,7 +83,7 @@
 | 自动滚动 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 触屏 | [双指操作时保持摇杆连续移动](cards/game-joystick-multitouch.md) |
 | 试用 | [官网首屏用一个主行动说明下一步](cards/site-hero.md) |
-| 读屏 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
+| 读屏 | [购物车数量触及库存上限](cards/cart-quantity.md) · [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) · [用刻度尺设置时长，让读屏值与显示值一致](cards/ruler-adjustment.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 跟随系统 | [用单选组区分跟随系统和固定主题](cards/appearance-preference.md) |
 | 输入拦截 | [打开暂停菜单时同时冻结单机对局](cards/game-pause-overlay.md) |
 | 输入设备切换 | [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |

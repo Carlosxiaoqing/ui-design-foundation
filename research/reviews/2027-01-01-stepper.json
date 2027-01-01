@@ -1,0 +1,9 @@
+[
+  {
+    "id": "A02",
+    "checked": "2027-01-01",
+    "url": "https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/packages/components/stepper/stepper.ts#L41-L160",
+    "evidence": "1.18.2 第 42–54、91–107 行检查整体禁用与数量上下限，越界点按触发 overlimit。第 141–159 行在输入为空时直接返回，失焦才把过滤后的值交给第 70–88 行限制范围。最少买 1 件时，空串按 0 参与计算，结果为 1。",
+    "limits": "仅核对源码。清空后恢复上次数量需另行处理。单独禁用加号或减号的模板条件未出现在 isDisabled 中，业务层仍需校验。"
+  }
+]

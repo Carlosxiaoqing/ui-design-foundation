@@ -9,10 +9,11 @@
 ## 建议做法
 
 1. 数量到 3 时停用加号，旁边写「仅剩 3 件」，减号仍可用。减到 1 时用独立入口移除商品。
-2. 输入过程中允许暂时留空。离开输入框时，空值恢复为上次数量，超限值调至上限并解释原因。
-3. 若结算前库存变少，标出受影响的商品和新数量，让用户确认后重算小计。
+2. 让读屏用户能区分每行的商品、当前件数和加减步长。到达上限后仍能查到原因，重复点按不得多加一件。
+3. 输入时允许暂时留空。表单保留上次确认的数量，清空后失焦就恢复该值。手输超限时改为上限并说明原因。
+4. 若结算前库存变少，标出受影响的商品和新数量，让用户确认后重算小计。
 
-**输入方式**　触屏
+**输入方式**　触屏 · 读屏
 
 ## 视觉层级
 
@@ -20,18 +21,24 @@
 
 ## 怎么验证
 
-从 2 件连按加号，再分别清空、输入 12、模拟库存降为 1，核对数量、小计与提示始终一致。
+放入红杯和蓝杯各 2 件，红杯库存为 3。清空红杯数量后移出焦点，应恢复为 2。开启读屏，找到红杯并加 1，听取件数和加号的禁用状态。再连点加号，红杯应保持 3 件，蓝杯仍为 2 件。减回 2 再输入 12，失焦后应提示已调至 3。将库存降为 1，确认调整后核对小计。
 
 ## 参考依据
 
-### [A02 · TDesign MiniProgram · 数量步进器](<https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/packages/components/stepper/stepper.ts#L41-L160>) · [仓库](https://github.com/Tencent/tdesign-miniprogram) · [MIT](https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/LICENSE)
+### [A02 · TDesign MiniProgram · 数量步进器](<https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/packages/components/stepper/stepper.ts#L41-L160>) · [仓库](https://github.com/Tencent/tdesign-miniprogram) · [MIT](https://github.com/Tencent/tdesign-miniprogram/blob/61158f0965cbc0568db78adfdddd7b8bdec8307f/LICENSE)
 
-Stepper 源码按最小值和最大值判断能否加减，在上限继续加或在下限继续减时触发 overlimit。手输时先过滤字符，失焦时再将数值限制在范围内。
+1.18.2 第 42–54、91–107 行检查整体禁用与数量上下限，越界点按触发 overlimit。第 141–159 行在输入为空时直接返回，失焦才把过滤后的值交给第 70–88 行限制范围。最少买 1 件时，空串按 0 参与计算，结果为 1。
 
-2026-12-27 ｜ 只核对源码与许可。库存变化、限购原因与结算更新由业务层处理。
+2027-01-01 ｜ 仅核对源码。清空后恢复上次数量需另行处理。单独禁用加号或减号的模板条件未出现在 isDisabled 中，业务层仍需校验。
+
+### [A09 · TDesign MiniProgram · 加减按钮的读屏标签](<https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/packages/components/stepper/stepper.wxml#L7-L38>) · [仓库](https://github.com/Tencent/tdesign-miniprogram) · [MIT](https://github.com/Tencent/tdesign-miniprogram/blob/ff4319342777c9fb6b07850341af922f8b831bd1/LICENSE)
+
+1.18.2 的模板把减号和加号标为按钮，名称由「减少」或「增加」加步长组成。数量达到上下限时，对应按钮的禁用样式与 aria-disabled 使用相同条件。
+
+2027-01-01 ｜ 静态核对模板。标签未包含商品名，禁用标记本身不能阻止点击。商品行的上下文和微信真机播报需另验。
 
 ---
 
-步进器 · 数字输入框 · 加减按钮 · 连续点击 · 手动输入 · 失焦校验 · 边界反馈
+步进器 · 数字输入框 · 加减按钮 · 连续点击 · 手动输入 · 失焦校验 · 边界反馈 · 读屏
 
 `cart-quantity` · [返回首页](../../README.md)

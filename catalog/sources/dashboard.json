@@ -63,5 +63,48 @@
     "evidence": "该布局从映射后的四个值维度依次读取开、收、最低、最高，用开和收的较大与较小值确定实体端点。",
     "limits": "只读该版本源码。映射顺序不代表业务接口返回顺序。行情时效、断线和跨标的更新由接入方验证。",
     "checked": "2026-12-31"
+  },
+  {
+    "id": "D20",
+    "name": "Recharts · 缩放后用方向键找回图内读数",
+    "url": "https://github.com/recharts/recharts/blob/c4491f11774a0d1272df4e6adb5fd3c3fb15d658/src/state/keyboardEventsMiddleware.ts#L59-L154",
+    "repo": "https://github.com/recharts/recharts",
+    "license": "MIT",
+    "license_url": "https://github.com/recharts/recharts/blob/c4491f11774a0d1272df4e6adb5fd3c3fb15d658/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "折线图",
+      "数据提示",
+      "方向键",
+      "键盘读数"
+    ],
+    "use": "原选中点移出视野后，让下一次按键直接选中可见数据。",
+    "evidence": "v3.11.3 开启无障碍层时，若当前索引无效，按键处理会结合图表方向，从数据开头或末尾查找首个符合轴范围的点。找不到就返回，找到才更新提示索引和坐标。",
+    "limits": "仅核对源码。按数据顺序查找，需先确认时间排序与轴方向。未验证读屏播报或触摸操作。",
+    "checked": "2027-01-02"
+  },
+  {
+    "id": "D21",
+    "name": "Recharts · 折线图缩放后的键盘测试",
+    "url": "https://github.com/recharts/recharts/blob/c4491f11774a0d1272df4e6adb5fd3c3fb15d658/test/chart/AccessibilityLayer.spec.tsx#L461-L535",
+    "repo": "https://github.com/recharts/recharts",
+    "license": "MIT",
+    "license_url": "https://github.com/recharts/recharts/blob/c4491f11774a0d1272df4e6adb5fd3c3fb15d658/LICENSE",
+    "scenes": [
+      "dashboard",
+      "web"
+    ],
+    "tags": [
+      "折线图",
+      "方向键",
+      "数据提示"
+    ],
+    "use": "复测时先选中即将移出范围的点，分别检查两个方向的首次落点和后续移动。",
+    "evidence": "v3.11.3 的测试先选中横坐标 7、值 70，再把数值轴缩到 3 至 6。左右键用例分别检查提示文本是否包含 30、40、50、60 中的值。",
+    "limits": "只读测试，未执行。断言允许区间内的任一值，无法单凭测试名称确认具体落点。",
+    "checked": "2027-01-02"
   }
 ]

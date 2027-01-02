@@ -101,7 +101,7 @@
 | 键盘激活 | [按钮按下有反馈，移出松手可取消](cards/button-press.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) |
 | 键盘焦点 | [浏览商品轮播时，焦点移出后仍保持暂停](cards/carousel-playback.md) · [归档提示保留足够时间让用户撤销](cards/undo-toast-pause.md) · [用键盘预览任务位置，确认或取消排序](cards/task-reorder-preview.md) · [合并图片为 PDF 时，让导出页序跟随列表](cards/pdf-page-order.md) |
 | 键盘聚焦 | [工具栏图标靠近时放大而点击区不跳动](cards/dock-focus.md) |
-| 键盘读数 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) |
+| 键盘读数 | [自选股切换时让 K 线、报价与时间对应同一标的](cards/quote-candles.md) · [折线图在边缘也能读出日期、数值和单位](cards/chart-probe.md) |
 | 键盘输入 | [发送后可以停止生成并继续编辑](cards/chat-stop.md) · [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [修改键位时保留原绑定，确认后再替换](cards/game-key-rebinding.md) · [切换键鼠和手柄时，按最近的操作更新按键提示](cards/game-input-prompts.md) |
 | 阅读位置恢复 | [AI 回复持续生成时保留用户的阅读位置](cards/chat-scroll.md) |
 | 防误触 | [用回车确认拼音时避免误发消息](cards/chat-ime-enter.md) · [图片和价格陆续加载时保持购买按钮稳定](cards/stable-actions.md) |

@@ -77,5 +77,48 @@
     "evidence": "查阅 v8.6.2 的 EventBoundary.ts 和许可。mapPointerUp 按指针标识查找按下目标，在不同区域松开时分发 pointerupoutside，共同祖先仍可能接收点击。未运行。",
     "limits": "该段代码只说明事件分发。画布外松开、系统打断、技能消耗和冷却逻辑都需要在实际设备上验证。",
     "checked": "2026-12-27"
+  },
+  {
+    "id": "K04",
+    "name": "fn64 · 分开检查键盘与手柄的按键冲突",
+    "url": "https://github.com/fn64/fn64/blob/0b1229b60662cdbd89e69dfefcf7646d8641e318/crates/fn64-ui/src/controls/model.rs#L515-L561",
+    "repo": "https://github.com/fn64/fn64",
+    "license": "MIT OR Apache-2.0",
+    "license_url": "https://github.com/fn64/fn64/blob/0b1229b60662cdbd89e69dfefcf7646d8641e318/LICENSE-MIT",
+    "scenes": [
+      "game-ui"
+    ],
+    "tags": [
+      "改键",
+      "键盘",
+      "手柄",
+      "键位冲突"
+    ],
+    "use": "只在正在编辑的设备内查重，跳过未绑定项。",
+    "evidence": "手柄模式比较物理按钮，键盘模式忽略空串和占位符「--」，比较键名时不区分 ASCII 大小写。每行只记录首个共用该键的其他动作。",
+    "limits": "仅核对该提交的 14 个按钮及许可。fn64-ui 继承仓库的 MIT 或 Apache-2.0 双许可，链接指向 MIT。三个动作共用一键时，首条匹配不足以列出全部影响。",
+    "checked": "2027-01-02"
+  },
+  {
+    "id": "K05",
+    "name": "fn64 · 区分等待输入、取消与清除绑定",
+    "url": "https://github.com/fn64/fn64/blob/0b1229b60662cdbd89e69dfefcf7646d8641e318/crates/fn64-ui/src/controls/panel.rs#L1640-L1828",
+    "repo": "https://github.com/fn64/fn64",
+    "license": "MIT OR Apache-2.0",
+    "license_url": "https://github.com/fn64/fn64/blob/0b1229b60662cdbd89e69dfefcf7646d8641e318/LICENSE-MIT",
+    "scenes": [
+      "game-ui"
+    ],
+    "tags": [
+      "改键",
+      "键位按钮",
+      "取消",
+      "手柄",
+      "键盘"
+    ],
+    "use": "等待输入时给出取消方式，冲突时在动作行写出另一项的名称。",
+    "evidence": "等待输入与共用按键采用不同边框和副标题。再次点选正在等待的行会取消监听。右击或在该行获焦时按 Delete、Backspace，会按当前模式发出清除手柄或键盘绑定的请求。",
+    "limits": "仅核对界面代码，许可链接指向双许可中的 MIT。清除请求不能证明已保存，交换确认和失败恢复需另行设计。",
+    "checked": "2027-01-02"
   }
 ]
